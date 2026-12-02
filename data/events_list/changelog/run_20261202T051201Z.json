@@ -1,0 +1,54 @@
+{
+  "scraped_at": "2026-12-02T05:12:01.908000+00:00",
+  "source": "github-actions",
+  "summary": {
+    "total": 161,
+    "active": 160,
+    "inactive": 1,
+    "added": 0,
+    "removed": 2,
+    "unchanged": 161,
+    "parse_errors": 0
+  },
+  "added": [],
+  "removed": [
+    {
+      "source_fingerprint": "7e1806f78d93719855097003",
+      "event_name": "The Open Swing Dance  Championships",
+      "original_date": "Nov 25 - 29, 2026",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-29",
+      "results_year": 2026,
+      "results_month": 11,
+      "location_raw": "Los Angeles, CA, United States",
+      "location_raw_original": "Los Angeles, CA, United States",
+      "country": "United States",
+      "country_flag": "USA",
+      "url": "http://www.theopenswing.com/",
+      "status_event": "Registry Event",
+      "confirmed": true,
+      "canceled": false,
+      "on_hiatus": false,
+      "is_active": true
+    },
+    {
+      "source_fingerprint": "39721cb14cb1a28b0cb9930a",
+      "event_name": "CASH Bash",
+      "original_date": "Nov 26 - 29, 2026",
+      "start_date": "2026-11-26",
+      "end_date": "2026-11-29",
+      "results_year": 2026,
+      "results_month": 11,
+      "location_raw": "Cleveland, OH, United States",
+      "location_raw_original": "Cleveland, OH, United States",
+      "country": "United States",
+      "country_flag": "USA",
+      "url": "https://cashdanceclub.org/cash-bash/",
+      "status_event": "Registry Event",
+      "confirmed": true,
+      "canceled": false,
+      "on_hiatus": false,
+      "is_active": true
+    }
+  ]
+}
