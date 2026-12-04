@@ -2,6 +2,7 @@
 
 from transform.geography.canonical import (
     CITY_CANONICAL_COORDINATES,
+    CITY_FALLBACK_COORDINATES,
     canonicalize_city_coordinates,
     location_city_key,
 )
@@ -26,6 +27,7 @@ from transform.geography.normalize import (
 __all__ = [
     'CANADA_PROVINCES',
     'CITY_CANONICAL_COORDINATES',
+    'CITY_FALLBACK_COORDINATES',
     'COUNTRY_STANDARDIZATION',
     'LOCATION_INFO_CITY_CORRECTIONS',
     'STATE_CODE_TO_NAME',
