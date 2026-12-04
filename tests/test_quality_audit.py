@@ -90,3 +90,69 @@ def test_event_name_location_id_collision_handles_float_nan_ids():
     assert finding is not None
     assert finding.code == "EVENT_NAME_LOCATION_ID_COLLISION"
     assert finding.examples[0]["location_ids"] == ["240", "253"]
+
+
+def test_event_name_location_id_collision_skips_year_override_relocations():
+    """Intentional city moves covered by YEAR_LOCATION_OVERRIDES are not collisions."""
+    location_info = pd.DataFrame(
+        [
+            {
+                "location_id": "240",
+                "event_city": "Fremantle",
+                "event_state": "",
+                "event_country": "Australia",
+                "event_location": "Fremantle, Australia",
+            },
+            {
+                "location_id": "253",
+                "event_city": "Perth",
+                "event_state": "",
+                "event_country": "Australia",
+                "event_location": "Perth, Australia",
+            },
+            {
+                "location_id": "10",
+                "event_city": "San Diego",
+                "event_state": "California",
+                "event_country": "United States",
+                "event_location": "San Diego, CA, United States",
+            },
+            {
+                "location_id": "113",
+                "event_city": "Moscow",
+                "event_state": "",
+                "event_country": "Russia",
+                "event_location": "Moscow, Russia",
+            },
+        ]
+    )
+    results = pd.DataFrame(
+        [
+            {
+                "event_name": "Go West SwingFest",
+                "location_id": "240",
+                "event_year": "2019",
+            },
+            {
+                "event_name": "Go West SwingFest",
+                "location_id": "253",
+                "event_year": "2024",
+            },
+            # Still a real poison collision — flat override wants Moscow.
+            {
+                "event_name": "Russian Open WCS Championships",
+                "location_id": "10",
+                "event_year": "2019",
+            },
+            {
+                "event_name": "Russian Open WCS Championships",
+                "location_id": "113",
+                "event_year": "2018",
+            },
+        ]
+    )
+    finding = check_event_name_location_id_collision(results, location_info)
+    assert finding is not None
+    names = {e["event_name"] for e in finding.examples}
+    assert "Go West SwingFest" not in names
+    assert "Russian Open WCS Championships" in names

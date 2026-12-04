@@ -65,6 +65,17 @@ def test_classify_ggp_relocation_paris_toulouse_merge_candidate():
     assert classify_event_id_pair(75, 152, paris, toulouse) == "keep_separate"
 
 
+def test_classify_russian_open_416_san_diego_shell_merges_to_170():
+    from transform.geography.geo_event import RELOCATION_MERGE_PAIRS
+    from transform.knowledge.event_aliases import MERGE_EVENT_ID_MAP
+
+    moscow = geo_key("Moscow", "", "Russia")
+    san_diego = geo_key("San Diego", "California", "United States")
+    assert MERGE_EVENT_ID_MAP[416] == 170
+    assert frozenset({170, 416}) in RELOCATION_MERGE_PAIRS
+    assert classify_event_id_pair(416, 170, san_diego, moscow) == "merge_candidate"
+
+
 def test_metro_cluster_case_insensitive():
     assert metro_cluster_for("boston", "Massachusetts", "United States") == "greater_boston_ma"
     assert metro_cluster_for("FRAMINGHAM", "massachusetts", "United States") == "greater_boston_ma"

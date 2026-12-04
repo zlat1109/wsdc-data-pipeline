@@ -197,6 +197,10 @@ EVENT_NAME_LOCATION_OVERRIDES = {
     # (Scandic Infra City) — scoring.dance / nordicwcschamps.com Scandinavia.
     'Nordic WCS Championships': 'Stockholm, Sweden',
     'Milan Modern Swing': 'Milan, Italy',  # was St. Petersburg (222)
+    # WSDC points for 2019 Russian Open sit on ghost id 416 whose events.location
+    # is San Diego (abandoned Ultra Westie Fest trial shell). CE is Moscow.
+    'Russian Open WCS Championships': 'Moscow, Russia',
+    'Russian Open': 'Moscow, Russia',
 }
 
 # (event_name, year_from, year_to_inclusive) → location text.
@@ -230,6 +234,9 @@ EVENT_NAME_YEAR_LOCATION_OVERRIDES: dict[tuple[str, int, int], str] = {
     ("Sea Dance Fest", 2025, 2099): "Moscow, Russia",
     ("SEA Q-FEST", 2025, 2099): "Moscow, Russia",
     ("SEA Q-FEST (Trial Event)", 2025, 2099): "Moscow, Russia",
+    # Same display name, two catalog ids: Detroit 2003 (83) vs Stockholm 2013–14 (204).
+    ("Spring Swing", 2003, 2003): "Detroit, MI, United States",
+    ("Spring Swing", 2013, 2014): "Stockholm, Sweden",
 }
 
 EVENT_LOCATION_EXACT_CORRECTIONS = {

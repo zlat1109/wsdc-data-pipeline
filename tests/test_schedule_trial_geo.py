@@ -139,6 +139,43 @@ def test_assign_schedule_locations_only_trials():
     assert review == []
 
 
+def test_assign_reresolves_sticky_lid_missing_coordinates():
+    """Trial with location_id but blank lat/lon must refill via city canonical."""
+    locations = _loc_df(
+        {
+            "location_id": "405",
+            "event_city": "Pittsburgh",
+            "event_state": "Pennsylvania",
+            "event_country": "United States",
+            "latitude": "",
+            "longitude": "",
+            "event_location": "Pittsburgh, PA, United States",
+            "event_location_standardized": "Pittsburgh, PA",
+            "coordinates_valid": "",
+        }
+    )
+    events = [
+        {
+            "event_name": "Three Rivers",
+            "status_event": "Trial Event",
+            "location_raw": "Pittsburgh, PA, United States",
+            "country": "United States",
+            "location_id": "405",
+            # Source already set — blank coords alone must still trigger refill.
+            "location_source": "location_info",
+        }
+    ]
+    out, locations, review = assign_schedule_locations(
+        events, locations, allow_geocode=False
+    )
+    assert out[0]["location_id"] in {405, "405"}
+    assert out[0]["location_source"] == SOURCE_CITY_CANONICAL
+    assert review == []
+    row = locations[locations["location_id"].astype(str) == "405"].iloc[0]
+    assert float(row["latitude"]) == 40.440624
+    assert float(row["longitude"]) == -79.995888
+
+
 def test_assign_forces_override_over_sticky_wrong_lid():
     """Cologne Calling WCS must leave Jeju (213) for Cologne (399) via override."""
     locations = _loc_df(

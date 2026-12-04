@@ -56,6 +56,31 @@ def _lid_country_mismatches(
     return left not in right and right not in left
 
 
+def _lid_missing_coordinates(
+    row: dict[str, Any], location_df: pd.DataFrame | None
+) -> bool:
+    """True when sticky location_id exists but location_info has no lat/lon."""
+    lid = str(row.get("location_id") or "").strip()
+    if not lid or lid.lower() in {"nan", "none"} or location_df is None or location_df.empty:
+        return False
+    if "location_id" not in location_df.columns:
+        return False
+    matches = location_df[location_df["location_id"].astype(str).str.strip() == lid]
+    if matches.empty:
+        return True
+    hit = matches.iloc[0]
+    lat = str(hit.get("latitude") or "").strip()
+    lon = str(hit.get("longitude") or "").strip()
+    if not lat or not lon or lat.lower() == "nan" or lon.lower() == "nan":
+        return True
+    try:
+        float(lat)
+        float(lon)
+    except (TypeError, ValueError):
+        return True
+    return False
+
+
 def needs_list_geo(
     row: dict[str, Any],
     location_df: pd.DataFrame | None = None,
@@ -66,6 +91,12 @@ def needs_list_geo(
     if _override_location_text(row):
         return True
     if _lid_country_mismatches(row, location_df):
+        return True
+    if _lid_missing_coordinates(row, location_df):
+        return True
+    # Sticky lid was minted without coords (source unresolved) — retry fill.
+    source = str(row.get("location_source") or "").strip().lower()
+    if source == SOURCE_UNRESOLVED and str(row.get("location_id") or "").strip():
         return True
     if str(row.get("location_id") or "").strip():
         return False

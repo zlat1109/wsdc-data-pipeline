@@ -17,6 +17,10 @@ CITY_CANONICAL_COORDINATES: Dict[Tuple[str, str, str], Tuple[float, float]] = {
     ('Düsseldorf', 'Germany', ''): (51.2230411, 6.7824545),
     ('Washington', 'United States', 'District of Columbia'): (38.9072873, -77.0369274),
     ('Stockholm', 'Sweden', ''): (59.3251172, 18.0710935),
+    # Trial/list cities minted without Google geocode (empty lat/lon rows).
+    ('Pittsburgh', 'United States', 'Pennsylvania'): (40.440624, -79.995888),
+    ('Montpellier', 'France', ''): (43.610769, 3.876716),
+    ('Brussels', 'Belgium', ''): (50.850346, 4.351721),
 }
 
 

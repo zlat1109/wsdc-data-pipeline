@@ -46,6 +46,9 @@ RELOCATION_MERGE_PAIRS: frozenset[frozenset[int]] = frozenset(
         frozenset({342, 409}),
         frozenset({342, 437}),
         frozenset({342, 438}),
+        # Russian Open: ghost 416 inherits San Diego from an Ultra trial shell
+        # while CE/results are Moscow — allow merge onto 170 despite geo mismatch.
+        frozenset({170, 416}),
     }
 )
 
