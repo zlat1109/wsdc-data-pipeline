@@ -140,7 +140,7 @@ def test_assign_schedule_locations_only_trials():
 
 
 def test_assign_reresolves_sticky_lid_missing_coordinates():
-    """Trial with location_id but blank lat/lon must refill via city canonical."""
+    """Trial with location_id but blank lat/lon must refill via city fallback."""
     locations = _loc_df(
         {
             "location_id": "405",
@@ -174,6 +174,97 @@ def test_assign_reresolves_sticky_lid_missing_coordinates():
     row = locations[locations["location_id"].astype(str) == "405"].iloc[0]
     assert float(row["latitude"]) == 40.440624
     assert float(row["longitude"]) == -79.995888
+
+
+def test_assign_upgrades_city_canonical_when_geocode_available():
+    """Provisional city pin is replaced when Google (or inject) returns a venue fix."""
+    from transform.geography.ensure_location import SOURCE_GOOGLE_MAPS
+
+    locations = _loc_df(
+        {
+            "location_id": "405",
+            "event_city": "Pittsburgh",
+            "event_state": "Pennsylvania",
+            "event_country": "United States",
+            "latitude": "40.440624",
+            "longitude": "-79.995888",
+            "event_location": "Pittsburgh, PA, United States",
+            "coordinates_valid": "t",
+        }
+    )
+    events = [
+        {
+            "event_name": "Three Rivers",
+            "status_event": "Trial Event",
+            "location_raw": "Pittsburgh, PA, United States",
+            "country": "United States",
+            "location_id": "405",
+            "location_source": SOURCE_CITY_CANONICAL,
+        }
+    ]
+    out, locations, review = assign_schedule_locations(
+        events,
+        locations,
+        allow_geocode=True,
+        geocode_fn=lambda q: (40.4501, -79.9902),
+    )
+    assert review == []
+    assert out[0]["location_source"] == SOURCE_GOOGLE_MAPS
+    row = locations[locations["location_id"].astype(str) == "405"].iloc[0]
+    assert float(row["latitude"]) == 40.4501
+    assert float(row["longitude"]) == -79.9902
+
+
+def test_assign_keeps_city_canonical_when_geocode_misses():
+    locations = _loc_df(
+        {
+            "location_id": "405",
+            "event_city": "Pittsburgh",
+            "event_state": "Pennsylvania",
+            "event_country": "United States",
+            "latitude": "40.440624",
+            "longitude": "-79.995888",
+            "event_location": "Pittsburgh, PA, United States",
+            "coordinates_valid": "t",
+        }
+    )
+    events = [
+        {
+            "event_name": "Three Rivers",
+            "status_event": "Trial Event",
+            "location_raw": "Pittsburgh, PA, United States",
+            "country": "United States",
+            "location_id": "405",
+            "location_source": SOURCE_CITY_CANONICAL,
+        }
+    ]
+    out, locations, _ = assign_schedule_locations(
+        events, locations, allow_geocode=True, geocode_fn=lambda q: None
+    )
+    assert out[0]["location_source"] == SOURCE_CITY_CANONICAL
+    row = locations[locations["location_id"].astype(str) == "405"].iloc[0]
+    assert float(row["latitude"]) == 40.440624
+
+
+def test_fallback_city_not_smashed_by_canonicalize():
+    """Venue pin for a fallback city must survive canonicalize_city_coordinates."""
+    from transform.geography.canonical import canonicalize_city_coordinates
+
+    df = _loc_df(
+        {
+            "location_id": "405",
+            "event_city": "Pittsburgh",
+            "event_state": "Pennsylvania",
+            "event_country": "United States",
+            "latitude": "40.4501",
+            "longitude": "-79.9902",
+            "event_location": "Pittsburgh, PA, United States",
+            "coordinates_valid": "t",
+        }
+    )
+    out = canonicalize_city_coordinates(df)
+    assert float(out.iloc[0]["latitude"]) == 40.4501
+    assert float(out.iloc[0]["longitude"]) == -79.9902
 
 
 def test_assign_forces_override_over_sticky_wrong_lid():

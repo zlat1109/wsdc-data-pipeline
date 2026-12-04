@@ -10,6 +10,8 @@ from transform.pandas_utils import assign_column_values
 
 # Пригороды/площадки → центр города. Ключ: (event_city, event_country, event_state или '').
 # Для США одинаковые названия в разных штатах (Burlington MA vs VT) различаются по state.
+# These pins are intentional city-level collapses for Tableau — preprocess may
+# overwrite suburb/venue coords back to the city center.
 CITY_CANONICAL_COORDINATES: Dict[Tuple[str, str, str], Tuple[float, float]] = {
     ('London', 'United Kingdom', ''): (51.5072178, -0.1275862),
     ('Moscow', 'Russia', ''): (55.7568721, 37.6150527),
@@ -17,7 +19,11 @@ CITY_CANONICAL_COORDINATES: Dict[Tuple[str, str, str], Tuple[float, float]] = {
     ('Düsseldorf', 'Germany', ''): (51.2230411, 6.7824545),
     ('Washington', 'United States', 'District of Columbia'): (38.9072873, -77.0369274),
     ('Stockholm', 'Sweden', ''): (59.3251172, 18.0710935),
-    # Trial/list cities minted without Google geocode (empty lat/lon rows).
+}
+
+# Provisional city centers for trial/list ensure_location when Google is offline.
+# NOT used by canonicalize_city_coordinates — so a later venue/Google pin is kept.
+CITY_FALLBACK_COORDINATES: Dict[Tuple[str, str, str], Tuple[float, float]] = {
     ('Pittsburgh', 'United States', 'Pennsylvania'): (40.440624, -79.995888),
     ('Montpellier', 'France', ''): (43.610769, 3.876716),
     ('Brussels', 'Belgium', ''): (50.850346, 4.351721),

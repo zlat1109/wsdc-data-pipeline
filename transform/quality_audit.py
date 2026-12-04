@@ -987,7 +987,7 @@ def check_trial_schedule_geo_gaps(
         examples=examples[:20],
         suggested_fix=(
             "Re-run sync_events_list with GOOGLE_MAPS_API_KEY; or add city to "
-            "location_info / CITY_CANONICAL_COORDINATES"
+            "location_info / CITY_FALLBACK_COORDINATES"
         ),
         fingerprint=_fingerprint(
             "location",

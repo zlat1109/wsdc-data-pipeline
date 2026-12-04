@@ -8,6 +8,8 @@ from typing import Any
 import pandas as pd
 
 from transform.geography.ensure_location import (
+    PROVISIONAL_SOURCES,
+    SOURCE_CITY_CANONICAL,
     SOURCE_UNRESOLVED,
     EnsureLocationResult,
     ensure_location,
@@ -84,6 +86,8 @@ def _lid_missing_coordinates(
 def needs_list_geo(
     row: dict[str, Any],
     location_df: pd.DataFrame | None = None,
+    *,
+    allow_geocode: bool = True,
 ) -> bool:
     """Fill Trial Event geo gaps; force re-resolve overrides / country poison."""
     if not is_trial_status(row.get("status_event")):
@@ -94,11 +98,15 @@ def needs_list_geo(
         return True
     if _lid_missing_coordinates(row, location_df):
         return True
-    # Sticky lid was minted without coords (source unresolved) — retry fill.
     source = str(row.get("location_source") or "").strip().lower()
-    if source == SOURCE_UNRESOLVED and str(row.get("location_id") or "").strip():
+    has_lid = bool(str(row.get("location_id") or "").strip())
+    # Sticky lid minted without coords — retry fill even offline.
+    if source == SOURCE_UNRESOLVED and has_lid:
         return True
-    if str(row.get("location_id") or "").strip():
+    # Soft city pin: only re-enter when Google may upgrade to a venue fix.
+    if source == SOURCE_CITY_CANONICAL and has_lid and allow_geocode:
+        return True
+    if has_lid:
         return False
     return bool(str(row.get("location_raw") or "").strip())
 
@@ -115,10 +123,12 @@ def assign_schedule_locations(
     review: list[dict[str, Any]] = []
     out = list(events)
     for ev in out:
-        if not needs_list_geo(ev, location_df):
+        if not needs_list_geo(ev, location_df, allow_geocode=allow_geocode):
             continue
         override = _override_location_text(ev)
         raw = override or str(ev.get("location_raw") or "")
+        source = str(ev.get("location_source") or "").strip().lower()
+        upgrade = source in PROVISIONAL_SOURCES and allow_geocode
         result, location_df = ensure_location(
             raw,
             country=str(ev.get("country") or ""),
@@ -127,6 +137,8 @@ def assign_schedule_locations(
             allow_create=True,
             allow_geocode=allow_geocode,
             id_floor=id_floor,
+            upgrade_provisional=upgrade,
+            current_source=source or None,
         )
         _apply_result(ev, result)
         if result.review_reason:

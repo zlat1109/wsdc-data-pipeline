@@ -1,10 +1,13 @@
 """Ensure a location_info row (+ coords) from free-text city/country.
 
-Used for trial / list events that lack results-backed geo. Never overwrites
-existing location_id or non-empty coordinates on a matched row.
+Used for trial / list events that lack results-backed geo.
+
+By default does not overwrite non-empty coordinates. Soft pins from
+``city_canonical`` / ``CITY_FALLBACK_COORDINATES`` may be upgraded when
+``upgrade_provisional=True`` and Google returns a better fix.
 
 Source vocabulary (priority for future website scrape):
-  event_website > events_list resolve path below > points
+  event_website > google_maps > city_canonical fallback > location_info reuse
 MVP sources: location_info | city_canonical | google_maps | unresolved
 """
 
@@ -17,7 +20,10 @@ from typing import Callable
 
 import pandas as pd
 
-from transform.geography.canonical import CITY_CANONICAL_COORDINATES
+from transform.geography.canonical import (
+    CITY_CANONICAL_COORDINATES,
+    CITY_FALLBACK_COORDINATES,
+)
 from transform.geography.resolve import (
     LOCATION_COLUMNS,
     _canonical_location_raw,
@@ -34,6 +40,9 @@ SOURCE_LOCATION_INFO = "location_info"
 SOURCE_CITY_CANONICAL = "city_canonical"
 SOURCE_GOOGLE_MAPS = "google_maps"
 SOURCE_UNRESOLVED = "unresolved"
+
+# Soft pins that later venue/Google/website geocode may replace.
+PROVISIONAL_SOURCES = frozenset({SOURCE_CITY_CANONICAL, SOURCE_UNRESOLVED})
 
 GeocodeFn = Callable[[str], tuple[float, float] | None]
 
@@ -89,15 +98,21 @@ def _coords_valid(lat: object, lon: object) -> bool:
         return False
 
 
-def _canonical_coords(city: str, state: str, country: str) -> tuple[float, float] | None:
+def _city_table_key(city: str, state: str, country: str) -> tuple[str, str, str] | None:
     city, state, country = city.strip(), state.strip(), country.strip()
     if not city or not country:
         return None
     if country == "United States" and state:
-        key = (city, country, state)
-    else:
-        key = (city, country, "")
-    return CITY_CANONICAL_COORDINATES.get(key)
+        return (city, country, state)
+    return (city, country, "")
+
+
+def _canonical_coords(city: str, state: str, country: str) -> tuple[float, float] | None:
+    """Dashboard city pins, then provisional fallbacks (offline ensure only)."""
+    key = _city_table_key(city, state, country)
+    if not key:
+        return None
+    return CITY_CANONICAL_COORDINATES.get(key) or CITY_FALLBACK_COORDINATES.get(key)
 
 
 def _coords_from_city_country(
@@ -220,11 +235,18 @@ def ensure_location(
     allow_create: bool = True,
     allow_geocode: bool = True,
     id_floor: int = 0,
+    upgrade_provisional: bool = False,
+    current_source: str | None = None,
 ) -> tuple[EnsureLocationResult, pd.DataFrame]:
     """Match or create a location row; fill blank coords without overwriting.
 
     ``id_floor`` should be ``max(location_id)`` from the live DB (or 0 offline)
     so newly allocated ids never collide with rows missing from the CSV export.
+
+    When ``upgrade_provisional`` is set, existing coords may be replaced by a
+    Google (or injected geocode_fn) fix — used for trial rows still on
+    ``city_canonical`` until a venue pin is known. Failed upgrades keep
+    ``current_source`` (default ``city_canonical``).
 
     Returns (result, possibly-updated location_df).
     """
@@ -271,7 +293,28 @@ def ensure_location(
 
     if loc_id:
         row = _row_by_id(location_df, loc_id)
-        if row is not None and _coords_valid(row.get("latitude"), row.get("longitude")):
+        has_coords = row is not None and _coords_valid(
+            row.get("latitude"), row.get("longitude")
+        )
+        if has_coords and upgrade_provisional and allow_geocode:
+            got = geocode(query)
+            if got and row is not None:
+                mask = location_df["location_id"].astype(str).str.strip() == str(loc_id)
+                location_df.loc[mask, "latitude"] = str(got[0])
+                location_df.loc[mask, "longitude"] = str(got[1])
+                location_df.loc[mask, "coordinates_valid"] = "t"
+                return (
+                    EnsureLocationResult(
+                        str(loc_id), SOURCE_GOOGLE_MAPS, coords_filled=True
+                    ),
+                    location_df,
+                )
+            keep = (current_source or SOURCE_CITY_CANONICAL).strip() or SOURCE_CITY_CANONICAL
+            return (
+                EnsureLocationResult(str(loc_id), keep),
+                location_df,
+            )
+        if has_coords:
             return (
                 EnsureLocationResult(str(loc_id), SOURCE_LOCATION_INFO),
                 location_df,
@@ -368,14 +411,16 @@ def _resolve_coords(
     geocode: GeocodeFn,
     allow_geocode: bool,
 ) -> tuple[tuple[float, float] | None, str]:
+    # Prefer live geocode when available so provisional city centers can be
+    # replaced later; offline tables are fallback only.
+    if allow_geocode:
+        got = geocode(query)
+        if got:
+            return got, SOURCE_GOOGLE_MAPS
     canon = _canonical_coords(city, state, country)
     if canon:
         return canon, SOURCE_CITY_CANONICAL
     reused = _coords_from_city_country(location_df, city, country, state=state)
     if reused:
         return reused, SOURCE_LOCATION_INFO
-    if allow_geocode:
-        got = geocode(query)
-        if got:
-            return got, SOURCE_GOOGLE_MAPS
     return None, SOURCE_UNRESOLVED
