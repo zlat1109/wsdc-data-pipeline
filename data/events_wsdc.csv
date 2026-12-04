@@ -107,6 +107,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 15,Dallas D.A.N.C.E.,"Dallas, TX, United States",,September 2015,2015-09-01,2015,9,2015-09
 233,Bavarian Open,"Munich, Germany",https://bavarianopen.com/,September 2015,2015-09-01,2015,9,2015-09
 177,River City Swing,"Jacksonville, FL, United States",http://www.floridadanceevents.com,September 2015,2015-09-01,2015,9,2015-09
+13,Chicago Classic,"Chicago, IL, United States",,March 1997,1997-03-01,1997,3,1997-03
 48,South Bay Dance Fling,"San Jose, CA, United States",http://www.SBDF.dance,September 2015,2015-09-01,2015,9,2015-09
 167,Best of the Best WCS,"Sydney, Australia",https://www.bestofthebestwcs.com/,September 2015,2015-09-01,2015,9,2015-09
 10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,September 2015,2015-09-01,2015,9,2015-09
@@ -1608,6 +1609,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 344,Arousa Westie Fest,"Sanxenxo, Spain",https://www.arousawestiefest.com/,February 2025,2025-02-01,2025,2,2025-02
 244,Rose City Swing,"Portland, OR, United States",https://rosecityswing.com,February 2025,2025-02-01,2025,2,2025-02
 143,High Desert Dance Classic,"Lancaster, CA, United States",http://www.highdesertdanceclassic.com,March 2025,2025-03-01,2025,3,2025-03
+13,Chicago Classic,"Chicago, IL, United States",,March 1998,1998-03-01,1998,3,1998-03
 333,Swingvasion,"Wellington, New Zealand",https://swingcentral.nz/swingvasion,March 2025,2025-03-01,2025,3,2025-03
 275,Dutch Open West Coast Swing,"Venray, Netherlands",http://www.dutchopenwcs.com/,March 2025,2025-03-01,2025,3,2025-03
 187,City of Angels WCS,"Burbank, CA, United States",http://cityofangelswcs.com,April 2025,2025-04-01,2025,4,2025-04
@@ -1872,6 +1874,9 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2026,2026-11-01,2026,11,2026-11
 288,Midnight Madness,"Dallas, TX, United States",http://www.MidnightMadnessWCS.com,November 2026,2026-11-01,2026,11,2026-11
 181,DC Swing eXperience (DCSX),"Herndon, VA, United States",http://www.dcswingexperience.com,November 2026,2026-11-01,2026,11,2026-11
+68,The Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2026,2026-11-01,2026,11,2026-11
+13,Chicago Classic,"Chicago, IL, United States",,March 2010,2010-03-01,2010,3,2010-03
+87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2026,2026-11-01,2026,11,2026-11
 231,Trilogy Swing,"Raleigh, NC, United States",http://www.trilogywcs.com,September 2026,2026-09-01,2026,9,2026-09
 255,Indy Dance Explosion,"Fort Wayne, IN, United States",http://www.indydancex.com,June 2025,2025-06-01,2025,6,2025-06
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1991,1991-07-01,1991,7,1991-07
@@ -1980,9 +1985,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2008,2008-02-01,2008,2,2008-02
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2009,2009-02-01,2009,2,2009-02
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2010,2010-02-01,2010,2,2010-02
-13,Chicago Classic,"Chicago, IL, United States",,March 1997,1997-03-01,1997,3,1997-03
-13,Chicago Classic,"Chicago, IL, United States",,March 1998,1998-03-01,1998,3,1998-03
-13,Chicago Classic,"Chicago, IL, United States",,March 2010,2010-03-01,2010,3,2010-03
 14,Country Boogie,"Buena Park, CA, United States",,February 1994,1994-02-01,1994,2,1994-02
 14,Country Boogie,"Buena Park, CA, United States",,February 1995,1995-02-01,1995,2,1995-02
 14,Country Boogie,"Buena Park, CA, United States",,February 1996,1996-02-01,1996,2,1996-02
@@ -2328,6 +2330,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2002,2002-11-01,2002,11,2002-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2003,2003-11-01,2003,11,2003-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2004,2004-11-01,2004,11,2004-11
+70,Virginia State Open,"Herndon, VA, United States",,September 1999,1999-09-01,1999,9,1999-09
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2005,2005-11-01,2005,11,2005-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2006,2006-11-01,2006,11,2006-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2007,2007-11-01,2007,11,2007-11
@@ -2386,7 +2389,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 70,Virginia State Open,"Herndon, VA, United States",,September 1996,1996-09-01,1996,9,1996-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1997,1997-09-01,1997,9,1997-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1998,1998-09-01,1998,9,1998-09
-70,Virginia State Open,"Herndon, VA, United States",,September 1999,1999-09-01,1999,9,1999-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2000,2000-09-01,2000,9,2000-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2001,2001-09-01,2001,9,2001-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2002,2002-09-01,2002,9,2002-09
