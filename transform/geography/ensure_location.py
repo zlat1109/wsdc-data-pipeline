@@ -287,8 +287,9 @@ def ensure_location(
         )
         if coords and row is not None:
             mask = location_df["location_id"].astype(str).str.strip() == str(loc_id)
-            location_df.loc[mask, "latitude"] = coords[0]
-            location_df.loc[mask, "longitude"] = coords[1]
+            # CSV / Arrow string dtypes reject raw floats — store as text.
+            location_df.loc[mask, "latitude"] = str(coords[0])
+            location_df.loc[mask, "longitude"] = str(coords[1])
             location_df.loc[mask, "coordinates_valid"] = "t"
             return (
                 EnsureLocationResult(str(loc_id), src, coords_filled=True),
@@ -327,8 +328,8 @@ def ensure_location(
         "event_city": city,
         "event_state": state,
         "event_country": country_use or parsed_country,
-        "latitude": coords[0] if coords else "",
-        "longitude": coords[1] if coords else "",
+        "latitude": str(coords[0]) if coords else "",
+        "longitude": str(coords[1]) if coords else "",
         "event_location": event_location,
         "event_location_standardized": event_location,
         "coordinates_valid": "t" if coords else "",

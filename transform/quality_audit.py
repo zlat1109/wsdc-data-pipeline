@@ -22,8 +22,18 @@ from transform.geography.geo_event import (
     geo_key,
     resolve_result_geo,
 )
+from transform.geography.resolve import (
+    _canonical_location_raw,
+    build_location_lookup as build_location_id_lookup,
+    location_lookup_key_from_text,
+)
+from transform.geography.utils import norm_value
 from transform.knowledge import (
     EVENT_NAME_NORMALIZATION,
+)
+from transform.knowledge.events import (
+    EVENT_NAME_LOCATION_OVERRIDES,
+    EVENT_NAME_YEAR_LOCATION_OVERRIDES,
 )
 from transform.knowledge.locations import CITY_STATE_COUNTRIES
 from transform.data_preprocessing import (
@@ -715,6 +725,71 @@ def _location_id_sort_key(value: str) -> int:
     return int(value) if value.isdigit() else 0
 
 
+def _location_text_to_id(
+    target_location: str, loc_lookup: dict[str, str]
+) -> str | None:
+    raw = _canonical_location_raw(norm_value(target_location))
+    if not raw:
+        return None
+    key = location_lookup_key_from_text(raw)
+    lid = loc_lookup.get(key) or loc_lookup.get(raw.lower())
+    return str(lid).strip() if lid else None
+
+
+def _override_expected_location_id(
+    name: str,
+    year: int | None,
+    loc_lookup: dict[str, str],
+) -> str | None:
+    """Resolve flat + year location overrides to a location_id (year wins)."""
+    expected: str | None = None
+    flat = EVENT_NAME_LOCATION_OVERRIDES.get(name)
+    if flat:
+        expected = _location_text_to_id(flat, loc_lookup)
+    if year is None:
+        return expected
+    for (ov_name, y0, y1), text in EVENT_NAME_YEAR_LOCATION_OVERRIDES.items():
+        if ov_name != name or year < y0 or year > y1:
+            continue
+        year_lid = _location_text_to_id(text, loc_lookup)
+        if year_lid:
+            return year_lid
+    return expected
+
+
+def _collision_explained_by_location_overrides(
+    name: str,
+    grp: pd.DataFrame,
+    loc_lookup: dict[str, str],
+) -> bool:
+    """True when every row's location_id matches name/year location overrides.
+
+    Intentional relocates (Countdown Boston→Mansfield, Sunny Side Crimea→Spain,
+    Spring Swing Detroit vs Stockholm) keep multiple lids by design — do not
+    page them as shared-wrong collisions.
+    """
+    has_flat = name in EVENT_NAME_LOCATION_OVERRIDES
+    has_year = any(n == name for n, _y0, _y1 in EVENT_NAME_YEAR_LOCATION_OVERRIDES)
+    if not has_flat and not has_year:
+        return False
+
+    years = (
+        pd.to_numeric(grp["event_year"], errors="coerce")
+        if "event_year" in grp.columns
+        else pd.Series(pd.NA, index=grp.index)
+    )
+    for idx, row in grp.iterrows():
+        lid = _normalize_location_id_token(row.get("location_id"))
+        if lid is None:
+            return False
+        year_val = years.loc[idx]
+        year_int = int(year_val) if pd.notna(year_val) else None
+        expected = _override_expected_location_id(name, year_int, loc_lookup)
+        if expected is None or expected != lid:
+            return False
+    return True
+
+
 def check_event_name_location_id_collision(
     results: pd.DataFrame,
     location_info: pd.DataFrame | None,
@@ -723,8 +798,8 @@ def check_event_name_location_id_collision(
 
     This is the root cause of "Slovenian Open in Australia" style bugs: WSDC
     reuses or misassigns a location_id and the pipeline silently inherits it.
-    Every canonical event_name should map to exactly one location_id (or zero
-    if location is missing). More than one signals a collision or series move.
+    Multi-lid series covered by EVENT_NAME_YEAR_LOCATION_OVERRIDES (or a flat
+    override that already matches every row) are excluded.
     """
     if results is None or results.empty:
         return None
@@ -735,7 +810,9 @@ def check_event_name_location_id_collision(
 
     # Build country lookup to enrich examples
     loc_country: dict[str, str] = {}
+    loc_lookup: dict[str, str] = {}
     if location_info is not None and not location_info.empty:
+        loc_lookup = build_location_id_lookup(location_info)
         for _, row in location_info.iterrows():
             lid = _normalize_location_id_token(row.get("location_id"))
             country = _canonical_text(row.get("event_country"))
@@ -752,6 +829,8 @@ def check_event_name_location_id_collision(
             if lid is not None
         }
         if len(ids) <= 1:
+            continue
+        if _collision_explained_by_location_overrides(name, grp, loc_lookup):
             continue
         id_list = sorted(ids, key=_location_id_sort_key)
         countries = [loc_country.get(i, "?") for i in id_list]

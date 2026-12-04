@@ -206,6 +206,10 @@ MERGE_EVENT_ID_MAP: dict[int, int] = {
     409: 342,  # Championships 2026 Paris → Reunion series id
     437: 342,  # inactive short-title ghost
     438: 342,  # inactive Championships ghost (pre-409)
+    # Russian Open 2019 CE (2192, Moscow/Domodedovo) was re-pointed at trial shell
+    # 416 (empty name, San Diego, ultrawestiefest.com — abandoned Ultra draft;
+    # live Ultra Westie Fest is 417). Fold back onto Moscow series 170.
+    416: 170,
     # NOTE: id 443 was once a LoneStar ghost; WSDC reused it for MADjam phantom
     # (see PHANTOM_ALIAS_TO_CANONICAL 443→92). Do not map 443→120.
 }
