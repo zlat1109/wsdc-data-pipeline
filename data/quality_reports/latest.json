@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T06:18:18.369917+00:00",
+  "generated_at": "2026-12-07T20:29:18.416330+00:00",
   "source": "github-actions",
   "run_id": null,
   "summary": {
-    "before_findings_count": 11,
-    "applied_rules_count": 266,
-    "applied_rows_touched": 198732,
-    "manual_review_count": 9,
+    "before_findings_count": 10,
+    "applied_rules_count": 265,
+    "applied_rows_touched": 198929,
+    "manual_review_count": 8,
     "manual_review_new_count": 3
   },
   "before_processing": {
@@ -103,8 +103,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Korean Open WCS Championships",
-            "score": 0.897
+            "similar_to": "Russian Open WCS Championships",
+            "score": 0.881
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -194,17 +194,6 @@
             ]
           },
           {
-            "base_key": "paradise dance festival",
-            "variants": [
-              "Paradise Dance Festival",
-              "Paradise dance Festival",
-              "Paradise dance festival"
-            ],
-            "geo_keys": [
-              "irvine|ca|usa"
-            ]
-          },
-          {
             "base_key": "monterey swingfest",
             "variants": [
               "Monterey SwingFest",
@@ -222,6 +211,17 @@
             ],
             "geo_keys": [
               "san_francisco|california|usa"
+            ]
+          },
+          {
+            "base_key": "paradise dance festival",
+            "variants": [
+              "Paradise Dance Festival",
+              "Paradise dance Festival",
+              "Paradise dance festival"
+            ],
+            "geo_keys": [
+              "irvine|ca|usa"
             ]
           },
           {
@@ -343,14 +343,6 @@
             ]
           },
           {
-            "base_key": "paradise dance festival",
-            "variants": [
-              "Paradise Dance Festival",
-              "Paradise dance Festival",
-              "Paradise dance festival"
-            ]
-          },
-          {
             "base_key": "monterey swingfest",
             "variants": [
               "Monterey SwingFest",
@@ -362,6 +354,14 @@
             "variants": [
               "Boogie By The Bay",
               "Boogie by the Bay"
+            ]
+          },
+          {
+            "base_key": "paradise dance festival",
+            "variants": [
+              "Paradise Dance Festival",
+              "Paradise dance Festival",
+              "Paradise dance festival"
             ]
           },
           {
@@ -587,41 +587,23 @@
       },
       {
         "category": "location",
-        "code": "TRIAL_SCHEDULE_GEO_GAP",
-        "severity": "medium",
-        "message": "1 Trial Event(s) on the WSDC list lack location_id or coordinates (list geo ensure_location / Google geocode)",
+        "code": "BASELINE_VS_LOCATION_OVERRIDE",
+        "severity": "high",
+        "message": "edition_location_baseline location_id disagrees with EVENT_NAME_LOCATION_OVERRIDES (seed/auto-add froze a shared wrong lid)",
         "count": 1,
         "examples": [
           {
-            "event_name": "Three Rivers",
-            "start_date": "2027-04-01",
-            "location_raw": "Pittsburgh, PA, United States",
-            "location_id": "405",
-            "reason": "missing_coordinates"
+            "event_id": "416",
+            "event_year": "2019",
+            "event_month": "3",
+            "event_name": "Russian Open WCS Championships",
+            "baseline_location_id": "10",
+            "override_location_id": "113",
+            "override_location": "Moscow, Russia"
           }
         ],
-        "suggested_fix": "Re-run sync_events_list with GOOGLE_MAPS_API_KEY; or add city to location_info / CITY_CANONICAL_COORDINATES",
-        "fingerprint": "90252b2c4f2a8064",
-        "is_new": true
-      },
-      {
-        "category": "location_info",
-        "code": "LEGACY_COORDINATES",
-        "severity": "medium",
-        "message": "3 записей без координат",
-        "count": 1,
-        "examples": [
-          {
-            "detail": {
-              "table": "location_info",
-              "field": "coordinates",
-              "issue": "3 записей без координат",
-              "severity": "MEDIUM"
-            }
-          }
-        ],
-        "suggested_fix": "See transform/data_preprocessing.py validate_* functions",
-        "fingerprint": "a186609110440c0a",
+        "suggested_fix": "Apply overrides + repair results/editions, then UPDATE core.edition_location_baseline to the override location_id (source='manual'). Cross-load drift alone cannot see poison seeds.",
+        "fingerprint": "75f35565a8946ec6",
         "is_new": true
       },
       {
@@ -650,16 +632,16 @@
         "examples": [
           {
             "detail": [
-              "99",
-              "202",
-              "193",
               "409",
-              "325",
-              "198",
               "279",
-              "66",
+              "193",
+              "325",
+              "39",
               "37",
-              "307"
+              "307",
+              "198",
+              "99",
+              "321"
             ]
           }
         ],
@@ -997,15 +979,6 @@
         "source": "city_fix"
       },
       {
-        "rule_id": "CITY_CANONICAL_COORDINATES",
-        "table": "location_info",
-        "column": "latitude/longitude",
-        "from_value": "suburb/venue coords",
-        "to_value": "city center",
-        "rows_affected": 3,
-        "source": "canonical_coords"
-      },
-      {
         "rule_id": "EVENT_NAME_NORMALIZATION",
         "table": "events_wsdc",
         "column": "name",
@@ -1056,7 +1029,7 @@
         "column": "name",
         "from_value": "The Open Swing Dance Championships",
         "to_value": "US Open Swing Dance Championships",
-        "rows_affected": 2,
+        "rows_affected": 3,
         "source": "known_map"
       },
       {
@@ -1074,7 +1047,7 @@
         "column": "name",
         "from_value": "US Open Swing Dance Championships",
         "to_value": "The Open Swing Dance Championships",
-        "rows_affected": 2,
+        "rows_affected": 3,
         "source": "known_map"
       },
       {
@@ -2293,6 +2266,15 @@
         "source": "known_map"
       },
       {
+        "rule_id": "MERGE_EVENT_ID_MAP",
+        "table": "dancers_results_info",
+        "column": "event_name_id",
+        "from_value": "416",
+        "to_value": "170",
+        "rows_affected": 67,
+        "source": "known_map"
+      },
+      {
         "rule_id": "DIVISION_NORMALIZATION",
         "table": "dancers_results_info",
         "column": "event_competition",
@@ -2316,7 +2298,7 @@
         "column": "event_competition",
         "from_value": "All-Stars",
         "to_value": "All-Star",
-        "rows_affected": 16687,
+        "rows_affected": 16702,
         "source": "known_map"
       },
       {
@@ -2550,7 +2532,7 @@
         "column": "event_location + location_id",
         "from_value": "wrong shared location_id (event_name match)",
         "to_value": "from EVENT_NAME_LOCATION_OVERRIDES",
-        "rows_affected": 673,
+        "rows_affected": 707,
         "source": "known_map"
       },
       {
@@ -2833,15 +2815,6 @@
         "source": "city_fix"
       },
       {
-        "rule_id": "CITY_CANONICAL_COORDINATES",
-        "table": "location_info",
-        "column": "latitude/longitude",
-        "from_value": "suburb/venue coords",
-        "to_value": "city center",
-        "rows_affected": 3,
-        "source": "canonical_coords"
-      },
-      {
         "rule_id": "DEDUPE_RESULT_ROWS",
         "table": "dancers_results_info",
         "column": "*",
@@ -2849,6 +2822,15 @@
         "to_value": "keep first",
         "rows_affected": 97,
         "source": "dedupe"
+      },
+      {
+        "rule_id": "LEVEL_NORMALIZATION",
+        "table": "dancer_role_info",
+        "column": "dominate_required",
+        "from_value": "NEW",
+        "to_value": "Newcomer",
+        "rows_affected": 1452,
+        "source": "known_map"
       },
       {
         "rule_id": "LEVEL_NORMALIZATION",
@@ -2863,9 +2845,9 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_required",
-        "from_value": "NEW",
-        "to_value": "Newcomer",
-        "rows_affected": 1452,
+        "from_value": "INT",
+        "to_value": "Intermediate",
+        "rows_affected": 4623,
         "source": "known_map"
       },
       {
@@ -2881,18 +2863,9 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_required",
-        "from_value": "INT",
-        "to_value": "Intermediate",
-        "rows_affected": 4618,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "LEVEL_NORMALIZATION",
-        "table": "dancer_role_info",
-        "column": "dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 18226,
+        "rows_affected": 18242,
         "source": "known_map"
       },
       {
@@ -2901,16 +2874,7 @@
         "column": "dominate_required",
         "from_value": "ALS",
         "to_value": "All-Star",
-        "rows_affected": 1130,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "LEVEL_NORMALIZATION",
-        "table": "dancer_role_info",
-        "column": "dominate_allowed",
-        "from_value": "ADV",
-        "to_value": "Advanced",
-        "rows_affected": 3234,
+        "rows_affected": 1131,
         "source": "known_map"
       },
       {
@@ -2919,7 +2883,25 @@
         "column": "dominate_allowed",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 17600,
+        "rows_affected": 17614,
+        "source": "known_map"
+      },
+      {
+        "rule_id": "LEVEL_NORMALIZATION",
+        "table": "dancer_role_info",
+        "column": "dominate_allowed",
+        "from_value": "ADV",
+        "to_value": "Advanced",
+        "rows_affected": 3236,
+        "source": "known_map"
+      },
+      {
+        "rule_id": "LEVEL_NORMALIZATION",
+        "table": "dancer_role_info",
+        "column": "dominate_allowed",
+        "from_value": "INT",
+        "to_value": "Intermediate",
+        "rows_affected": 6126,
         "source": "known_map"
       },
       {
@@ -2935,18 +2917,9 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_allowed",
-        "from_value": "INT",
-        "to_value": "Intermediate",
-        "rows_affected": 6121,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "LEVEL_NORMALIZATION",
-        "table": "dancer_role_info",
-        "column": "dominate_allowed",
         "from_value": "ALS",
         "to_value": "All-Star",
-        "rows_affected": 1053,
+        "rows_affected": 1054,
         "source": "known_map"
       },
       {
@@ -2955,7 +2928,7 @@
         "column": "non_dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 4564,
+        "rows_affected": 4569,
         "source": "known_map"
       },
       {
@@ -2964,7 +2937,7 @@
         "column": "non_dominate_required",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15389,
+        "rows_affected": 15404,
         "source": "known_map"
       },
       {
@@ -3000,7 +2973,7 @@
         "column": "non_dominate_allowed",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 7064,
+        "rows_affected": 7069,
         "source": "known_map"
       },
       {
@@ -3018,7 +2991,7 @@
         "column": "non_dominate_allowed",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15389,
+        "rows_affected": 15404,
         "source": "known_map"
       },
       {
@@ -3027,7 +3000,7 @@
         "column": "non_dominate_allowed",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 1148,
+        "rows_affected": 1149,
         "source": "known_map"
       },
       {
@@ -3105,8 +3078,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Korean Open WCS Championships",
-            "score": 0.897
+            "similar_to": "Russian Open WCS Championships",
+            "score": 0.881
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -3399,8 +3372,8 @@
         "category": "location",
         "code": "EVENT_NAME_LOCATION_ID_COLLISION",
         "severity": "high",
-        "message": "8 event name(s) map to multiple location_ids (shared or misassigned id — likely wrong country in some rows)",
-        "count": 8,
+        "message": "1 event name(s) map to multiple location_ids (shared or misassigned id — likely wrong country in some rows)",
+        "count": 1,
         "examples": [
           {
             "event_name": "Worlds UCWDC",
@@ -3413,94 +3386,10 @@
               "United States"
             ],
             "row_count": 609
-          },
-          {
-            "event_name": "Countdown Swing Boston",
-            "location_ids": [
-              "8",
-              "396"
-            ],
-            "countries": [
-              "United States",
-              "United States"
-            ],
-            "row_count": 585
-          },
-          {
-            "event_name": "Russian Open WCS Championships",
-            "location_ids": [
-              "10",
-              "113"
-            ],
-            "countries": [
-              "United States",
-              "Russia"
-            ],
-            "row_count": 494
-          },
-          {
-            "event_name": "Sunny Side Dance Camp",
-            "location_ids": [
-              "248",
-              "249"
-            ],
-            "countries": [
-              "Spain",
-              "Ukraine"
-            ],
-            "row_count": 200
-          },
-          {
-            "event_name": "Sea Dance Fest",
-            "location_ids": [
-              "113",
-              "403"
-            ],
-            "countries": [
-              "Russia",
-              "Russia"
-            ],
-            "row_count": 193
-          },
-          {
-            "event_name": "Calgary Town Open",
-            "location_ids": [
-              "148",
-              "179"
-            ],
-            "countries": [
-              "Canada",
-              "Canada"
-            ],
-            "row_count": 157
-          },
-          {
-            "event_name": "Go West SwingFest",
-            "location_ids": [
-              "240",
-              "253"
-            ],
-            "countries": [
-              "Australia",
-              "Australia"
-            ],
-            "row_count": 145
-          },
-          {
-            "event_name": "Spring Swing",
-            "location_ids": [
-              "51",
-              "199"
-            ],
-            "countries": [
-              "United States",
-              "Sweden"
-            ],
-            "row_count": 133
           }
         ],
         "suggested_fix": "Add to EVENT_NAME_LOCATION_OVERRIDES in transform/knowledge/events.py and run force_result_locations_from_event_name_overrides",
-        "fingerprint": "24c7f33aa845df8d",
+        "fingerprint": "2717f104b3fd84c3",
         "is_new": true,
         "requires_manual_review": true
       },
@@ -3509,8 +3398,26 @@
         "code": "EDITION_LOCATION_BASELINE_DRIFT",
         "severity": "high",
         "message": "Results location_id for a known edition key differs from edition_location_baseline.csv (cross-load drift)",
-        "count": 20,
+        "count": 47,
         "examples": [
+          {
+            "event_id": "68",
+            "event_year": "2026",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 144
+          },
+          {
+            "event_id": "68",
+            "event_year": "2025",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 144
+          },
           {
             "event_id": "164",
             "event_year": "2024",
@@ -3519,6 +3426,15 @@
             "baseline_location_id": "158",
             "current_location_id": "404",
             "result_rows": 130
+          },
+          {
+            "event_id": "68",
+            "event_year": "2024",
+            "event_month": "12",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 163
           },
           {
             "event_id": "164",
@@ -3530,6 +3446,24 @@
             "result_rows": 83
           },
           {
+            "event_id": "68",
+            "event_year": "2023",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 150
+          },
+          {
+            "event_id": "68",
+            "event_year": "2022",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 142
+          },
+          {
             "event_id": "164",
             "event_year": "2019",
             "event_month": "7",
@@ -3537,6 +3471,15 @@
             "baseline_location_id": "158",
             "current_location_id": "404",
             "result_rows": 73
+          },
+          {
+            "event_id": "68",
+            "event_year": "2019",
+            "event_month": "12",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 128
           },
           {
             "event_id": "334",
@@ -3548,6 +3491,15 @@
             "result_rows": 63
           },
           {
+            "event_id": "68",
+            "event_year": "2018",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 111
+          },
+          {
             "event_id": "334",
             "event_year": "2018",
             "event_month": "1",
@@ -3555,6 +3507,15 @@
             "baseline_location_id": "8",
             "current_location_id": "71",
             "result_rows": 90
+          },
+          {
+            "event_id": "68",
+            "event_year": "2017",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 115
           },
           {
             "event_id": "334",
@@ -3566,6 +3527,15 @@
             "result_rows": 76
           },
           {
+            "event_id": "68",
+            "event_year": "2016",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 110
+          },
+          {
             "event_id": "334",
             "event_year": "2016",
             "event_month": "1",
@@ -3573,6 +3543,15 @@
             "baseline_location_id": "8",
             "current_location_id": "71",
             "result_rows": 79
+          },
+          {
+            "event_id": "68",
+            "event_year": "2015",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 116
           },
           {
             "event_id": "334",
@@ -3584,157 +3563,48 @@
             "result_rows": 75
           },
           {
-            "event_id": "334",
+            "event_id": "68",
+            "event_year": "2014",
+            "event_month": "11",
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 98
+          },
+          {
+            "event_id": "68",
             "event_year": "2013",
             "event_month": "12",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 58
-          },
-          {
-            "event_id": "334",
-            "event_year": "2013",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 69
-          },
-          {
-            "event_id": "334",
-            "event_year": "2012",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 69
-          },
-          {
-            "event_id": "334",
-            "event_year": "2006",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 65
-          },
-          {
-            "event_id": "334",
-            "event_year": "2005",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 80
-          },
-          {
-            "event_id": "334",
-            "event_year": "2004",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 72
-          },
-          {
-            "event_id": "334",
-            "event_year": "2003",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 77
-          },
-          {
-            "event_id": "334",
-            "event_year": "2002",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 90
-          },
-          {
-            "event_id": "334",
-            "event_year": "2001",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 158
-          },
-          {
-            "event_id": "334",
-            "event_year": "2000",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 101
-          },
-          {
-            "event_id": "334",
-            "event_year": "1999",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 40
-          },
-          {
-            "event_id": "334",
-            "event_year": "1995",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 1
+            "event_name": "US Open Swing Dance Championships",
+            "baseline_location_id": "22",
+            "current_location_id": "54",
+            "result_rows": 109
           }
         ],
         "suggested_fix": "Investigate shared wrong location_id; fix overrides/repair_locations. If venue change is legitimate, UPDATE core.edition_location_baseline in Supabase.",
-        "fingerprint": "223fc3bb6f7680b0",
-        "is_new": false,
-        "requires_manual_review": true
-      },
-      {
-        "category": "location",
-        "code": "TRIAL_SCHEDULE_GEO_GAP",
-        "severity": "medium",
-        "message": "1 Trial Event(s) on the WSDC list lack location_id or coordinates (list geo ensure_location / Google geocode)",
-        "count": 1,
-        "examples": [
-          {
-            "event_name": "Three Rivers",
-            "start_date": "2027-04-01",
-            "location_raw": "Pittsburgh, PA, United States",
-            "location_id": "405",
-            "reason": "missing_coordinates"
-          }
-        ],
-        "suggested_fix": "Re-run sync_events_list with GOOGLE_MAPS_API_KEY; or add city to location_info / CITY_CANONICAL_COORDINATES",
-        "fingerprint": "90252b2c4f2a8064",
+        "fingerprint": "74a9809271949282",
         "is_new": true,
         "requires_manual_review": true
       },
       {
-        "category": "location_info",
-        "code": "LEGACY_COORDINATES",
-        "severity": "medium",
-        "message": "3 записей без координат",
+        "category": "location",
+        "code": "BASELINE_VS_LOCATION_OVERRIDE",
+        "severity": "high",
+        "message": "edition_location_baseline location_id disagrees with EVENT_NAME_LOCATION_OVERRIDES (seed/auto-add froze a shared wrong lid)",
         "count": 1,
         "examples": [
           {
-            "detail": {
-              "table": "location_info",
-              "field": "coordinates",
-              "issue": "3 записей без координат",
-              "severity": "MEDIUM"
-            }
+            "event_id": "416",
+            "event_year": "2019",
+            "event_month": "3",
+            "event_name": "Russian Open WCS Championships",
+            "baseline_location_id": "10",
+            "override_location_id": "113",
+            "override_location": "Moscow, Russia"
           }
         ],
-        "suggested_fix": "See transform/data_preprocessing.py validate_* functions",
-        "fingerprint": "a186609110440c0a",
+        "suggested_fix": "Apply overrides + repair results/editions, then UPDATE core.edition_location_baseline to the override location_id (source='manual'). Cross-load drift alone cannot see poison seeds.",
+        "fingerprint": "75f35565a8946ec6",
         "is_new": true,
         "requires_manual_review": true
       }

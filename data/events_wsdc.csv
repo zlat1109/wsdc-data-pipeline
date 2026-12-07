@@ -23,7 +23,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 219,KIWI Fest,"Kiev, Ukraine",,May 2015,2015-05-01,2015,5,2015-05
 258,Swingtzerland,"Zürich, Switzerland",https://swingtzerland.com/,February 2025,2025-02-01,2025,2,2025-02
 363,Trinity Swing,"Dundalk, Ireland",http://www.trinityswing.com/,February 2025,2025-02-01,2025,2,2025-02
-416,Russian Open WCS Championships,"Moscow, Russia",,March 2019,2019-03-01,2019,3,2019-03
+170,Russian Open WCS Championships,"Moscow, Russia",,March 2019,2019-03-01,2019,3,2019-03
 174,Swingsation,"Gold Coast, Australia",https://rawconnection.com.au/swingsation/,May 2015,2015-05-01,2015,5,2015-05
 132,Tulsa Spring Swing,"Tulsa, OK, United States",http://www.TulsaSpringSwing.com,April 2015,2015-04-01,2015,4,2015-04
 201,MidAtlantic Dance Classic,"Herndon, VA, United States",,May 2015,2015-05-01,2015,5,2015-05
@@ -107,7 +107,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 15,Dallas D.A.N.C.E.,"Dallas, TX, United States",,September 2015,2015-09-01,2015,9,2015-09
 233,Bavarian Open,"Munich, Germany",https://bavarianopen.com/,September 2015,2015-09-01,2015,9,2015-09
 177,River City Swing,"Jacksonville, FL, United States",http://www.floridadanceevents.com,September 2015,2015-09-01,2015,9,2015-09
-13,Chicago Classic,"Chicago, IL, United States",,March 1997,1997-03-01,1997,3,1997-03
 48,South Bay Dance Fling,"San Jose, CA, United States",http://www.SBDF.dance,September 2015,2015-09-01,2015,9,2015-09
 167,Best of the Best WCS,"Sydney, Australia",https://www.bestofthebestwcs.com/,September 2015,2015-09-01,2015,9,2015-09
 10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,September 2015,2015-09-01,2015,9,2015-09
@@ -170,7 +169,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 188,NSW West Coast Swing Dance Championships,"Sydney, Australia",,June 2014,2014-06-01,2014,6,2014-06
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 2014,2014-07-01,2014,7,2014-07
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2015,2015-11-01,2015,11,2015-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2015,2015-11-01,2015,11,2015-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2015,2015-11-01,2015,11,2015-11
 125,Swing City Chicago,"Chicago, IL, United States",https://swingcitychicago.com,November 2015,2015-11-01,2015,11,2015-11
 238,Winter White,"Oslo, Norway",http://www.winterwhite.no,December 2015,2015-12-01,2015,12,2015-12
 239,The Challenge,"Dallas, TX, United States",,December 2015,2015-12-01,2015,12,2015-12
@@ -232,7 +231,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 166,London SwingVitational,"Windsor, United Kingdom",,November 2010,2010-11-01,2010,11,2010-11
 151,Sunshine State Dance Challenge,"Fort Lauderdale, FL, United States",,November 2010,2010-11-01,2010,11,2010-11
 126,Chico Dance Sensation,"Chico, CA, United States",,December 2010,2010-12-01,2010,12,2010-12
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2010,2010-11-01,2010,11,2010-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2010,2010-11-01,2010,11,2010-11
 139,New Year's Dancin' Eve,"Burlington (Boston), MA, United States",,January 2011,2011-01-01,2011,1,2011-01
 195,Palm Springs New Years Swing Dance Classic,"Palm Springs, CA, United States",,January 2011,2011-01-01,2011,1,2011-01
 62,Monterey SwingFest,"Monterey, CA, United States",http://www.montereyswing.com,January 2011,2011-01-01,2011,1,2011-01
@@ -327,7 +326,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 151,Sunshine State Dance Challenge,"Fort Lauderdale, FL, United States",,November 2011,2011-11-01,2011,11,2011-11
 43,Paradise Dance Festival,"Irvine, CA, United States",http://www.ParadiseCountryDanceFestival.com,October 2011,2011-10-01,2011,10,2011-10
 126,Chico Dance Sensation,"Chico, CA, United States",,December 2011,2011-12-01,2011,12,2011-12
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2011,2011-11-01,2011,11,2011-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2011,2011-11-01,2011,11,2011-11
 334,Countdown Swing Boston,"Boston, MA, United States",http://countdownswingboston.com/,January 2012,2012-01-01,2012,1,2012-01
 195,Palm Springs New Years Swing Dance Classic,"Palm Springs, CA, United States",,January 2012,2012-01-01,2012,1,2012-01
 141,Spotlight New Year's Celebration,"Nashville, TN, United States",http://www.spotlightnewyears.com,January 2012,2012-01-01,2012,1,2012-01
@@ -351,7 +350,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,December 2013,2013-12-01,2013,12,2013-12
 212,The After Party (TAP),"Orange County, CA, United States",http://www.tapwcs.com,December 2013,2013-12-01,2013,12,2013-12
 213,Swingtimate,"Gold Coast, Australia",https://rawconnection.com.au/swingtimate/,December 2013,2013-12-01,2013,12,2013-12
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,December 2013,2013-12-01,2013,12,2013-12
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,December 2013,2013-12-01,2013,12,2013-12
 141,Spotlight New Year's Celebration,"Nashville, TN, United States",http://www.spotlightnewyears.com,December 2013,2013-12-01,2013,12,2013-12
 334,Countdown Swing Boston,"Boston, MA, United States",http://countdownswingboston.com/,December 2013,2013-12-01,2013,12,2013-12
 195,Palm Springs New Years Swing Dance Classic,"Palm Springs, CA, United States",,January 2014,2014-01-01,2014,1,2014-01
@@ -454,7 +453,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 79,Sea to Sky,"Seattle, WA, United States",http://Seatoskywcs.com,November 2012,2012-11-01,2012,11,2012-11
 166,London SwingVitational,"Windsor, United Kingdom",,November 2012,2012-11-01,2012,11,2012-11
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2012,2012-11-01,2012,11,2012-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2012,2012-11-01,2012,11,2012-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2012,2012-11-01,2012,11,2012-11
 126,Chico Dance Sensation,"Chico, CA, United States",,December 2012,2012-12-01,2012,12,2012-12
 67,Americas Classic,"Houston, TX, United States",,January 2010,2010-01-01,2010,1,2010-01
 334,Countdown Swing Boston,"Boston, MA, United States",http://countdownswingboston.com/,January 2013,2013-01-01,2013,1,2013-01
@@ -586,7 +585,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 181,DC Swing eXperience (DCSX),"Herndon, VA, United States",http://www.dcswingexperience.com,November 2014,2014-11-01,2014,11,2014-11
 137,Tampa Bay Classic,"Tampa, FL, United States",http//http://www.tampabayclassic.com,November 2014,2014-11-01,2014,11,2014-11
 236,Warsaw Halloween Swing,"Warsaw, Poland",http://www.warsawhalloweenswing.com,November 2014,2014-11-01,2014,11,2014-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2014,2014-11-01,2014,11,2014-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2014,2014-11-01,2014,11,2014-11
 180,Australian Open Swing Dance Championships,"Melbourne, Australia",,October 2014,2014-10-01,2014,10,2014-10
 237,WCS Helsinki,"Helsinki, Finland",,October 2014,2014-10-01,2014,10,2014-10
 238,Winter White,"Oslo, Norway",http://www.winterwhite.no,December 2014,2014-12-01,2014,12,2014-12
@@ -722,7 +721,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 31,Mountain Magic,"South Lake Tahoe (near Reno), NV, United States",http://mountainmagic.dance,November 2016,2016-11-01,2016,11,2016-11
 194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2016,2016-11-01,2016,11,2016-11
 181,DC Swing eXperience (DCSX),"Herndon, VA, United States",http://www.dcswingexperience.com,November 2016,2016-11-01,2016,11,2016-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2016,2016-11-01,2016,11,2016-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2016,2016-11-01,2016,11,2016-11
 269,Autumn Swing Challenge,"Budapest, Hungary",http://www.asc-budapest.com,November 2016,2016-11-01,2016,11,2016-11
 212,The After Party (TAP),"Orange County, CA, United States",http://www.tapwcs.com,December 2016,2016-12-01,2016,12,2016-12
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2016,2016-11-01,2016,11,2016-11
@@ -946,7 +945,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 282,German Open,"Freiburg, Germany",http://www.go-wcs.com,August 2018,2018-08-01,2018,8,2018-08
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 2018,2018-10-01,2018,10,2018-10
 31,Mountain Magic,"South Lake Tahoe (near Reno), NV, United States",http://mountainmagic.dance,November 2018,2018-11-01,2018,11,2018-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2018,2018-11-01,2018,11,2018-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2018,2018-11-01,2018,11,2018-11
 43,Paradise Dance Festival,"Irvine, CA, United States",http://www.ParadiseCountryDanceFestival.com,October 2018,2018-10-01,2018,10,2018-10
 61,SwingDiego,"San Diego, CA, United States",,May 2019,2019-05-01,2019,5,2019-05
 294,European Swing Challenge,"Windsor, United Kingdom",https://www.jiveaddiction.com/,October 2018,2018-10-01,2018,10,2018-10
@@ -995,6 +994,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 157,New England Dance Festival,"Newton (Boston), MA, United States",http://www.nedancefestival.com,August 2018,2018-08-01,2018,8,2018-08
 148,Dance Mardi Gras,"New Orleans, LA, United States",http://www.dancemardigras.com,July 2018,2018-07-01,2018,7,2018-07
 149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2018,2018-07-01,2018,7,2018-07
+13,Chicago Classic,"Chicago, IL, United States",,March 2010,2010-03-01,2010,3,2010-03
 226,Ft. Lauderdale Swing & Shag Beach Bash,"Fort Lauderdale, FL, United States",,July 2018,2018-07-01,2018,7,2018-07
 77,Arizona Dance Classic,"Phoenix, AZ, United States",,August 2018,2018-08-01,2018,8,2018-08
 184,BudaFest Open WCS Championships,"Budapest, Hungary",http://wcs-budafest.com/,January 2024,2024-01-01,2024,1,2024-01
@@ -1089,7 +1089,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 153,Novice Invitational,"Houston, TX, United States",http://www.htownthrowdownwcs.com,March 2019,2019-03-01,2019,3,2019-03
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 2019,2019-07-01,2019,7,2019-07
 149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2019,2019-07-01,2019,7,2019-07
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,December 2019,2019-12-01,2019,12,2019-12
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,December 2019,2019-12-01,2019,12,2019-12
 120,Lone Star Invitational,"Austin, TX, United States",,August 2019,2019-08-01,2019,8,2019-08
 25,J&J O'Rama,"Anaheim, CA, United States",https://jackandjillorama.com/,June 2019,2019-06-01,2019,6,2019-06
 65,Halloween SwingThing,"Costa Mesa, CA, United States",http://Hstswing.com,October 2019,2019-10-01,2019,10,2019-10
@@ -1260,7 +1260,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 134,Swing Dance America,"Lake Geneva, IL, United States",,May 2022,2022-05-01,2022,5,2022-05
 292,King Swing,"Kraków, Poland",https://kingswing.pl/,March 2022,2022-03-01,2022,3,2022-03
 96,Liberty Swing Dance Championships,"New Brunswick, NJ, United States",http://www.libertyswing.com,June 2022,2022-06-01,2022,6,2022-06
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2022,2022-11-01,2022,11,2022-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2022,2022-11-01,2022,11,2022-11
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 2022,2022-10-01,2022,10,2022-10
 222,Baltic Swing,"Gdańsk, Poland",http://www.balticswing.com,June 2022,2022-06-01,2022,6,2022-06
 205,SOswing,"Ashland, OR, United States",http://soswingdance.com,May 2022,2022-05-01,2022,5,2022-05
@@ -1322,7 +1322,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 2024,2024-10-01,2024,10,2024-10
 340,Spooky Westie Weekend,"Singapore, Singapore",https://spookywestieweekend.com/,November 2024,2024-11-01,2024,11,2024-11
 290,Shooba Dooba Swing,"Moscow, Russia",https://danceconvention.net/eventdirector/ru/eventpage/6023470-shooba-dooba-swing-2020/info,December 2024,2024-12-01,2024,12,2024-12
-68,The Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,December 2024,2024-12-01,2024,12,2024-12
+68,The Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,December 2024,2024-12-01,2024,12,2024-12
 311,TLV SwingFest,"Tel Aviv, Israel",http://www.tlv-swingfest.com/,May 2023,2023-05-01,2023,5,2023-05
 244,Rose City Swing,"Portland, OR, United States",https://rosecityswing.com,February 2023,2023-02-01,2023,2,2023-02
 59,Swing Fling,"Herndon, VA, United States",http://www.swingfling.com,August 2024,2024-08-01,2024,8,2024-08
@@ -1399,7 +1399,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 314,Westie Spring Thing,"Budapest, Hungary",http://www.westiespringthing.com,March 2023,2023-03-01,2023,3,2023-03
 47,SwingTime Denver,"Denver, CO, United States",http://www.swingtimewcs.com/,August 2023,2023-08-01,2023,8,2023-08
 178,Montreal Westie Fest,"Montreal, Canada",http://www.montrealwestiefest.com,October 2023,2023-10-01,2023,10,2023-10
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2023,2023-11-01,2023,11,2023-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2023,2023-11-01,2023,11,2023-11
 205,SOswing,"Ashland, OR, United States",http://soswingdance.com,May 2023,2023-05-01,2023,5,2023-05
 261,Neverland Swing,"Amsterdam, Netherlands",http://www.neverlandswing.com,July 2023,2023-07-01,2023,7,2023-07
 322,Milan Modern Swing,"Milan, Italy",https://www.westcoastswingmilan.com/,October 2023,2023-10-01,2023,10,2023-10
@@ -1523,7 +1523,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 181,DC Swing eXperience (DCSX),"Herndon, VA, United States",http://www.dcswingexperience.com,November 2017,2017-11-01,2017,11,2017-11
 269,Autumn Swing Challenge,"Budapest, Hungary",http://www.asc-budapest.com,November 2017,2017-11-01,2017,11,2017-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2017,2017-11-01,2017,11,2017-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2017,2017-11-01,2017,11,2017-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2017,2017-11-01,2017,11,2017-11
 288,Midnight Madness,"Dallas, TX, United States",http://www.MidnightMadnessWCS.com,November 2017,2017-11-01,2017,11,2017-11
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2017,2017-11-01,2017,11,2017-11
 237,WCS Helsinki,"Helsinki, Finland",,November 2017,2017-11-01,2017,11,2017-11
@@ -1609,8 +1609,8 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 344,Arousa Westie Fest,"Sanxenxo, Spain",https://www.arousawestiefest.com/,February 2025,2025-02-01,2025,2,2025-02
 244,Rose City Swing,"Portland, OR, United States",https://rosecityswing.com,February 2025,2025-02-01,2025,2,2025-02
 143,High Desert Dance Classic,"Lancaster, CA, United States",http://www.highdesertdanceclassic.com,March 2025,2025-03-01,2025,3,2025-03
-13,Chicago Classic,"Chicago, IL, United States",,March 1998,1998-03-01,1998,3,1998-03
 333,Swingvasion,"Wellington, New Zealand",https://swingcentral.nz/swingvasion,March 2025,2025-03-01,2025,3,2025-03
+20,FreZno Dance Classic,"Fresno, CA, United States",,May 1998,1998-05-01,1998,5,1998-05
 275,Dutch Open West Coast Swing,"Venray, Netherlands",http://www.dutchopenwcs.com/,March 2025,2025-03-01,2025,3,2025-03
 187,City of Angels WCS,"Burbank, CA, United States",http://cityofangelswcs.com,April 2025,2025-04-01,2025,4,2025-04
 218,Asia West Coast Swing Open,"Singapore, Singapore",https://www.asiawcsopen.com/,April 2025,2025-04-01,2025,4,2025-04
@@ -1683,7 +1683,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 365,Flowstate | West Coast Swing & Zouk Festival,"London, United Kingdom",https://eastonswing.com/west-coast-swing-events/world-swing-dance-council/flowstate-west-coast-swing-zouk-festival-eastonswing/,November 2025,2025-11-01,2025,11,2025-11
 312,Westie Pink City,"Toulouse, France",http://www.westiepinkcity.fr/,November 2025,2025-11-01,2025,11,2025-11
 376,Northeast Swing Classic,"Providence, RI, United States",http://www.northeastswingclassic.com/,November 2025,2025-11-01,2025,11,2025-11
-68,The Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2025,2025-11-01,2025,11,2025-11
+68,The Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2025,2025-11-01,2025,11,2025-11
 290,Shooba Dooba Swing,"Moscow, Russia",https://danceconvention.net/eventdirector/ru/eventpage/6023470-shooba-dooba-swing-2020/info,December 2025,2025-12-01,2025,12,2025-12
 271,Berlin Swing Revolution,"Berlin, Germany",https://berlinswingrevolution.com,December 2025,2025-12-01,2025,12,2025-12
 342,Global Grand Prix - West Coast Swing Reunion,"Toulouse, France",https://www.globalgrandprixwcs.com/,December 2025,2025-12-01,2025,12,2025-12
@@ -1874,9 +1874,9 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2026,2026-11-01,2026,11,2026-11
 288,Midnight Madness,"Dallas, TX, United States",http://www.MidnightMadnessWCS.com,November 2026,2026-11-01,2026,11,2026-11
 181,DC Swing eXperience (DCSX),"Herndon, VA, United States",http://www.dcswingexperience.com,November 2026,2026-11-01,2026,11,2026-11
-68,The Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2026,2026-11-01,2026,11,2026-11
-13,Chicago Classic,"Chicago, IL, United States",,March 2010,2010-03-01,2010,3,2010-03
+68,The Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2026,2026-11-01,2026,11,2026-11
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2026,2026-11-01,2026,11,2026-11
+238,Winter White,"Oslo, Norway",http://www.winterwhite.no,December 2026,2026-12-01,2026,12,2026-12
 231,Trilogy Swing,"Raleigh, NC, United States",http://www.trilogywcs.com,September 2026,2026-09-01,2026,9,2026-09
 255,Indy Dance Explosion,"Fort Wayne, IN, United States",http://www.indydancex.com,June 2025,2025-06-01,2025,6,2025-06
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1991,1991-07-01,1991,7,1991-07
@@ -1985,6 +1985,8 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2008,2008-02-01,2008,2,2008-02
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2009,2009-02-01,2009,2,2009-02
 12,Capital Swing Dance Convention,"Sacramento, CA, United States",http://www.capitalswingconvention.com,February 2010,2010-02-01,2010,2,2010-02
+13,Chicago Classic,"Chicago, IL, United States",,March 1997,1997-03-01,1997,3,1997-03
+13,Chicago Classic,"Chicago, IL, United States",,March 1998,1998-03-01,1998,3,1998-03
 14,Country Boogie,"Buena Park, CA, United States",,February 1994,1994-02-01,1994,2,1994-02
 14,Country Boogie,"Buena Park, CA, United States",,February 1995,1995-02-01,1995,2,1995-02
 14,Country Boogie,"Buena Park, CA, United States",,February 1996,1996-02-01,1996,2,1996-02
@@ -2043,7 +2045,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 1995,1995-05-01,1995,5,1995-05
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 1996,1996-05-01,1996,5,1996-05
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 1997,1997-05-01,1997,5,1997-05
-20,FreZno Dance Classic,"Fresno, CA, United States",,May 1998,1998-05-01,1998,5,1998-05
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 1999,1999-05-01,1999,5,1999-05
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 2000,2000-05-01,2000,5,2000-05
 20,FreZno Dance Classic,"Fresno, CA, United States",,May 2001,2001-05-01,2001,5,2001-05
@@ -2330,7 +2331,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2002,2002-11-01,2002,11,2002-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2003,2003-11-01,2003,11,2003-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2004,2004-11-01,2004,11,2004-11
-70,Virginia State Open,"Herndon, VA, United States",,September 1999,1999-09-01,1999,9,1999-09
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2005,2005-11-01,2005,11,2005-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2006,2006-11-01,2006,11,2006-11
 63,Swingin' New England Dance Festival,"Newton (Boston), MA, United States",,November 2007,2007-11-01,2007,11,2007-11
@@ -2370,18 +2370,18 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 67,Americas Classic,"Houston, TX, United States",,May 2007,2007-05-01,2007,5,2007-05
 67,Americas Classic,"Houston, TX, United States",,May 2008,2008-05-01,2008,5,2008-05
 67,Americas Classic,"Houston, TX, United States",,May 2009,2009-05-01,2009,5,2009-05
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1992,1992-11-01,1992,11,1992-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1993,1993-11-01,1993,11,1993-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1994,1994-11-01,1994,11,1994-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1995,1995-11-01,1995,11,1995-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1996,1996-11-01,1996,11,1996-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 1997,1997-11-01,1997,11,1997-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2000,2000-11-01,2000,11,2000-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2005,2005-11-01,2005,11,2005-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2006,2006-11-01,2006,11,2006-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2007,2007-11-01,2007,11,2007-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2008,2008-11-01,2008,11,2008-11
-68,US Open Swing Dance Championships,"Los Angeles, CA, United States",http://www.theopenswing.com,November 2009,2009-11-01,2009,11,2009-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1992,1992-11-01,1992,11,1992-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1993,1993-11-01,1993,11,1993-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1994,1994-11-01,1994,11,1994-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1995,1995-11-01,1995,11,1995-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1996,1996-11-01,1996,11,1996-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 1997,1997-11-01,1997,11,1997-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2000,2000-11-01,2000,11,2000-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2005,2005-11-01,2005,11,2005-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2006,2006-11-01,2006,11,2006-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2007,2007-11-01,2007,11,2007-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2008,2008-11-01,2008,11,2008-11
+68,US Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2009,2009-11-01,2009,11,2009-11
 69,Valley DanceFest,"Modesto, CA, United States",,September 1999,1999-09-01,1999,9,1999-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1993,1993-09-01,1993,9,1993-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1994,1994-09-01,1994,9,1994-09
@@ -2389,6 +2389,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 70,Virginia State Open,"Herndon, VA, United States",,September 1996,1996-09-01,1996,9,1996-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1997,1997-09-01,1997,9,1997-09
 70,Virginia State Open,"Herndon, VA, United States",,September 1998,1998-09-01,1998,9,1998-09
+70,Virginia State Open,"Herndon, VA, United States",,September 1999,1999-09-01,1999,9,1999-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2000,2000-09-01,2000,9,2000-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2001,2001-09-01,2001,9,2001-09
 70,Virginia State Open,"Herndon, VA, United States",,September 2002,2002-09-01,2002,9,2002-09

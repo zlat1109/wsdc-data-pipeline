@@ -1093,6 +1093,7 @@ dancer_id,role,dance,level,total_points,update_date
 511,Follower,West Coast Swing,Advanced,3,2026-06-10
 512,Follower,West Coast Swing,Novice,6,2026-06-10
 512,Follower,West Coast Swing,Novice,8,2026-12-04
+512,Follower,West Coast Swing,Novice,6,2026-12-07
 513,Follower,West Coast Swing,Advanced,4,2026-06-10
 514,Follower,West Coast Swing,Advanced,8,2026-06-10
 515,Follower,West Coast Swing,Advanced,14,2026-06-10
@@ -9258,6 +9259,7 @@ dancer_id,role,dance,level,total_points,update_date
 4533,Leader,West Coast Swing,Advanced,54,2026-10-05
 4533,Leader,West Coast Swing,Advanced,55,2026-10-26
 4533,Leader,West Coast Swing,Advanced,56,2026-11-03
+4533,Leader,West Coast Swing,Advanced,58,2026-12-07
 4533,Leader,West Coast Swing,Intermediate,34,2026-06-10
 4533,Leader,West Coast Swing,Novice,25,2026-06-10
 4533,Leader,West Coast Swing,Sophisticated,67,2026-06-10
@@ -18703,6 +18705,7 @@ dancer_id,role,dance,level,total_points,update_date
 8993,Follower,West Coast Swing,Newcomer,7,2026-06-10
 8994,Follower,West Coast Swing,Newcomer,4,2026-06-10
 8994,Follower,West Coast Swing,Newcomer,6,2026-12-04
+8994,Follower,West Coast Swing,Newcomer,4,2026-12-07
 8995,Leader,West Coast Swing,Newcomer,1,2026-06-10
 8995,Leader,West Coast Swing,Novice,17,2026-06-10
 8996,Follower,West Coast Swing,Newcomer,6,2026-06-10
@@ -24710,6 +24713,7 @@ dancer_id,role,dance,level,total_points,update_date
 11586,Leader,West Coast Swing,Novice,18,2026-06-10
 11587,Follower,West Coast Swing,Novice,7,2026-06-10
 11588,Follower,West Coast Swing,Advanced,11,2026-06-10
+11588,Follower,West Coast Swing,Advanced,21,2026-12-07
 11588,Follower,West Coast Swing,Intermediate,36,2026-06-10
 11588,Follower,West Coast Swing,Novice,16,2026-06-10
 11589,Follower,West Coast Swing,Newcomer,10,2026-06-10
@@ -27531,6 +27535,7 @@ dancer_id,role,dance,level,total_points,update_date
 12875,Leader,West Coast Swing,Advanced,24,2026-09-22
 12875,Leader,West Coast Swing,Advanced,26,2026-10-05
 12875,Leader,West Coast Swing,Advanced,27,2026-11-05
+12875,Leader,West Coast Swing,Advanced,28,2026-12-07
 12875,Leader,West Coast Swing,Intermediate,29,2026-06-10
 12875,Leader,West Coast Swing,Novice,15,2026-06-10
 12875,Leader,West Coast Swing,Sophisticated,47,2026-06-10
@@ -28260,6 +28265,7 @@ dancer_id,role,dance,level,total_points,update_date
 13254,Follower,West Coast Swing,Advanced,9,2026-06-10
 13254,Follower,West Coast Swing,Advanced,11,2026-08-17
 13254,Follower,West Coast Swing,Advanced,12,2026-10-05
+13254,Follower,West Coast Swing,Advanced,13,2026-12-07
 13254,Follower,West Coast Swing,Intermediate,33,2026-06-10
 13254,Follower,West Coast Swing,Newcomer,6,2026-06-10
 13254,Follower,West Coast Swing,Novice,18,2026-06-10
@@ -29228,10 +29234,12 @@ dancer_id,role,dance,level,total_points,update_date
 13706,Leader,West Coast Swing,Advanced,41,2026-09-22
 13706,Leader,West Coast Swing,Advanced,51,2026-10-05
 13706,Leader,West Coast Swing,Advanced,57,2026-11-05
+13706,Leader,West Coast Swing,Advanced,61,2026-12-07
 13706,Leader,West Coast Swing,Intermediate,31,2026-06-10
 13706,Leader,West Coast Swing,Newcomer,4,2026-06-10
 13706,Leader,West Coast Swing,Novice,16,2026-06-10
 13707,Follower,West Coast Swing,Newcomer,4,2026-06-10
+13708,Leader,West Coast Swing,Intermediate,1,2026-12-07
 13708,Leader,West Coast Swing,Master,18,2026-06-10
 13708,Leader,West Coast Swing,Master,19,2026-07-20
 13708,Leader,West Coast Swing,Master,22,2026-08-17
@@ -30588,6 +30596,7 @@ dancer_id,role,dance,level,total_points,update_date
 14313,Follower,West Coast Swing,All-Star,2,2026-06-10
 14313,Follower,West Coast Swing,All-Star,5,2026-11-03
 14313,Follower,West Coast Swing,All-Star,9,2026-11-16
+14313,Follower,West Coast Swing,All-Star,11,2026-12-07
 14313,Follower,West Coast Swing,Intermediate,32,2026-06-10
 14313,Follower,West Coast Swing,Novice,20,2026-06-10
 14314,Follower,West Coast Swing,Newcomer,1,2026-06-10
@@ -30627,6 +30636,7 @@ dancer_id,role,dance,level,total_points,update_date
 14335,Follower,West Coast Swing,Newcomer,1,2026-06-10
 14336,Follower,West Coast Swing,Advanced,69,2026-06-10
 14336,Follower,West Coast Swing,All-Star,7,2026-06-10
+14336,Follower,West Coast Swing,All-Star,15,2026-12-07
 14336,Follower,West Coast Swing,Intermediate,35,2026-06-10
 14336,Follower,West Coast Swing,Newcomer,1,2026-06-10
 14336,Follower,West Coast Swing,Novice,22,2026-06-10
@@ -31166,6 +31176,7 @@ dancer_id,role,dance,level,total_points,update_date
 14614,Follower,West Coast Swing,All-Star,83,2026-09-15
 14614,Follower,West Coast Swing,All-Star,84,2026-09-23
 14614,Follower,West Coast Swing,All-Star,90,2026-10-26
+14614,Follower,West Coast Swing,All-Star,94,2026-12-07
 14614,Follower,West Coast Swing,Intermediate,31,2026-06-10
 14614,Follower,West Coast Swing,Newcomer,5,2026-06-10
 14614,Follower,West Coast Swing,Novice,16,2026-06-10
@@ -31494,6 +31505,7 @@ dancer_id,role,dance,level,total_points,update_date
 14765,Leader,West Coast Swing,All-Star,76,2026-10-21
 14765,Leader,West Coast Swing,All-Star,80,2026-10-28
 14765,Leader,West Coast Swing,All-Star,88,2026-11-03
+14765,Leader,West Coast Swing,All-Star,91,2026-12-07
 14765,Leader,West Coast Swing,Intermediate,40,2026-06-10
 14765,Leader,West Coast Swing,Novice,22,2026-06-10
 14766,Leader,West Coast Swing,Advanced,49,2026-06-10
@@ -31591,6 +31603,7 @@ dancer_id,role,dance,level,total_points,update_date
 14811,Follower,West Coast Swing,All-Star,18,2026-06-10
 14811,Follower,West Coast Swing,All-Star,19,2026-07-04
 14811,Follower,West Coast Swing,All-Star,20,2026-08-31
+14811,Follower,West Coast Swing,All-Star,21,2026-12-07
 14811,Follower,West Coast Swing,Intermediate,34,2026-06-10
 14811,Follower,West Coast Swing,Newcomer,4,2026-06-10
 14811,Follower,West Coast Swing,Novice,25,2026-06-10
@@ -31639,6 +31652,7 @@ dancer_id,role,dance,level,total_points,update_date
 14837,Leader,West Coast Swing,All-Star,29,2026-06-10
 14837,Leader,West Coast Swing,All-Star,32,2026-09-22
 14837,Leader,West Coast Swing,All-Star,33,2026-10-05
+14837,Leader,West Coast Swing,All-Star,39,2026-12-07
 14837,Leader,West Coast Swing,Intermediate,30,2026-06-10
 14837,Leader,West Coast Swing,Novice,15,2026-06-10
 14838,Leader,West Coast Swing,Novice,9,2026-06-10
@@ -32283,6 +32297,7 @@ dancer_id,role,dance,level,total_points,update_date
 15173,Follower,West Coast Swing,All-Star,13,2026-06-10
 15173,Follower,West Coast Swing,All-Star,21,2026-06-17
 15173,Follower,West Coast Swing,All-Star,25,2026-11-03
+15173,Follower,West Coast Swing,All-Star,35,2026-12-07
 15173,Follower,West Coast Swing,Intermediate,31,2026-06-10
 15173,Follower,West Coast Swing,Novice,25,2026-06-10
 15174,Leader,West Coast Swing,Newcomer,5,2026-06-10
@@ -32498,6 +32513,7 @@ dancer_id,role,dance,level,total_points,update_date
 15279,Leader,West Coast Swing,Novice,4,2026-06-10
 15280,Follower,West Coast Swing,Advanced,65,2026-06-10
 15280,Follower,West Coast Swing,All-Star,1,2026-09-29
+15280,Follower,West Coast Swing,All-Star,2,2026-12-07
 15280,Follower,West Coast Swing,Intermediate,36,2026-06-10
 15280,Follower,West Coast Swing,Newcomer,4,2026-06-10
 15280,Follower,West Coast Swing,Novice,25,2026-06-10
@@ -32533,6 +32549,7 @@ dancer_id,role,dance,level,total_points,update_date
 15290,Follower,West Coast Swing,All-Star,8,2026-07-20
 15290,Follower,West Coast Swing,All-Star,9,2026-09-23
 15290,Follower,West Coast Swing,All-Star,11,2026-09-29
+15290,Follower,West Coast Swing,All-Star,12,2026-12-07
 15290,Follower,West Coast Swing,Intermediate,35,2026-06-10
 15290,Follower,West Coast Swing,Novice,25,2026-06-10
 15290,Leader,West Coast Swing,Intermediate,2,2026-06-10
@@ -33207,6 +33224,7 @@ dancer_id,role,dance,level,total_points,update_date
 15593,Follower,West Coast Swing,Sophisticated,76,2026-09-09
 15594,Follower,West Coast Swing,Novice,12,2026-06-10
 15596,Leader,West Coast Swing,Advanced,3,2026-10-05
+15596,Leader,West Coast Swing,Advanced,4,2026-12-07
 15596,Leader,West Coast Swing,Intermediate,41,2026-06-10
 15596,Leader,West Coast Swing,Juniors,5,2026-06-10
 15596,Leader,West Coast Swing,Novice,23,2026-06-10
@@ -33450,6 +33468,7 @@ dancer_id,role,dance,level,total_points,update_date
 15707,Follower,West Coast Swing,Newcomer,1,2026-06-10
 15707,Follower,West Coast Swing,Novice,16,2026-06-10
 15707,Follower,West Coast Swing,Novice,28,2026-09-23
+15707,Follower,West Coast Swing,Novice,30,2026-12-07
 15708,Leader,West Coast Swing,Intermediate,39,2026-06-10
 15708,Leader,West Coast Swing,Novice,15,2026-06-10
 15709,Follower,West Coast Swing,Intermediate,2,2026-06-10
@@ -34751,6 +34770,7 @@ dancer_id,role,dance,level,total_points,update_date
 16305,Leader,West Coast Swing,Newcomer,5,2026-06-10
 16307,Leader,West Coast Swing,Advanced,62,2026-06-10
 16307,Leader,West Coast Swing,All-Star,3,2026-09-29
+16307,Leader,West Coast Swing,All-Star,5,2026-12-07
 16307,Leader,West Coast Swing,Intermediate,39,2026-06-10
 16307,Leader,West Coast Swing,Newcomer,4,2026-06-10
 16307,Leader,West Coast Swing,Novice,17,2026-06-10
@@ -35659,6 +35679,7 @@ dancer_id,role,dance,level,total_points,update_date
 16775,Follower,West Coast Swing,Advanced,20,2026-08-17
 16775,Follower,West Coast Swing,Advanced,35,2026-09-14
 16775,Follower,West Coast Swing,Advanced,43,2026-10-05
+16775,Follower,West Coast Swing,Advanced,44,2026-12-07
 16775,Follower,West Coast Swing,Intermediate,30,2026-06-10
 16775,Follower,West Coast Swing,Novice,19,2026-06-10
 16775,Follower,West Coast Swing,Sophisticated,28,2026-06-10
@@ -35914,6 +35935,7 @@ dancer_id,role,dance,level,total_points,update_date
 16887,Follower,West Coast Swing,Advanced,30,2026-10-06
 16887,Follower,West Coast Swing,Advanced,31,2026-10-28
 16887,Follower,West Coast Swing,Advanced,41,2026-11-03
+16887,Follower,West Coast Swing,Advanced,42,2026-12-07
 16887,Follower,West Coast Swing,Intermediate,32,2026-06-10
 16887,Follower,West Coast Swing,Novice,17,2026-06-10
 16888,Leader,West Coast Swing,Novice,16,2026-06-10
@@ -36067,6 +36089,7 @@ dancer_id,role,dance,level,total_points,update_date
 16956,Leader,West Coast Swing,Sophisticated,26,2026-06-10
 16956,Leader,West Coast Swing,Sophisticated,32,2026-09-09
 16959,Follower,West Coast Swing,Novice,3,2026-06-10
+16959,Follower,West Coast Swing,Novice,5,2026-12-07
 16959,Leader,West Coast Swing,Advanced,14,2026-06-10
 16959,Leader,West Coast Swing,Advanced,20,2026-06-23
 16959,Leader,West Coast Swing,Advanced,30,2026-10-21
@@ -37232,6 +37255,7 @@ dancer_id,role,dance,level,total_points,update_date
 17481,Follower,West Coast Swing,Master,3,2026-06-10
 17481,Follower,West Coast Swing,Novice,9,2026-06-10
 17482,Leader,West Coast Swing,Advanced,4,2026-06-10
+17482,Leader,West Coast Swing,Advanced,5,2026-12-07
 17482,Leader,West Coast Swing,Intermediate,37,2026-06-10
 17482,Leader,West Coast Swing,Newcomer,3,2026-06-10
 17482,Leader,West Coast Swing,Novice,21,2026-06-10
@@ -38692,6 +38716,7 @@ dancer_id,role,dance,level,total_points,update_date
 18180,Follower,West Coast Swing,Advanced,5,2026-07-16
 18180,Follower,West Coast Swing,Advanced,6,2026-10-21
 18180,Follower,West Coast Swing,Advanced,7,2026-11-10
+18180,Follower,West Coast Swing,Advanced,8,2026-12-07
 18180,Follower,West Coast Swing,Intermediate,34,2026-06-10
 18180,Follower,West Coast Swing,Novice,16,2026-06-10
 18180,Follower,West Coast Swing,Sophisticated,77,2026-06-10
@@ -38827,6 +38852,7 @@ dancer_id,role,dance,level,total_points,update_date
 18232,Follower,West Coast Swing,Advanced,20,2026-10-06
 18232,Follower,West Coast Swing,Advanced,22,2026-10-26
 18232,Follower,West Coast Swing,Advanced,23,2026-11-05
+18232,Follower,West Coast Swing,Advanced,38,2026-12-07
 18232,Follower,West Coast Swing,Intermediate,40,2026-06-10
 18232,Follower,West Coast Swing,Newcomer,1,2026-06-10
 18232,Follower,West Coast Swing,Novice,16,2026-06-10
@@ -39570,6 +39596,7 @@ dancer_id,role,dance,level,total_points,update_date
 18580,Leader,West Coast Swing,All-Star,33,2026-08-05
 18580,Leader,West Coast Swing,All-Star,39,2026-09-22
 18580,Leader,West Coast Swing,All-Star,41,2026-10-05
+18580,Leader,West Coast Swing,All-Star,42,2026-12-07
 18580,Leader,West Coast Swing,Intermediate,32,2026-06-10
 18580,Leader,West Coast Swing,Newcomer,2,2026-06-10
 18580,Leader,West Coast Swing,Novice,30,2026-06-10
@@ -39736,6 +39763,7 @@ dancer_id,role,dance,level,total_points,update_date
 18665,Follower,West Coast Swing,All-Star,36,2026-07-27
 18665,Follower,West Coast Swing,All-Star,42,2026-11-03
 18665,Follower,West Coast Swing,All-Star,48,2026-11-16
+18665,Follower,West Coast Swing,All-Star,49,2026-12-07
 18665,Follower,West Coast Swing,Intermediate,30,2026-06-10
 18665,Follower,West Coast Swing,Newcomer,10,2026-06-10
 18665,Follower,West Coast Swing,Novice,28,2026-06-10
@@ -39767,6 +39795,7 @@ dancer_id,role,dance,level,total_points,update_date
 18678,Leader,West Coast Swing,Advanced,39,2026-06-10
 18678,Leader,West Coast Swing,Advanced,40,2026-11-03
 18678,Leader,West Coast Swing,Advanced,41,2026-11-16
+18678,Leader,West Coast Swing,Advanced,49,2026-12-07
 18678,Leader,West Coast Swing,Intermediate,33,2026-06-10
 18678,Leader,West Coast Swing,Novice,16,2026-06-10
 18679,Follower,West Coast Swing,Advanced,1,2026-06-10
@@ -41074,6 +41103,7 @@ dancer_id,role,dance,level,total_points,update_date
 19357,Follower,West Coast Swing,Novice,19,2026-06-10
 19358,Leader,West Coast Swing,Advanced,5,2026-06-10
 19358,Leader,West Coast Swing,Advanced,6,2026-08-17
+19358,Leader,West Coast Swing,Advanced,16,2026-12-07
 19358,Leader,West Coast Swing,Intermediate,30,2026-06-10
 19358,Leader,West Coast Swing,Newcomer,3,2026-06-10
 19358,Leader,West Coast Swing,Novice,27,2026-06-10
@@ -41593,6 +41623,7 @@ dancer_id,role,dance,level,total_points,update_date
 19632,Follower,West Coast Swing,Newcomer,1,2026-06-10
 19633,Follower,West Coast Swing,Newcomer,1,2026-06-10
 19634,Follower,West Coast Swing,Intermediate,17,2026-06-10
+19634,Follower,West Coast Swing,Intermediate,18,2026-12-07
 19634,Follower,West Coast Swing,Novice,20,2026-06-10
 19635,Follower,West Coast Swing,Intermediate,16,2026-06-10
 19635,Follower,West Coast Swing,Intermediate,26,2026-08-17
@@ -42495,6 +42526,7 @@ dancer_id,role,dance,level,total_points,update_date
 20111,Leader,West Coast Swing,Advanced,64,2026-06-10
 20111,Leader,West Coast Swing,All-Star,18,2026-06-10
 20111,Leader,West Coast Swing,All-Star,20,2026-08-17
+20111,Leader,West Coast Swing,All-Star,24,2026-12-07
 20111,Leader,West Coast Swing,Intermediate,30,2026-06-10
 20111,Leader,West Coast Swing,Novice,16,2026-06-10
 20112,Leader,West Coast Swing,Advanced,1,2026-08-10
@@ -42537,6 +42569,7 @@ dancer_id,role,dance,level,total_points,update_date
 20118,Follower,West Coast Swing,Novice,29,2026-06-10
 20119,Follower,West Coast Swing,Novice,1,2026-06-10
 20120,Follower,West Coast Swing,Advanced,10,2026-06-10
+20120,Follower,West Coast Swing,Advanced,11,2026-12-07
 20120,Follower,West Coast Swing,Intermediate,30,2026-06-10
 20120,Follower,West Coast Swing,Novice,23,2026-06-10
 20121,Follower,West Coast Swing,Novice,1,2026-06-10
@@ -43491,6 +43524,7 @@ dancer_id,role,dance,level,total_points,update_date
 20494,Leader,West Coast Swing,Intermediate,23,2026-09-01
 20494,Leader,West Coast Swing,Novice,28,2026-06-10
 20495,Leader,West Coast Swing,Advanced,3,2026-06-10
+20495,Leader,West Coast Swing,Advanced,9,2026-12-07
 20495,Leader,West Coast Swing,Intermediate,37,2026-06-10
 20495,Leader,West Coast Swing,Novice,16,2026-06-10
 20496,Leader,West Coast Swing,Newcomer,3,2026-06-10
@@ -43612,6 +43646,7 @@ dancer_id,role,dance,level,total_points,update_date
 20540,Leader,West Coast Swing,Newcomer,1,2026-06-10
 20541,Follower,West Coast Swing,Newcomer,4,2026-06-10
 20541,Follower,West Coast Swing,Novice,1,2026-09-29
+20541,Follower,West Coast Swing,Novice,3,2026-12-07
 20542,Follower,West Coast Swing,Intermediate,2,2026-06-10
 20542,Follower,West Coast Swing,Newcomer,2,2026-06-10
 20542,Follower,West Coast Swing,Novice,25,2026-06-10
@@ -43785,6 +43820,7 @@ dancer_id,role,dance,level,total_points,update_date
 20602,Follower,West Coast Swing,Advanced,5,2026-07-04
 20602,Follower,West Coast Swing,Advanced,9,2026-10-26
 20602,Follower,West Coast Swing,Advanced,21,2026-11-16
+20602,Follower,West Coast Swing,Advanced,33,2026-12-07
 20602,Follower,West Coast Swing,Intermediate,30,2026-06-10
 20602,Follower,West Coast Swing,Newcomer,1,2026-06-10
 20602,Follower,West Coast Swing,Novice,32,2026-06-10
@@ -43813,6 +43849,7 @@ dancer_id,role,dance,level,total_points,update_date
 20608,Follower,West Coast Swing,Advanced,5,2026-07-04
 20608,Follower,West Coast Swing,Advanced,11,2026-10-21
 20608,Follower,West Coast Swing,Advanced,12,2026-10-26
+20608,Follower,West Coast Swing,Advanced,13,2026-12-07
 20608,Follower,West Coast Swing,Intermediate,31,2026-06-10
 20608,Follower,West Coast Swing,Novice,28,2026-06-10
 20609,Follower,West Coast Swing,Advanced,7,2026-06-10
@@ -44394,6 +44431,7 @@ dancer_id,role,dance,level,total_points,update_date
 20832,Leader,West Coast Swing,Advanced,47,2026-08-10
 20832,Leader,West Coast Swing,Advanced,48,2026-09-14
 20832,Leader,West Coast Swing,Advanced,50,2026-10-06
+20832,Leader,West Coast Swing,Advanced,51,2026-12-07
 20832,Leader,West Coast Swing,Intermediate,47,2026-06-10
 20832,Leader,West Coast Swing,Newcomer,10,2026-06-10
 20832,Leader,West Coast Swing,Novice,24,2026-06-10
@@ -44796,6 +44834,7 @@ dancer_id,role,dance,level,total_points,update_date
 20980,Follower,West Coast Swing,Advanced,60,2026-09-14
 20980,Follower,West Coast Swing,Advanced,70,2026-09-22
 20980,Follower,West Coast Swing,Advanced,85,2026-11-05
+20980,Follower,West Coast Swing,All-Star,6,2026-12-07
 20980,Follower,West Coast Swing,Intermediate,30,2026-06-10
 20980,Follower,West Coast Swing,Newcomer,6,2026-06-10
 20980,Follower,West Coast Swing,Novice,20,2026-06-10
@@ -44896,6 +44935,7 @@ dancer_id,role,dance,level,total_points,update_date
 21019,Leader,West Coast Swing,Intermediate,13,2026-07-04
 21019,Leader,West Coast Swing,Intermediate,14,2026-08-04
 21019,Leader,West Coast Swing,Intermediate,15,2026-11-16
+21019,Leader,West Coast Swing,Intermediate,21,2026-12-07
 21019,Leader,West Coast Swing,Novice,27,2026-06-10
 21020,Follower,West Coast Swing,Advanced,6,2026-07-04
 21020,Follower,West Coast Swing,Advanced,7,2026-09-22
@@ -45277,6 +45317,7 @@ dancer_id,role,dance,level,total_points,update_date
 21181,Leader,West Coast Swing,Newcomer,6,2026-06-10
 21181,Leader,West Coast Swing,Novice,16,2026-06-10
 21182,Leader,West Coast Swing,Intermediate,3,2026-06-10
+21182,Leader,West Coast Swing,Intermediate,4,2026-12-07
 21182,Leader,West Coast Swing,Newcomer,4,2026-06-10
 21182,Leader,West Coast Swing,Novice,23,2026-06-10
 21182,Leader,West Coast Swing,Sophisticated,2,2026-06-10
@@ -45313,6 +45354,7 @@ dancer_id,role,dance,level,total_points,update_date
 21199,Follower,West Coast Swing,Intermediate,9,2026-06-10
 21199,Follower,West Coast Swing,Intermediate,15,2026-07-15
 21199,Follower,West Coast Swing,Intermediate,23,2026-11-03
+21199,Follower,West Coast Swing,Intermediate,35,2026-12-07
 21199,Follower,West Coast Swing,Novice,22,2026-06-10
 21199,Leader,West Coast Swing,Novice,1,2026-06-10
 21199,Leader,West Coast Swing,Novice,2,2026-11-03
@@ -45645,6 +45687,7 @@ dancer_id,role,dance,level,total_points,update_date
 21319,Follower,West Coast Swing,Intermediate,25,2026-08-17
 21319,Follower,West Coast Swing,Intermediate,27,2026-10-05
 21319,Follower,West Coast Swing,Intermediate,28,2026-11-03
+21319,Follower,West Coast Swing,Intermediate,29,2026-12-07
 21319,Follower,West Coast Swing,Newcomer,1,2026-06-10
 21319,Follower,West Coast Swing,Novice,19,2026-06-10
 21319,Follower,West Coast Swing,Sophisticated,2,2026-06-10
@@ -46237,6 +46280,7 @@ dancer_id,role,dance,level,total_points,update_date
 21598,Leader,West Coast Swing,Intermediate,21,2026-07-09
 21598,Leader,West Coast Swing,Intermediate,22,2026-08-26
 21598,Leader,West Coast Swing,Intermediate,23,2026-11-05
+21598,Leader,West Coast Swing,Intermediate,24,2026-12-07
 21598,Leader,West Coast Swing,Newcomer,1,2026-06-10
 21598,Leader,West Coast Swing,Novice,19,2026-06-10
 21598,Leader,West Coast Swing,Sophisticated,1,2026-06-23
@@ -46556,12 +46600,14 @@ dancer_id,role,dance,level,total_points,update_date
 21723,Follower,West Coast Swing,Advanced,24,2026-06-10
 21723,Follower,West Coast Swing,Advanced,25,2026-08-17
 21723,Follower,West Coast Swing,Advanced,31,2026-11-03
+21723,Follower,West Coast Swing,Advanced,37,2026-12-07
 21723,Follower,West Coast Swing,Intermediate,30,2026-06-10
 21723,Follower,West Coast Swing,Novice,22,2026-06-10
 21723,Leader,West Coast Swing,Newcomer,1,2026-06-10
 21723,Leader,West Coast Swing,Novice,5,2026-06-10
 21724,Follower,West Coast Swing,Newcomer,6,2026-06-10
 21725,Follower,West Coast Swing,Intermediate,29,2026-06-10
+21725,Follower,West Coast Swing,Intermediate,39,2026-12-07
 21725,Follower,West Coast Swing,Newcomer,4,2026-06-10
 21725,Follower,West Coast Swing,Novice,29,2026-06-10
 21725,Follower,West Coast Swing,Sophisticated,29,2026-06-10
@@ -46898,6 +46944,7 @@ dancer_id,role,dance,level,total_points,update_date
 21879,Follower,West Coast Swing,Advanced,39,2026-10-05
 21879,Follower,West Coast Swing,Advanced,40,2026-11-03
 21879,Follower,West Coast Swing,Advanced,55,2026-11-16
+21879,Follower,West Coast Swing,Advanced,56,2026-12-07
 21879,Follower,West Coast Swing,Intermediate,37,2026-06-10
 21879,Follower,West Coast Swing,Newcomer,1,2026-06-10
 21879,Follower,West Coast Swing,Novice,17,2026-06-10
@@ -47666,6 +47713,7 @@ dancer_id,role,dance,level,total_points,update_date
 22227,Leader,West Coast Swing,Advanced,70,2026-10-05
 22227,Leader,West Coast Swing,Advanced,76,2026-10-21
 22227,Leader,West Coast Swing,Advanced,77,2026-11-05
+22227,Leader,West Coast Swing,Advanced,78,2026-12-07
 22227,Leader,West Coast Swing,Intermediate,38,2026-06-10
 22227,Leader,West Coast Swing,Newcomer,8,2026-06-10
 22227,Leader,West Coast Swing,Novice,40,2026-06-10
@@ -48067,6 +48115,7 @@ dancer_id,role,dance,level,total_points,update_date
 22414,Follower,West Coast Swing,All-Star,12,2026-08-10
 22414,Follower,West Coast Swing,All-Star,15,2026-10-21
 22414,Follower,West Coast Swing,All-Star,21,2026-10-28
+22414,Follower,West Coast Swing,All-Star,22,2026-12-07
 22414,Follower,West Coast Swing,Intermediate,33,2026-06-10
 22414,Follower,West Coast Swing,Newcomer,6,2026-06-10
 22414,Follower,West Coast Swing,Novice,21,2026-06-10
@@ -48776,6 +48825,7 @@ dancer_id,role,dance,level,total_points,update_date
 22710,Follower,West Coast Swing,Newcomer,8,2026-06-10
 22710,Follower,West Coast Swing,Novice,6,2026-08-31
 22710,Follower,West Coast Swing,Novice,8,2026-11-05
+22710,Follower,West Coast Swing,Novice,24,2026-12-07
 22711,Follower,West Coast Swing,Newcomer,6,2026-06-10
 22712,Follower,West Coast Swing,Newcomer,4,2026-06-10
 22713,Follower,West Coast Swing,Intermediate,8,2026-08-24
@@ -48785,6 +48835,7 @@ dancer_id,role,dance,level,total_points,update_date
 22715,Follower,West Coast Swing,Newcomer,1,2026-06-10
 22716,Follower,West Coast Swing,Newcomer,1,2026-06-10
 22717,Follower,West Coast Swing,Newcomer,1,2026-06-10
+22717,Leader,West Coast Swing,Newcomer,6,2026-12-07
 22718,Follower,West Coast Swing,Newcomer,1,2026-06-10
 22718,Leader,West Coast Swing,Newcomer,8,2026-06-10
 22720,Follower,West Coast Swing,Newcomer,1,2026-06-10
@@ -48999,6 +49050,7 @@ dancer_id,role,dance,level,total_points,update_date
 22817,Leader,West Coast Swing,Novice,16,2026-06-10
 22818,Follower,West Coast Swing,Intermediate,10,2026-06-10
 22818,Follower,West Coast Swing,Intermediate,11,2026-07-15
+22818,Follower,West Coast Swing,Intermediate,12,2026-12-07
 22818,Follower,West Coast Swing,Novice,22,2026-06-10
 22819,Follower,West Coast Swing,Intermediate,28,2026-06-10
 22819,Follower,West Coast Swing,Intermediate,29,2026-07-09
@@ -50416,6 +50468,7 @@ dancer_id,role,dance,level,total_points,update_date
 23461,Follower,West Coast Swing,Newcomer,2,2026-06-10
 23462,Follower,West Coast Swing,Newcomer,1,2026-06-10
 23463,Follower,West Coast Swing,Novice,32,2026-06-10
+23464,Follower,West Coast Swing,Advanced,8,2026-12-07
 23464,Follower,West Coast Swing,Intermediate,32,2026-06-10
 23464,Follower,West Coast Swing,Novice,20,2026-06-10
 23466,Leader,West Coast Swing,Intermediate,1,2026-06-10
@@ -50715,6 +50768,7 @@ dancer_id,role,dance,level,total_points,update_date
 23611,Leader,West Coast Swing,Novice,12,2026-06-10
 23611,Leader,West Coast Swing,Novice,27,2026-08-05
 23612,Leader,West Coast Swing,Newcomer,4,2026-06-10
+23613,Leader,West Coast Swing,Intermediate,1,2026-12-07
 23613,Leader,West Coast Swing,Newcomer,3,2026-06-10
 23613,Leader,West Coast Swing,Novice,29,2026-06-10
 23614,Leader,West Coast Swing,Newcomer,2,2026-06-10
@@ -51383,6 +51437,7 @@ dancer_id,role,dance,level,total_points,update_date
 23947,Follower,West Coast Swing,Newcomer,1,2026-06-10
 23947,Follower,West Coast Swing,Novice,2,2026-08-10
 23947,Follower,West Coast Swing,Novice,8,2026-09-29
+23947,Follower,West Coast Swing,Novice,10,2026-12-07
 23947,Leader,West Coast Swing,Newcomer,8,2026-07-04
 23948,Follower,West Coast Swing,Newcomer,1,2026-06-10
 23949,Follower,West Coast Swing,Intermediate,12,2026-06-10
@@ -51760,6 +51815,7 @@ dancer_id,role,dance,level,total_points,update_date
 24114,Follower,West Coast Swing,Novice,1,2026-06-10
 24115,Leader,West Coast Swing,Newcomer,4,2026-06-10
 24115,Leader,West Coast Swing,Novice,1,2026-06-10
+24115,Leader,West Coast Swing,Novice,13,2026-12-07
 24116,Leader,West Coast Swing,Advanced,1,2026-10-21
 24116,Leader,West Coast Swing,Intermediate,12,2026-06-10
 24116,Leader,West Coast Swing,Intermediate,20,2026-07-16
@@ -52016,6 +52072,7 @@ dancer_id,role,dance,level,total_points,update_date
 24237,Leader,West Coast Swing,Newcomer,4,2026-06-10
 24237,Leader,West Coast Swing,Novice,11,2026-06-10
 24237,Leader,West Coast Swing,Novice,12,2026-11-16
+24237,Leader,West Coast Swing,Novice,14,2026-12-07
 24238,Leader,West Coast Swing,Newcomer,2,2026-06-10
 24239,Leader,West Coast Swing,Newcomer,1,2026-06-10
 24240,Leader,West Coast Swing,Newcomer,1,2026-06-10
@@ -52360,6 +52417,7 @@ dancer_id,role,dance,level,total_points,update_date
 24384,Leader,West Coast Swing,Newcomer,1,2026-06-10
 24385,Leader,West Coast Swing,Intermediate,1,2026-06-10
 24385,Leader,West Coast Swing,Intermediate,2,2026-07-04
+24385,Leader,West Coast Swing,Intermediate,3,2026-12-07
 24385,Leader,West Coast Swing,Newcomer,1,2026-06-10
 24385,Leader,West Coast Swing,Novice,16,2026-06-10
 24386,Follower,West Coast Swing,Master,6,2026-06-10
@@ -52449,6 +52507,7 @@ dancer_id,role,dance,level,total_points,update_date
 24426,Leader,West Coast Swing,Novice,4,2026-06-10
 24427,Leader,West Coast Swing,Newcomer,8,2026-06-10
 24427,Leader,West Coast Swing,Novice,8,2026-10-06
+24427,Leader,West Coast Swing,Novice,10,2026-12-07
 24428,Follower,West Coast Swing,Newcomer,8,2026-06-10
 24428,Leader,West Coast Swing,Newcomer,6,2026-06-10
 24428,Leader,West Coast Swing,Novice,12,2026-07-15
@@ -52480,6 +52539,7 @@ dancer_id,role,dance,level,total_points,update_date
 24438,Follower,West Coast Swing,Novice,1,2026-06-17
 24439,Follower,West Coast Swing,Newcomer,2,2026-06-10
 24439,Follower,West Coast Swing,Novice,2,2026-06-10
+24439,Follower,West Coast Swing,Novice,22,2026-12-07
 24439,Leader,West Coast Swing,Newcomer,2,2026-06-10
 24440,Follower,West Coast Swing,Intermediate,1,2026-10-21
 24440,Follower,West Coast Swing,Newcomer,1,2026-06-10
@@ -53056,6 +53116,7 @@ dancer_id,role,dance,level,total_points,update_date
 24726,Follower,West Coast Swing,Newcomer,10,2026-06-10
 24727,Follower,West Coast Swing,Newcomer,8,2026-06-10
 24728,Follower,West Coast Swing,Intermediate,2,2026-06-10
+24728,Follower,West Coast Swing,Intermediate,3,2026-12-07
 24728,Follower,West Coast Swing,Newcomer,6,2026-06-10
 24728,Follower,West Coast Swing,Novice,18,2026-06-10
 24728,Leader,West Coast Swing,Newcomer,1,2026-06-10
@@ -53157,6 +53218,7 @@ dancer_id,role,dance,level,total_points,update_date
 24775,Follower,West Coast Swing,Intermediate,10,2026-09-22
 24775,Follower,West Coast Swing,Intermediate,14,2026-09-29
 24775,Follower,West Coast Swing,Intermediate,15,2026-11-05
+24775,Follower,West Coast Swing,Intermediate,16,2026-12-07
 24775,Follower,West Coast Swing,Novice,22,2026-06-10
 24776,Leader,West Coast Swing,Intermediate,1,2026-06-10
 24776,Leader,West Coast Swing,Intermediate,2,2026-10-28
@@ -53434,6 +53496,7 @@ dancer_id,role,dance,level,total_points,update_date
 24886,Follower,West Coast Swing,Intermediate,1,2026-06-10
 24886,Follower,West Coast Swing,Newcomer,8,2026-06-10
 24886,Follower,West Coast Swing,Novice,27,2026-06-10
+24887,Follower,West Coast Swing,Intermediate,1,2026-12-07
 24887,Follower,West Coast Swing,Newcomer,6,2026-06-10
 24887,Follower,West Coast Swing,Novice,9,2026-06-10
 24887,Follower,West Coast Swing,Novice,21,2026-07-09
@@ -53589,6 +53652,7 @@ dancer_id,role,dance,level,total_points,update_date
 24947,Follower,West Coast Swing,Newcomer,1,2026-06-10
 24948,Follower,West Coast Swing,Newcomer,1,2026-06-10
 24948,Follower,West Coast Swing,Novice,8,2026-09-29
+24948,Follower,West Coast Swing,Novice,10,2026-12-07
 24949,Follower,West Coast Swing,Newcomer,1,2026-06-10
 24950,Follower,West Coast Swing,Newcomer,4,2026-06-10
 24950,Leader,West Coast Swing,Novice,20,2026-06-10
@@ -54266,6 +54330,7 @@ dancer_id,role,dance,level,total_points,update_date
 25304,Follower,West Coast Swing,Novice,16,2026-06-10
 25305,Follower,West Coast Swing,Newcomer,12,2026-06-10
 25306,Follower,West Coast Swing,Newcomer,10,2026-06-10
+25307,Follower,West Coast Swing,Intermediate,15,2026-12-07
 25307,Follower,West Coast Swing,Newcomer,2,2026-06-10
 25307,Follower,West Coast Swing,Novice,5,2026-06-10
 25307,Follower,West Coast Swing,Novice,6,2026-07-09
@@ -54452,6 +54517,7 @@ dancer_id,role,dance,level,total_points,update_date
 25407,Leader,West Coast Swing,Newcomer,3,2026-06-10
 25408,Follower,West Coast Swing,Intermediate,1,2026-10-13
 25408,Follower,West Coast Swing,Intermediate,3,2026-11-10
+25408,Follower,West Coast Swing,Intermediate,4,2026-12-07
 25408,Follower,West Coast Swing,Novice,11,2026-06-10
 25408,Follower,West Coast Swing,Novice,23,2026-07-04
 25408,Follower,West Coast Swing,Sophisticated,4,2026-06-10
@@ -54529,6 +54595,7 @@ dancer_id,role,dance,level,total_points,update_date
 25442,Leader,West Coast Swing,Novice,2,2026-06-10
 25442,Leader,West Coast Swing,Novice,10,2026-07-09
 25442,Leader,West Coast Swing,Novice,11,2026-07-15
+25442,Leader,West Coast Swing,Novice,31,2026-12-07
 25443,Leader,West Coast Swing,Newcomer,1,2026-06-10
 25444,Follower,West Coast Swing,Newcomer,6,2026-06-10
 25445,Follower,West Coast Swing,Newcomer,4,2026-06-10
@@ -54687,6 +54754,7 @@ dancer_id,role,dance,level,total_points,update_date
 25524,Follower,West Coast Swing,Novice,22,2026-07-09
 25524,Leader,West Coast Swing,Newcomer,1,2026-07-09
 25524,Leader,West Coast Swing,Novice,1,2026-08-04
+25524,Leader,West Coast Swing,Novice,3,2026-12-07
 25525,Follower,West Coast Swing,Novice,2,2026-06-10
 25525,Follower,West Coast Swing,Novice,3,2026-11-03
 25526,Follower,West Coast Swing,Novice,2,2026-06-10
@@ -54864,6 +54932,7 @@ dancer_id,role,dance,level,total_points,update_date
 25599,Leader,West Coast Swing,Newcomer,1,2026-06-10
 25600,Leader,West Coast Swing,Intermediate,1,2026-08-17
 25600,Leader,West Coast Swing,Intermediate,2,2026-10-05
+25600,Leader,West Coast Swing,Intermediate,10,2026-12-07
 25600,Leader,West Coast Swing,Newcomer,1,2026-06-10
 25600,Leader,West Coast Swing,Novice,17,2026-06-10
 25601,Leader,West Coast Swing,Newcomer,1,2026-06-10
@@ -54873,12 +54942,14 @@ dancer_id,role,dance,level,total_points,update_date
 25604,Follower,West Coast Swing,Intermediate,7,2026-07-09
 25604,Follower,West Coast Swing,Intermediate,17,2026-07-20
 25604,Follower,West Coast Swing,Intermediate,18,2026-09-22
+25604,Follower,West Coast Swing,Intermediate,24,2026-12-07
 25604,Follower,West Coast Swing,Newcomer,4,2026-06-10
 25604,Follower,West Coast Swing,Novice,21,2026-06-10
 25605,Follower,West Coast Swing,Newcomer,2,2026-06-10
 25606,Follower,West Coast Swing,Master,4,2026-07-20
 25606,Follower,West Coast Swing,Master,5,2026-08-17
 25606,Follower,West Coast Swing,Newcomer,1,2026-06-10
+25606,Follower,West Coast Swing,Novice,2,2026-12-07
 25607,Follower,West Coast Swing,Newcomer,1,2026-06-10
 25607,Follower,West Coast Swing,Novice,22,2026-06-10
 25608,Follower,West Coast Swing,Newcomer,1,2026-06-10
@@ -54889,6 +54960,7 @@ dancer_id,role,dance,level,total_points,update_date
 25611,Leader,West Coast Swing,Intermediate,1,2026-06-10
 25611,Leader,West Coast Swing,Intermediate,11,2026-08-17
 25611,Leader,West Coast Swing,Intermediate,21,2026-10-05
+25611,Leader,West Coast Swing,Intermediate,22,2026-12-07
 25611,Leader,West Coast Swing,Novice,24,2026-06-10
 25611,Leader,West Coast Swing,Sophisticated,4,2026-06-10
 25611,Leader,West Coast Swing,Sophisticated,5,2026-06-23
@@ -55004,6 +55076,7 @@ dancer_id,role,dance,level,total_points,update_date
 25677,Follower,West Coast Swing,Intermediate,2,2026-07-04
 25677,Follower,West Coast Swing,Intermediate,8,2026-10-05
 25677,Follower,West Coast Swing,Intermediate,9,2026-10-26
+25677,Follower,West Coast Swing,Intermediate,17,2026-12-07
 25677,Follower,West Coast Swing,Novice,16,2026-06-10
 25677,Follower,West Coast Swing,Sophisticated,2,2026-07-04
 25677,Leader,West Coast Swing,Newcomer,2,2026-06-10
@@ -55333,6 +55406,7 @@ dancer_id,role,dance,level,total_points,update_date
 25826,Leader,West Coast Swing,Intermediate,19,2026-09-14
 25826,Leader,West Coast Swing,Intermediate,29,2026-10-05
 25826,Leader,West Coast Swing,Intermediate,30,2026-10-28
+25826,Leader,West Coast Swing,Intermediate,40,2026-12-07
 25826,Leader,West Coast Swing,Newcomer,6,2026-06-10
 25826,Leader,West Coast Swing,Novice,30,2026-06-10
 25827,Leader,West Coast Swing,Newcomer,3,2026-06-10
@@ -55581,6 +55655,7 @@ dancer_id,role,dance,level,total_points,update_date
 25940,Follower,West Coast Swing,Newcomer,2,2026-06-10
 25940,Leader,West Coast Swing,Intermediate,13,2026-06-10
 25940,Leader,West Coast Swing,Intermediate,15,2026-07-04
+25940,Leader,West Coast Swing,Intermediate,27,2026-12-07
 25940,Leader,West Coast Swing,Novice,32,2026-06-10
 25940,Leader,West Coast Swing,Sophisticated,1,2026-06-10
 25940,Leader,West Coast Swing,Sophisticated,3,2026-07-04
@@ -56831,6 +56906,7 @@ dancer_id,role,dance,level,total_points,update_date
 26676,Follower,West Coast Swing,Newcomer,12,2026-06-10
 26676,Leader,West Coast Swing,Newcomer,8,2026-06-10
 26677,Leader,West Coast Swing,Newcomer,6,2026-06-10
+26677,Leader,West Coast Swing,Novice,2,2026-12-07
 26678,Leader,West Coast Swing,Newcomer,4,2026-06-10
 26679,Leader,West Coast Swing,Newcomer,2,2026-06-10
 26680,Leader,West Coast Swing,Newcomer,1,2026-06-10
@@ -56927,6 +57003,7 @@ dancer_id,role,dance,level,total_points,update_date
 26739,Follower,West Coast Swing,Newcomer,1,2026-06-10
 26739,Follower,West Coast Swing,Novice,1,2026-08-31
 26739,Follower,West Coast Swing,Novice,2,2026-11-16
+26739,Follower,West Coast Swing,Novice,16,2026-12-07
 26740,Follower,West Coast Swing,Newcomer,1,2026-06-10
 26741,Follower,West Coast Swing,Newcomer,1,2026-06-10
 26742,Follower,West Coast Swing,Intermediate,2,2026-11-16
@@ -56962,6 +57039,7 @@ dancer_id,role,dance,level,total_points,update_date
 26762,Follower,West Coast Swing,Newcomer,12,2026-08-24
 26762,Leader,West Coast Swing,Newcomer,1,2026-06-10
 26762,Leader,West Coast Swing,Novice,8,2026-10-05
+26763,Follower,West Coast Swing,Newcomer,1,2026-12-07
 26763,Leader,West Coast Swing,Newcomer,1,2026-06-10
 26764,Leader,West Coast Swing,Newcomer,1,2026-06-10
 26765,Leader,West Coast Swing,Newcomer,1,2026-06-10
@@ -56984,6 +57062,7 @@ dancer_id,role,dance,level,total_points,update_date
 26776,Follower,West Coast Swing,Newcomer,1,2026-06-10
 26777,Leader,West Coast Swing,Novice,3,2026-06-10
 26777,Leader,West Coast Swing,Novice,4,2026-10-05
+26777,Leader,West Coast Swing,Novice,6,2026-12-07
 26778,Leader,West Coast Swing,Novice,1,2026-06-10
 26779,Follower,West Coast Swing,Novice,16,2026-06-10
 26779,Leader,West Coast Swing,Newcomer,10,2026-06-10
@@ -57783,6 +57862,7 @@ dancer_id,role,dance,level,total_points,update_date
 27233,Leader,West Coast Swing,Novice,1,2026-06-10
 27234,Leader,West Coast Swing,Newcomer,1,2026-06-10
 27235,Follower,West Coast Swing,Newcomer,1,2026-07-09
+27235,Leader,West Coast Swing,Intermediate,1,2026-12-07
 27235,Leader,West Coast Swing,Newcomer,1,2026-06-10
 27235,Leader,West Coast Swing,Novice,1,2026-09-22
 27235,Leader,West Coast Swing,Novice,2,2026-09-29
@@ -57800,6 +57880,7 @@ dancer_id,role,dance,level,total_points,update_date
 27244,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27245,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27246,Follower,West Coast Swing,Newcomer,1,2026-06-10
+27246,Leader,West Coast Swing,Newcomer,1,2026-12-07
 27247,Follower,West Coast Swing,Novice,2,2026-06-10
 27248,Follower,West Coast Swing,Intermediate,1,2026-11-16
 27248,Follower,West Coast Swing,Novice,18,2026-06-10
@@ -57990,6 +58071,7 @@ dancer_id,role,dance,level,total_points,update_date
 27361,Follower,West Coast Swing,Novice,2,2026-07-20
 27361,Follower,West Coast Swing,Novice,18,2026-08-17
 27361,Leader,West Coast Swing,Novice,1,2026-10-05
+27361,Leader,West Coast Swing,Novice,3,2026-12-07
 27362,Follower,West Coast Swing,Newcomer,6,2026-06-10
 27362,Leader,West Coast Swing,Newcomer,4,2026-06-10
 27363,Follower,West Coast Swing,Newcomer,4,2026-06-10
@@ -58692,6 +58774,7 @@ dancer_id,role,dance,level,total_points,update_date
 27799,Leader,West Coast Swing,Newcomer,2,2026-07-30
 27800,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27800,Follower,West Coast Swing,Novice,2,2026-09-14
+27800,Follower,West Coast Swing,Novice,4,2026-12-07
 27801,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27802,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27802,Follower,West Coast Swing,Novice,1,2026-11-10
@@ -58810,6 +58893,7 @@ dancer_id,role,dance,level,total_points,update_date
 27869,Leader,West Coast Swing,Novice,4,2026-06-10
 27869,Leader,West Coast Swing,Novice,5,2026-08-17
 27869,Leader,West Coast Swing,Novice,6,2026-10-05
+27869,Leader,West Coast Swing,Novice,8,2026-12-07
 27870,Leader,West Coast Swing,Novice,2,2026-06-10
 27871,Follower,West Coast Swing,Novice,2,2026-06-10
 27872,Leader,West Coast Swing,Newcomer,10,2026-06-10
@@ -58965,6 +59049,7 @@ dancer_id,role,dance,level,total_points,update_date
 27975,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27975,Follower,West Coast Swing,Novice,1,2026-06-10
 27975,Follower,West Coast Swing,Novice,2,2026-11-10
+27975,Follower,West Coast Swing,Novice,4,2026-12-07
 27976,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27977,Follower,West Coast Swing,Newcomer,1,2026-06-10
 27978,Follower,West Coast Swing,Newcomer,1,2026-06-10
@@ -59249,6 +59334,7 @@ dancer_id,role,dance,level,total_points,update_date
 28189,Leader,West Coast Swing,Intermediate,21,2026-10-21
 28189,Leader,West Coast Swing,Intermediate,22,2026-10-28
 28189,Leader,West Coast Swing,Intermediate,28,2026-11-03
+28189,Leader,West Coast Swing,Intermediate,43,2026-12-07
 28189,Leader,West Coast Swing,Novice,21,2026-06-10
 28190,Follower,West Coast Swing,Novice,1,2026-06-10
 28190,Follower,West Coast Swing,Novice,2,2026-07-04
@@ -59456,12 +59542,14 @@ dancer_id,role,dance,level,total_points,update_date
 28351,Leader,West Coast Swing,Novice,1,2026-06-10
 28351,Leader,West Coast Swing,Novice,2,2026-08-26
 28351,Leader,West Coast Swing,Novice,3,2026-10-28
+28351,Leader,West Coast Swing,Novice,17,2026-12-07
 28352,Follower,West Coast Swing,Newcomer,10,2026-07-09
 28352,Leader,West Coast Swing,Novice,1,2026-06-10
 28352,Leader,West Coast Swing,Novice,2,2026-09-14
 28352,Leader,West Coast Swing,Novice,3,2026-10-21
 28352,Leader,West Coast Swing,Novice,19,2026-11-24
 28353,Follower,West Coast Swing,Novice,1,2026-06-10
+28353,Follower,West Coast Swing,Novice,3,2026-12-07
 28354,Leader,West Coast Swing,Newcomer,1,2026-06-10
 28354,Leader,West Coast Swing,Novice,8,2026-10-28
 28355,Leader,West Coast Swing,Novice,2,2026-06-10
@@ -59854,10 +59942,12 @@ dancer_id,role,dance,level,total_points,update_date
 28647,Follower,West Coast Swing,Novice,1,2026-09-29
 28647,Follower,West Coast Swing,Novice,2,2026-10-05
 28647,Follower,West Coast Swing,Novice,4,2026-11-05
+28647,Follower,West Coast Swing,Novice,16,2026-12-07
 28647,Leader,West Coast Swing,Newcomer,2,2026-07-20
 28648,Follower,West Coast Swing,Newcomer,4,2026-08-17
 28648,Leader,West Coast Swing,Newcomer,1,2026-07-20
 28648,Leader,West Coast Swing,Novice,1,2026-08-17
+28648,Leader,West Coast Swing,Novice,17,2026-12-07
 28649,Follower,West Coast Swing,Newcomer,10,2026-07-20
 28649,Leader,West Coast Swing,Newcomer,1,2026-09-29
 28650,Follower,West Coast Swing,Newcomer,8,2026-07-20
@@ -59872,6 +59962,7 @@ dancer_id,role,dance,level,total_points,update_date
 28657,Follower,West Coast Swing,Novice,3,2026-09-29
 28658,Follower,West Coast Swing,Novice,2,2026-07-20
 28658,Follower,West Coast Swing,Novice,4,2026-08-17
+28658,Follower,West Coast Swing,Novice,14,2026-12-07
 28659,Follower,West Coast Swing,Master,1,2026-07-20
 28660,Follower,West Coast Swing,Master,1,2026-07-20
 28660,Follower,West Coast Swing,Master,2,2026-10-05
@@ -59971,6 +60062,7 @@ dancer_id,role,dance,level,total_points,update_date
 28735,Leader,West Coast Swing,Newcomer,10,2026-07-27
 28736,Leader,West Coast Swing,Newcomer,8,2026-07-27
 28737,Leader,West Coast Swing,Newcomer,6,2026-07-27
+28737,Leader,West Coast Swing,Novice,2,2026-12-07
 28738,Leader,West Coast Swing,Newcomer,4,2026-07-27
 28739,Follower,West Coast Swing,Master,1,2026-08-17
 28739,Leader,West Coast Swing,Newcomer,2,2026-07-27
@@ -60566,6 +60658,7 @@ dancer_id,role,dance,level,total_points,update_date
 29247,Follower,West Coast Swing,Newcomer,1,2026-10-05
 29248,Leader,West Coast Swing,Novice,6,2026-10-05
 29248,Leader,West Coast Swing,Novice,8,2026-11-05
+29248,Leader,West Coast Swing,Novice,18,2026-12-07
 29249,Leader,West Coast Swing,Newcomer,10,2026-10-05
 29250,Leader,West Coast Swing,Newcomer,8,2026-10-05
 29251,Leader,West Coast Swing,Newcomer,6,2026-10-05
@@ -60587,7 +60680,9 @@ dancer_id,role,dance,level,total_points,update_date
 29267,Follower,West Coast Swing,Newcomer,1,2026-10-05
 29268,Leader,West Coast Swing,Novice,10,2026-10-05
 29269,Leader,West Coast Swing,Novice,1,2026-10-05
+29269,Leader,West Coast Swing,Novice,3,2026-12-07
 29270,Follower,West Coast Swing,Novice,1,2026-10-05
+29270,Follower,West Coast Swing,Novice,3,2026-12-07
 29271,Leader,West Coast Swing,Master,2,2026-10-05
 29272,Leader,West Coast Swing,Master,1,2026-10-05
 29273,Leader,West Coast Swing,Newcomer,8,2026-10-06
@@ -61012,3 +61107,25 @@ dancer_id,role,dance,level,total_points,update_date
 29661,Leader,West Coast Swing,Novice,1,2026-12-04
 29662,Leader,West Coast Swing,Juniors,2,2026-12-04
 29663,Leader,West Coast Swing,Juniors,1,2026-12-04
+29664,Follower,West Coast Swing,Newcomer,2,2026-12-07
+29665,Leader,West Coast Swing,Newcomer,10,2026-12-07
+29666,Leader,West Coast Swing,Newcomer,8,2026-12-07
+29667,Leader,West Coast Swing,Newcomer,4,2026-12-07
+29668,Leader,West Coast Swing,Newcomer,2,2026-12-07
+29669,Leader,West Coast Swing,Newcomer,1,2026-12-07
+29670,Leader,West Coast Swing,Newcomer,1,2026-12-07
+29671,Leader,West Coast Swing,Newcomer,1,2026-12-07
+29672,Leader,West Coast Swing,Newcomer,1,2026-12-07
+29673,Follower,West Coast Swing,Newcomer,15,2026-12-07
+29674,Follower,West Coast Swing,Newcomer,12,2026-12-07
+29675,Follower,West Coast Swing,Newcomer,10,2026-12-07
+29676,Follower,West Coast Swing,Newcomer,8,2026-12-07
+29677,Follower,West Coast Swing,Newcomer,6,2026-12-07
+29678,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29679,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29680,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29681,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29682,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29683,Follower,West Coast Swing,Newcomer,1,2026-12-07
+29684,Leader,West Coast Swing,Novice,2,2026-12-07
+29685,Follower,West Coast Swing,Novice,2,2026-12-07
