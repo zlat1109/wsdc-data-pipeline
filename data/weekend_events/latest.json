@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T08:13:32Z",
-  "weekend_start": "2026-11-30",
-  "weekend_end": "2026-12-13",
+  "generated_at": "2026-12-08T10:08:27Z",
+  "weekend_start": "2026-12-07",
+  "weekend_end": "2026-12-20",
   "events": [
     {
-      "name": "Winter White",
-      "location": "Oslo, Norway",
-      "dates": "Dec 3 - 6, 2026",
-      "url": "http://www.winterwhite.no/",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-06",
+      "name": "Berlin Swing Revolution",
+      "location": "Berlin, Berlin, Germany",
+      "dates": "Dec 10 - 13, 2026",
+      "url": "https://berlinswingrevolution.com/",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-13",
       "livestream": null,
       "continent": "Europe",
-      "flag": "🇳🇴"
+      "flag": "🇩🇪"
     },
     {
-      "name": "The After Party aka TAP",
-      "location": "Orange County, CA, USA",
-      "dates": "Dec 3 - 7, 2026",
-      "url": "http://www.tapwcs.com/",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-07",
-      "livestream": "https://twitch.tv/subeyvideography",
-      "continent": "America",
-      "flag": "🇺🇸"
+      "name": "Santa Swing",
+      "location": "Kraków, malopolska, Polska",
+      "dates": "Dec 10 - 14, 2026",
+      "url": "https://www.santaswing.pl/",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-14",
+      "livestream": "https://www.triplestep.tv/live/santa-swing-2026",
+      "continent": "Europe",
+      "flag": "🇵🇱"
     }
   ]
 }

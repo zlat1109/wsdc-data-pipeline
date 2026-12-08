@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-08T10:08:27Z",
+  "weekend_start": "2026-12-07",
+  "weekend_end": "2026-12-20",
+  "events": [
+    {
+      "name": "Berlin Swing Revolution",
+      "location": "Berlin, Berlin, Germany",
+      "dates": "Dec 10 - 13, 2026",
+      "url": "https://berlinswingrevolution.com/",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-13",
+      "livestream": null,
+      "continent": "Europe",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Santa Swing",
+      "location": "Kraków, malopolska, Polska",
+      "dates": "Dec 10 - 14, 2026",
+      "url": "https://www.santaswing.pl/",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-14",
+      "livestream": "https://www.triplestep.tv/live/santa-swing-2026",
+      "continent": "Europe",
+      "flag": "🇵🇱"
+    }
+  ]
+}
