@@ -27,8 +27,10 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5227,302,2025,2,Newcomer,8,9
 5200,297,2020,2,Advanced,5,9
 5340,343,2025,2,Newcomer,8,14
+5400,376,2026,11,Advanced,11,25
 5261,313,2025,9,Novice,62,99
 5270,318,2023,3,Advanced,20,21
+5057,269,2026,11,Advanced,42,41
 4738,219,2016,5,Novice,45,47
 4834,231,2023,9,Newcomer,21,27
 4538,194,2018,11,Novice,33,45
@@ -95,6 +97,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4221,154,2025,3,Intermediate,44,64
 5222,301,2025,1,Novice,48,53
 4311,165,2022,10,Novice,29,33
+5162,288,2026,11,Champion,16,14
 2830,9,2026,3,Advanced,20,23
 4512,187,2024,4,Intermediate,48,49
 4544,194,2025,11,Intermediate,29,46
@@ -104,7 +107,9 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 3727,92,2022,3,Intermediate,62,66
 3637,79,2024,11,Champion,9,9
 5011,262,2018,7,Intermediate,10,12
+5057,269,2026,11,Newcomer,14,14
 5397,375,2025,7,All-Star,13,14
+5057,269,2026,11,All-Star,24,17
 5008,261,2026,6,Novice,37,48
 5420,389,2026,7,Novice,66,82
 5091,273,2025,2,Advanced,37,48
@@ -167,6 +172,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5168,289,2025,1,All-Star,10,17
 4995,259,2023,4,Intermediate,38,45
 4958,254,2024,9,All-Star,13,13
+5162,288,2026,11,Novice,61,75
 5212,299,2019,8,Intermediate,18,26
 5005,261,2023,7,Novice,31,29
 5425,395,2026,10,Novice,52,56
@@ -234,6 +240,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5043,268,2018,6,All-Star,7,7
 4956,254,2022,9,All-Star,9,9
 5299,333,2024,3,Novice,28,44
+5400,376,2026,11,Intermediate,18,30
 5071,271,2019,12,Intermediate,20,32
 4843,232,2019,9,Newcomer,5,5
 5331,339,2025,8,Newcomer,24,22
@@ -327,6 +334,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5006,261,2024,7,Novice,40,45
 5427,401,2026,8,All-Star,7,5
 5247,311,2023,5,Novice,25,21
+5380,365,2026,11,Advanced,10,13
 4680,212,2021,12,All-Star,29,33
 5014,263,2018,8,Advanced,19,23
 5151,286,2026,10,Newcomer,20,37
@@ -414,6 +422,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4703,215,2017,2,Advanced,17,15
 4614,203,2023,4,Intermediate,32,38
 5323,334,2025,1,Novice,47,66
+5400,376,2026,11,Novice,43,46
 5217,300,2026,9,All-Star,22,23
 4731,218,2019,4,All-Star,12,17
 4535,194,2015,11,Newcomer,19,22
@@ -477,6 +486,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5332,339,2026,8,Advanced,10,10
 4791,225,2022,7,All-Star,38,37
 5253,312,2024,11,Advanced,21,16
+5067,270,2026,11,Novice,62,78
 4183,149,2024,7,Advanced,11,14
 4864,234,2025,9,Advanced,12,10
 4700,215,2014,2,Intermediate,8,8
@@ -661,6 +671,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4333,167,2022,9,Advanced,5,5
 5390,371,2026,6,Newcomer,10,10
 5326,336,2026,5,Newcomer,23,37
+4453,181,2026,11,Advanced,48,61
 4707,215,2021,2,Newcomer,4,4
 5404,379,2026,5,Intermediate,52,52
 3020,22,2023,5,Advanced,44,39
@@ -683,6 +694,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5175,290,2022,12,Novice,24,40
 4994,259,2022,4,Novice,24,34
 5264,314,2022,3,Novice,43,52
+5380,365,2026,11,Newcomer,10,15
 4613,203,2022,4,Novice,27,38
 5091,273,2025,2,Novice,83,102
 4357,170,2017,4,Newcomer,10,17
@@ -966,6 +978,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4873,236,2019,11,Intermediate,35,41
 4379,174,2025,5,All-Star,6,6
 4996,259,2024,4,All-Star,16,17
+5057,269,2026,11,Intermediate,46,55
 5291,330,2023,10,Newcomer,7,7
 5217,300,2026,9,Novice,58,62
 5221,301,2024,1,All-Star,9,9
@@ -1279,6 +1292,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5116,280,2017,7,Newcomer,14,16
 4710,215,2024,2,All-Star,8,8
 4613,203,2022,4,Intermediate,16,27
+5057,269,2026,11,Champion,6,6
 5092,273,2026,2,Newcomer,18,32
 5409,382,2026,8,All-Star,10,11
 5415,385,2026,7,Intermediate,26,26
@@ -1441,6 +1455,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4793,225,2024,7,All-Star,44,51
 5181,291,2020,1,Advanced,8,9
 5402,378,2026,3,Novice,36,38
+4453,181,2026,11,Champion,17,17
 4014,132,2026,4,Newcomer,10,15
 5387,370,2025,4,Novice,72,66
 3694,87,2024,12,Novice,19,27
@@ -1598,6 +1613,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4670,211,2024,10,Intermediate,61,76
 4688,213,2017,12,Intermediate,16,11
 4684,212,2025,12,All-Star,64,57
+5067,270,2026,11,Intermediate,36,32
 5169,289,2026,1,Novice,152,158
 4771,222,2025,6,Intermediate,41,41
 5276,322,2024,10,Champion,5,5
@@ -1654,6 +1670,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4479,184,2024,1,All-Star,36,36
 5173,290,2020,12,All-Star,6,6
 4600,200,2025,1,Novice,64,71
+5380,365,2026,11,Novice,33,54
 4918,242,2026,1,Newcomer,13,19
 5074,271,2024,12,Newcomer,6,11
 4887,238,2017,12,Novice,40,42
@@ -1757,6 +1774,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5021,264,2022,8,Advanced,12,11
 3370,59,2024,8,Newcomer,27,60
 4088,141,2025,1,Newcomer,28,26
+4453,181,2026,11,All-Star,38,32
 3637,79,2024,11,Newcomer,20,28
 4221,154,2025,3,Advanced,32,39
 4810,227,2025,8,Intermediate,81,87
@@ -1776,6 +1794,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4700,215,2014,2,Advanced,5,5
 4680,212,2021,12,Intermediate,55,50
 5077,272,2018,1,Novice,48,47
+5380,365,2026,11,Intermediate,18,26
 4793,225,2024,7,Novice,129,120
 2744,1,2019,7,Intermediate,20,24
 5038,267,2024,10,Advanced,13,13
@@ -1811,6 +1830,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5420,389,2026,7,Intermediate,45,40
 4481,184,2026,1,All-Star,54,51
 3878,117,2026,6,Intermediate,10,18
+5162,288,2026,11,Newcomer,12,18
 4678,212,2018,12,All-Star,34,45
 5131,282,2024,8,Intermediate,50,58
 4791,225,2022,7,Champion,8,8
@@ -1920,6 +1940,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4769,222,2023,6,All-Star,16,14
 4514,187,2026,4,Novice,53,61
 4976,256,2024,7,Intermediate,18,18
+5400,376,2026,11,Newcomer,16,27
 4846,233,2016,9,Newcomer,12,16
 4893,238,2025,12,All-Star,10,14
 4683,212,2024,12,Novice,73,92
@@ -1993,6 +2014,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4099,142,2022,3,Intermediate,27,21
 4451,181,2024,11,Intermediate,51,76
 5341,343,2026,2,Novice,48,74
+5400,376,2026,11,All-Star,12,13
 3151,42,2023,1,Novice,40,56
 4832,231,2019,9,Newcomer,21,26
 5374,362,2026,7,Newcomer,36,47
@@ -2013,6 +2035,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 3150,42,2022,1,Newcomer,15,22
 5183,292,2019,3,All-Star,10,12
 4496,186,2019,3,Novice,53,74
+5067,270,2026,11,Advanced,19,29
 5015,263,2019,8,Newcomer,11,22
 5328,338,2025,9,Advanced,7,11
 5066,270,2025,11,Advanced,14,26
@@ -2041,6 +2064,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5211,299,2018,9,Newcomer,6,6
 4892,238,2024,12,All-Star,7,7
 4996,259,2024,4,Advanced,28,36
+5057,269,2026,11,Novice,64,73
 4589,197,2026,3,Newcomer,8,17
 5301,333,2026,3,Intermediate,19,25
 4863,234,2024,9,Intermediate,22,30
@@ -2161,6 +2185,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4449,181,2022,11,Newcomer,29,21
 5394,373,2026,7,Newcomer,14,17
 5172,290,2019,12,Advanced,11,21
+4453,181,2026,11,Intermediate,69,80
 4208,153,2025,3,Newcomer,16,28
 4299,164,2026,8,All-Star,14,10
 4658,210,2025,4,Advanced,27,31
@@ -2428,6 +2453,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5260,313,2024,9,Intermediate,43,35
 5278,322,2026,10,Intermediate,33,36
 4541,194,2021,10,Newcomer,3,3
+5162,288,2026,11,Intermediate,47,65
 4874,236,2021,11,Advanced,21,22
 4419,178,2026,10,All-Star,12,9
 5216,300,2025,9,Novice,69,77
@@ -2471,6 +2497,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4671,211,2025,10,All-Star,34,42
 4616,203,2025,4,Intermediate,25,23
 5337,342,2024,12,All-Star,13,20
+5380,365,2026,11,All-Star,8,8
 3051,25,2023,6,Champion,18,17
 5323,334,2025,1,Champion,6,6
 5174,290,2021,12,Advanced,6,9
@@ -2527,6 +2554,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4852,233,2024,9,Intermediate,41,60
 3760,96,2019,6,Newcomer,23,29
 5415,385,2026,7,Novice,54,81
+4453,181,2026,11,Newcomer,16,27
 4014,132,2026,4,Novice,46,46
 5324,334,2026,1,All-Star,13,10
 4209,153,2026,3,Novice,60,72
@@ -2601,6 +2629,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5337,342,2024,12,Champion,7,5
 4841,232,2017,9,Novice,10,24
 4394,175,2026,5,Intermediate,58,60
+5067,270,2026,11,Newcomer,22,23
 3761,96,2022,6,Advanced,38,40
 4704,215,2018,2,All-Star,9,9
 4434,179,2026,10,Novice,53,83
@@ -2622,6 +2651,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4834,231,2023,9,All-Star,23,23
 2830,9,2026,3,Novice,52,89
 5170,290,2018,1,Novice,37,43
+5162,288,2026,11,All-Star,27,22
 4711,215,2025,2,Advanced,21,23
 4256,157,2025,8,Novice,27,43
 4862,234,2022,9,All-Star,10,10
@@ -2837,6 +2867,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5299,333,2024,3,Advanced,5,5
 4892,238,2024,12,Newcomer,24,48
 5075,271,2025,12,Newcomer,14,15
+5067,270,2026,11,All-Star,16,15
 4656,210,2023,4,Newcomer,7,14
 3051,25,2023,6,Novice,79,99
 5023,264,2024,8,Intermediate,39,50
@@ -3052,6 +3083,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 4430,179,2022,10,Novice,31,46
 4478,184,2023,1,All-Star,49,44
 4428,179,2019,10,Novice,24,41
+4453,181,2026,11,Novice,89,110
 4678,212,2018,12,Intermediate,49,66
 4463,183,2022,1,Intermediate,29,25
 3228,47,2023,8,Champion,10,10
@@ -3199,6 +3231,7 @@ edition_id,event_id,event_year,event_month,level,leader_count,follower_count
 5414,385,2025,7,Newcomer,11,9
 2881,12,2019,2,Novice,37,54
 4887,238,2017,12,Intermediate,21,32
+5162,288,2026,11,Advanced,31,40
 5386,369,2026,7,Advanced,24,19
 4876,236,2023,10,Advanced,38,42
 5161,288,2025,11,Novice,65,85

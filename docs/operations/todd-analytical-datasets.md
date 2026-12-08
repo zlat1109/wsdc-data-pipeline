@@ -8,8 +8,11 @@ order. Do **not** merge Todd folders into the git repo; keep parquet local.
 
 | Folder | Role for us |
 |--------|-------------|
-| **Competition Results** | `results.parquet` → `core.cr_*` |
-| **Event Editions** | `event_editions.parquet` → edition attrs / status / metros / venues / officials |
+| **Competition Results** | `results.parquet` → `core.cr_*` (now includes `competition_id` / `competition_bucket`) |
+| **Event Editions** | `event_editions.parquet` → edition attrs / status / metros / venues / officials (`competitors`, `attendance_grade`, `subregion`) |
+| **Competitions** | Per-competition entrants/tiers/ladder fields — **not ingested yet** (join key for CR) |
+| **Dancers** | Person dim (`identity`, levels, home_region) — **not ingested yet** |
+| **Results Form Competitor Lists** | Form names vs results coverage — **not ingested yet** |
 | **Lookup App** | Local Todd UI only (optional); not ingested |
 | **Raw Cache** | Source scrapes for debugging; not ingested |
 
