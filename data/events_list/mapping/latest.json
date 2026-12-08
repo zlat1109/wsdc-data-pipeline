@@ -1,52 +1,14 @@
 {
   "summary": {
-    "scheduled_active": 160,
-    "confirmed": 151,
+    "scheduled_active": 163,
+    "confirmed": 154,
     "suggested": 0,
     "review": 0,
     "new_unmapped": 9,
-    "location_drifts": 17,
-    "name_variants": 44
+    "location_drifts": 18,
+    "name_variants": 45
   },
   "confirmed": [
-    {
-      "source_fingerprint": "0d4c58ceaf835baa2113f218",
-      "list_name": "Winter White",
-      "start_date": "2026-12-03",
-      "location_raw": "Oslo, Norway",
-      "list_url": "http://www.winterwhite.no/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 238,
-      "canonical_name": "Winter White",
-      "catalog_url": "http://www.winterwhite.no",
-      "typical_location": "Oslo, Norway",
-      "location_score": 1.0,
-      "location_flag": "ok",
-      "notes": []
-    },
-    {
-      "source_fingerprint": "97eb135e127073c6daee3b12",
-      "list_name": "The After Party aka TAP",
-      "start_date": "2026-12-03",
-      "location_raw": "Orange County, CA, United States",
-      "list_url": "http://www.tapwcs.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "url",
-      "confidence": 0.8636363636363636,
-      "canonical_event_id": 212,
-      "canonical_name": "The After Party (TAP)",
-      "catalog_url": "http://www.tapwcs.com",
-      "typical_location": "Orange County, CA",
-      "location_score": 0.92,
-      "location_flag": "ok",
-      "notes": [
-        "Name differs: list='The After Party aka TAP' catalog='The After Party (TAP)'"
-      ]
-    },
     {
       "source_fingerprint": "f834b6a8821e2000d3f24be0",
       "list_name": "Berlin Swing Revolution",
@@ -1688,6 +1650,26 @@
       "notes": []
     },
     {
+      "source_fingerprint": "2ffbd77c5ab2e8d355d886cd",
+      "list_name": "Swing Fiction 2027",
+      "start_date": "2027-06-25",
+      "location_raw": "Brno, N/A, Czech republic",
+      "list_url": "https://www.swingfiction.cz/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "url",
+      "confidence": 0.99,
+      "canonical_event_id": 331,
+      "canonical_name": "Swing Fiction",
+      "catalog_url": "https://swingfiction.cz/",
+      "typical_location": "Brno, Czech Republic",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='Swing Fiction 2027' catalog='Swing Fiction'"
+      ]
+    },
+    {
       "source_fingerprint": "89d0ad662f7c634e7b0e1184",
       "list_name": "French Connection WCS",
       "start_date": "2027-06-25",
@@ -2079,15 +2061,13 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 483,
+      "canonical_event_id": 264,
       "canonical_name": "UpTown Swing",
-      "catalog_url": "",
-      "typical_location": null,
-      "location_score": 0.0,
-      "location_flag": "unknown",
-      "notes": [
-        "No historical location in catalog for comparison"
-      ]
+      "catalog_url": "http://www.uptownswing.se/",
+      "typical_location": "Stockholm, Sweden",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
     },
     {
       "source_fingerprint": "3098f395ed2140c5dcf9e784",
@@ -2179,6 +2159,44 @@
       "canonical_name": "Chicagoland Country and Swing Dance Festival",
       "catalog_url": "http://www.chicagolanddancefestival.com",
       "typical_location": "Chicago, IL",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
+    },
+    {
+      "source_fingerprint": "22c52d0d7473e9e39fb70d57",
+      "list_name": "Calgary Town Open",
+      "start_date": "2027-08-26",
+      "location_raw": "Calgary, Alberta, Canada",
+      "list_url": "https://ctodance.ca/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 324,
+      "canonical_name": "Calgary Town Open",
+      "catalog_url": "https://ctodance.ca/",
+      "typical_location": "Ottawa, Canada",
+      "location_score": 0.5263157894736842,
+      "location_flag": "site_differs_from_history",
+      "notes": [
+        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
+      ]
+    },
+    {
+      "source_fingerprint": "a18b3e04cad2e725a84be4e6",
+      "list_name": "Rolling Swing",
+      "start_date": "2027-08-26",
+      "location_raw": "Lyon, rhones, France",
+      "list_url": "http://www.frenchywesty.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 313,
+      "canonical_name": "Rolling Swing",
+      "catalog_url": "http://www.frenchywesty.com/",
+      "typical_location": "Lyon, France",
       "location_score": 0.92,
       "location_flag": "ok",
       "notes": []
@@ -2726,6 +2744,24 @@
       ]
     },
     {
+      "source_fingerprint": "70b6bba7570f361b783b4431",
+      "list_name": "Autumn Swing Challenge",
+      "start_date": "2027-11-12",
+      "location_raw": "Budapest, Hungary",
+      "list_url": "https://www.asc-budapest.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 269,
+      "canonical_name": "Autumn Swing Challenge",
+      "catalog_url": "http://www.asc-budapest.com",
+      "typical_location": "Budapest, Hungary",
+      "location_score": 1.0,
+      "location_flag": "ok",
+      "notes": []
+    },
+    {
       "source_fingerprint": "ffcbed0b1f6f3f056b0ee935",
       "list_name": "DCSX (DC Swing eXperience)",
       "start_date": "2027-11-18",
@@ -2744,6 +2780,26 @@
       "notes": [
         "Name differs: list='DCSX (DC Swing eXperience)' catalog='DC Swing eXperience (DCSX)'",
         "Site location 'Washington, DC, United States' differs from catalog typical 'Herndon, VA' (venue may have moved)"
+      ]
+    },
+    {
+      "source_fingerprint": "a40886478af8dc9410f01b82",
+      "list_name": "The Open World Swing Dance Championships",
+      "start_date": "2027-11-24",
+      "location_raw": "Burbank, CA, United States",
+      "list_url": "http://www.theopenswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "explicit",
+      "confidence": 1.0,
+      "canonical_event_id": 68,
+      "canonical_name": "US Open Swing Dance Championships",
+      "catalog_url": "http://www.theopenswing.com",
+      "typical_location": "Burbank, CA",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='The Open World Swing Dance Championships' catalog='US Open Swing Dance Championships'"
       ]
     },
     {
@@ -3334,6 +3390,26 @@
       ]
     },
     {
+      "source_fingerprint": "22c52d0d7473e9e39fb70d57",
+      "list_name": "Calgary Town Open",
+      "start_date": "2027-08-26",
+      "location_raw": "Calgary, Alberta, Canada",
+      "list_url": "https://ctodance.ca/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 324,
+      "canonical_name": "Calgary Town Open",
+      "catalog_url": "https://ctodance.ca/",
+      "typical_location": "Ottawa, Canada",
+      "location_score": 0.5263157894736842,
+      "location_flag": "site_differs_from_history",
+      "notes": [
+        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
+      ]
+    },
+    {
       "source_fingerprint": "149cb13afcee5e87f68c8299",
       "list_name": "Tampa Bay Classic",
       "start_date": "2027-11-05",
@@ -3416,26 +3492,6 @@
     }
   ],
   "name_variants": [
-    {
-      "source_fingerprint": "97eb135e127073c6daee3b12",
-      "list_name": "The After Party aka TAP",
-      "start_date": "2026-12-03",
-      "location_raw": "Orange County, CA, United States",
-      "list_url": "http://www.tapwcs.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "url",
-      "confidence": 0.8636363636363636,
-      "canonical_event_id": 212,
-      "canonical_name": "The After Party (TAP)",
-      "catalog_url": "http://www.tapwcs.com",
-      "typical_location": "Orange County, CA",
-      "location_score": 0.92,
-      "location_flag": "ok",
-      "notes": [
-        "Name differs: list='The After Party aka TAP' catalog='The After Party (TAP)'"
-      ]
-    },
     {
       "source_fingerprint": "9a31883cf60e263f75d348e9",
       "list_name": "UCWDC Country Dance World Championships",
@@ -4063,6 +4119,26 @@
       ]
     },
     {
+      "source_fingerprint": "2ffbd77c5ab2e8d355d886cd",
+      "list_name": "Swing Fiction 2027",
+      "start_date": "2027-06-25",
+      "location_raw": "Brno, N/A, Czech republic",
+      "list_url": "https://www.swingfiction.cz/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "url",
+      "confidence": 0.99,
+      "canonical_event_id": 331,
+      "canonical_name": "Swing Fiction",
+      "catalog_url": "https://swingfiction.cz/",
+      "typical_location": "Brno, Czech Republic",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='Swing Fiction 2027' catalog='Swing Fiction'"
+      ]
+    },
+    {
       "source_fingerprint": "89d0ad662f7c634e7b0e1184",
       "list_name": "French Connection WCS",
       "start_date": "2027-06-25",
@@ -4304,8 +4380,28 @@
         "Name differs: list='DCSX (DC Swing eXperience)' catalog='DC Swing eXperience (DCSX)'",
         "Site location 'Washington, DC, United States' differs from catalog typical 'Herndon, VA' (venue may have moved)"
       ]
+    },
+    {
+      "source_fingerprint": "a40886478af8dc9410f01b82",
+      "list_name": "The Open World Swing Dance Championships",
+      "start_date": "2027-11-24",
+      "location_raw": "Burbank, CA, United States",
+      "list_url": "http://www.theopenswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "explicit",
+      "confidence": 1.0,
+      "canonical_event_id": 68,
+      "canonical_name": "US Open Swing Dance Championships",
+      "catalog_url": "http://www.theopenswing.com",
+      "typical_location": "Burbank, CA",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='The Open World Swing Dance Championships' catalog='US Open Swing Dance Championships'"
+      ]
     }
   ],
-  "generated_at": "2026-12-02T05:12:03.449884+00:00",
+  "generated_at": "2026-12-08T19:53:46.618630+00:00",
   "catalog_events": 428
 }

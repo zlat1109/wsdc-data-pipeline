@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-02T05:12:26.275086+00:00",
+  "scraped_at": "2026-12-08T19:54:15.258845+00:00",
   "source": "https://worldsdc.com/events/calendar/",
   "min_start": "2025-01-01",
-  "raw_count": 679,
-  "event_count": 519,
+  "raw_count": 684,
+  "event_count": 524,
   "events": [
     {
       "event_name": "Floorplay Swing Vacation",
@@ -10143,6 +10143,28 @@
       "raw_end": "2027-06-29"
     },
     {
+      "event_name": "Swing Fiction",
+      "calendar_title": "Swing Fiction 2027",
+      "catalog_name": "Swing Fiction",
+      "name_key": "swingfiction",
+      "start_date": "2027-06-25",
+      "end_date": "2027-06-27",
+      "url": "https://www.swingfiction.cz/",
+      "url_key": "swingfiction.cz",
+      "results_year": 2027,
+      "results_month": 6,
+      "edition_ym_candidates": [
+        "2027-06"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "2ffbd77c5ab2e8d355d886cd",
+      "raw_start": "2027-06-25",
+      "raw_end": "2027-06-28"
+    },
+    {
       "event_name": "Phoenix 4th of July",
       "calendar_title": "Phoenix 4th of July",
       "catalog_name": "4TH of July Convention",
@@ -10716,6 +10738,50 @@
       "source_fingerprint": "94c76665fb7ce6eb4a072ea3",
       "raw_start": "2027-08-20",
       "raw_end": "2027-08-23"
+    },
+    {
+      "event_name": "Calgary Town Open",
+      "calendar_title": "Calgary Town Open",
+      "catalog_name": "Calgary Town Open",
+      "name_key": "calgarytownopen",
+      "start_date": "2027-08-26",
+      "end_date": "2027-08-29",
+      "url": "https://ctodance.ca",
+      "url_key": "ctodance.ca",
+      "results_year": 2027,
+      "results_month": 8,
+      "edition_ym_candidates": [
+        "2027-08"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "22c52d0d7473e9e39fb70d57",
+      "raw_start": "2027-08-26",
+      "raw_end": "2027-08-30"
+    },
+    {
+      "event_name": "Rolling Swing",
+      "calendar_title": "Rolling Swing",
+      "catalog_name": "Rolling Swing",
+      "name_key": "rollingswing",
+      "start_date": "2027-08-26",
+      "end_date": "2027-08-30",
+      "url": "http://www.frenchywesty.com",
+      "url_key": "frenchywesty.com",
+      "results_year": 2027,
+      "results_month": 8,
+      "edition_ym_candidates": [
+        "2027-08"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "a18b3e04cad2e725a84be4e6",
+      "raw_start": "2027-08-26",
+      "raw_end": "2027-08-31"
     },
     {
       "event_name": "Swing Creation Hamburg",
@@ -11336,6 +11402,28 @@
       "raw_end": "2027-11-15"
     },
     {
+      "event_name": "Autumn Swing Challenge",
+      "calendar_title": "Autumn Swing Challenge",
+      "catalog_name": "Autumn Swing Challenge",
+      "name_key": "autumnswingchallenge",
+      "start_date": "2027-11-12",
+      "end_date": "2027-11-14",
+      "url": "https://www.asc-budapest.com/",
+      "url_key": "asc-budapest.com",
+      "results_year": 2027,
+      "results_month": 11,
+      "edition_ym_candidates": [
+        "2027-11"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "70b6bba7570f361b783b4431",
+      "raw_start": "2027-11-12",
+      "raw_end": "2027-11-15"
+    },
+    {
       "event_name": "Flowstate | West Coast Swing & Zouk Festival",
       "calendar_title": "Flowstate | West Coast Swing & Zouk Festival",
       "catalog_name": "Flowstate | West Coast Swing & Zouk Festival",
@@ -11378,6 +11466,28 @@
       "source_fingerprint": "ffcbed0b1f6f3f056b0ee935",
       "raw_start": "2027-11-18",
       "raw_end": "2027-11-22"
+    },
+    {
+      "event_name": "The Open World Swing Dance Championships",
+      "calendar_title": "The Open World Swing Dance Championships",
+      "catalog_name": "US Open Swing Dance Championships",
+      "name_key": "usopenswingdancechampionships",
+      "start_date": "2027-11-24",
+      "end_date": "2027-11-28",
+      "url": "http://www.theopenswing.com",
+      "url_key": "theopenswing.com",
+      "results_year": 2027,
+      "results_month": 11,
+      "edition_ym_candidates": [
+        "2027-11"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "a40886478af8dc9410f01b82",
+      "raw_start": "2027-11-24",
+      "raw_end": "2027-11-29"
     },
     {
       "event_name": "Euro Dance Festival",

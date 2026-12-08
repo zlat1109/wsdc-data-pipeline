@@ -1,6 +1,4 @@
 source_fingerprint,event_name,original_date,start_date,end_date,results_year,results_month,location_raw,country,country_flag,url,status_event,location_id,location_source,confirmed,canceled,on_hiatus,is_active
-97eb135e127073c6daee3b12,The After Party aka TAP,"Dec 3 - 7, 2026",2026-12-03,2026-12-07,2026,12,"Orange County, CA, United States",United States,USA,http://www.tapwcs.com/,Registry Event,,,True,False,False,True
-0d4c58ceaf835baa2113f218,Winter White,"Dec 3 - 6, 2026",2026-12-03,2026-12-06,2026,12,"Oslo, Norway",Norway,NOR,http://www.winterwhite.no/,Registry Event,,,True,False,False,True
 f834b6a8821e2000d3f24be0,Berlin Swing Revolution,"Dec 10 - 13, 2026",2026-12-10,2026-12-13,2026,12,"Berlin, Berlin, Germany",Germany,DEU,https://berlinswingrevolution.com/,Registry Event,,,True,False,False,True
 49309596f969680bb9de4375,Santa Swing,"Dec 10 - 14, 2026",2026-12-10,2026-12-14,2026,12,"Kraków, Poland",Poland,POL,https://www.santaswing.pl/,Registry Event,,,True,False,False,True
 194c3a0f6c4559a81e3ca255,Soul Flow - West Coast Swing Festival (Hiatus -- 2026),"Dec 11 - 13, 2026",2026-12-11,2026-12-13,2026,12,"Toulouse-Blagnac, Occitanie, France",France,FRA,https://www.globalgrandprixwcs.com/,Registry Event,,,True,False,True,False
@@ -97,6 +95,7 @@ a6b17d5e6d7a7a85e19b7b47,SWINGAPALOOZA,"Jun 17 - 20, 2027",2027-06-17,2027-06-20
 e4dd0927482e13fa58dcb587,Liberty Swing Dance Championships,"Jun 24 - 28, 2027",2027-06-24,2027-06-28,2027,6,"New Brunswick, New Jersey, United States",United States,USA,http://www.libertyswing.com/,Registry Event,,,True,False,False,True
 e40360124b6b4c268e2ca3f2,NeverlandSwing Dutch Swing Championships 2027,"Jun 24 - 28, 2027",2027-06-24,2027-06-28,2027,6,"Amsterdam, Noord Holland, Nederland",Netherlands,NLD,http://www.neverlandswing.com/,Registry Event,,,True,False,False,True
 89d0ad662f7c634e7b0e1184,French Connection WCS,"Jun 25 - 28, 2027",2027-06-25,2027-06-28,2027,6,"Annecy, Haute Savoie, France",France,FRA,http://frenchconnectionwcs.com/,Registry Event,,,True,False,False,True
+2ffbd77c5ab2e8d355d886cd,Swing Fiction 2027,"Jun 25 - 27, 2027",2027-06-25,2027-06-27,2027,6,"Brno, N/A, Czech republic",Czech Republic,CZE,https://www.swingfiction.cz/,Registry Event,,,True,False,False,True
 318f2e483134fdb6c3d1ebe5,Phoenix 4th of July,"Jul 1 - 4, 2027",2027-07-01,2027-07-04,2027,7,"Phoenix, AZ, United States",United States,USA,https://phoenix4thofjuly.com/,Registry Event,,,True,False,False,True
 1f06a91c88431dcc10688671,Swing Valley,"Jul 1 - 4, 2027",2027-07-01,2027-07-04,2027,7,"Bad Hofgastein, Salzburg, Austria",Austria,AUT,http://swing-valley.com/,Trial Event,393,google_maps,True,False,False,True
 d068c98c757062451f65eaea,Wild Wild Westie,"Jul 1 - 4, 2027",2027-07-01,2027-07-04,2027,7,"Dallas, Texas, United States",United States,USA,https://www.wildwildwestie.com/,Registry Event,,,True,False,False,True
@@ -123,6 +122,8 @@ b7e1b18d11494470581dff01,UpTown Swing,"Aug 12 - 15, 2027",2027-08-12,2027-08-15,
 824671c16208cfafa959cd66,Summer Hummer,"Aug 19 - 22, 2027",2027-08-19,2027-08-22,2027,8,"Boston, MA, United States",United States,USA,https://summerhummerboston.com/,Registry Event,,,True,False,False,True
 e93edd6912a733570e729f01,The Bend Connection,"Aug 19 - 22, 2027",2027-08-19,2027-08-22,2027,8,"Bend, Oregon, Oregon, United States",United States,USA,https://thebendconnection.com/,Registry Event,,,True,False,False,True
 94c76665fb7ce6eb4a072ea3,Chicagoland Country and Swing Dance Festival,"Aug 20 - 22, 2027",2027-08-20,2027-08-22,2027,8,"Chicago, Illinois, United States",United States,USA,https://chicagolanddancefestival.com/,Registry Event,,,True,False,False,True
+22c52d0d7473e9e39fb70d57,Calgary Town Open,"Aug 26 - 29, 2027",2027-08-26,2027-08-29,2027,8,"Calgary, Alberta, Canada",United States,USA,https://ctodance.ca/,Registry Event,,,True,False,False,True
+a18b3e04cad2e725a84be4e6,Rolling Swing,"Aug 26 - 30, 2027",2027-08-26,2027-08-30,2027,8,"Lyon, rhones, France",France,FRA,http://www.frenchywesty.com/,Registry Event,,,True,False,False,True
 0a57f87322403209ba59adde,Swing Creation Hamburg,"Aug 26 - 29, 2027",2027-08-26,2027-08-29,2027,8,"Hamburg, Germany",Germany,DEU,https://www.hamburgswing.dance/,Registry Event,,,True,False,False,True
 8e2efb89d90aba295c5a5622,SwingTime,"Aug 26 - 30, 2027",2027-08-26,2027-08-30,2027,8,"Denver, CO, United States",United States,USA,http://swingtimewcs.com/,Registry Event,,,True,False,False,True
 40003e88c037e75bd7c2dc0c,Desert City Swing,"Sep 2 - 6, 2027",2027-09-02,2027-09-06,2027,9,"Phoenix, AZ, United States",United States,USA,https://www.desertcityswing.com/,Registry Event,,,True,False,False,True
@@ -151,8 +152,10 @@ c48d879d316d7d895c84c3c0,Spooky Westie Weekend,"Oct 28 - 31, 2027",2027-10-28,20
 29cb77ed8fb41fd308899234,Westie's Angels,"Nov 10 - 15, 2027",2027-11-10,2027-11-15,2027,11,"LYON, rhones, France",France,FRA,https://www.frenchywesty.com/,Registry Event,,,True,False,False,True
 596f213572c795fed75037e8,Northeast Swing Classic,"Nov 11 - 14, 2027",2027-11-11,2027-11-14,2027,11,"Providence RI, United States",United States,USA,https://www.northeastswingclassic.com/,Registry Event,,,True,False,False,True
 b3fdf80961b0ad818df9a31b,Westie Pink City,"Nov 11 - 14, 2027",2027-11-11,2027-11-14,2027,11,"Toulouse, Haute Garonne, France",France,FRA,https://westiepinkcity.fr/,Registry Event,,,True,False,False,True
+70b6bba7570f361b783b4431,Autumn Swing Challenge,"Nov 12 - 14, 2027",2027-11-12,2027-11-14,2027,11,"Budapest, Hungary",Hungary,HUN,https://www.asc-budapest.com/,Registry Event,,,True,False,False,True
 d71d32b5500a0652cfed5c8d,Flowstate | West Coast Swing & Zouk Festival,"Nov 12 - 14, 2027",2027-11-12,2027-11-14,2027,11,"London, London, United Kingdom",United Kingdom,GBR,https://flowstatefest.com/,Registry Event,,,True,False,False,True
 ffcbed0b1f6f3f056b0ee935,DCSX (DC Swing eXperience),"Nov 18 - 21, 2027",2027-11-18,2027-11-21,2027,11,"Washington, DC, United States",United States,USA,https://www.dcswingexperience.com/,Registry Event,,,True,False,False,True
+a40886478af8dc9410f01b82,The Open World Swing Dance Championships,"Nov 24 - 28, 2027",2027-11-24,2027-11-28,2027,11,"Burbank, CA, United States",United States,USA,http://www.theopenswing.com/,Registry Event,,,True,False,False,True
 0e485aa8568c6408b8ff891a,Euro Dance Festival,"Feb 29 - Mar 5, 2028",2028-02-29,2028-03-05,2028,3,"Rust, Baden-Württemberg, Germany",Germany,DEU,https://www.euro-dance-festival.com/,Registry Event,,,True,False,False,True
 2d2d797fa9694535f75d75e2,Spring Time Swing,"May 4 - 7, 2028",2028-05-04,2028-05-07,2028,5,"Freiburg im Breisgau, Baden Wuerttemberg, Germany",Germany,DEU,https://springtimeswing.com/,Registry Event,,,True,False,False,True
 ae104811b4d36da837b36068,Liberty Swing Dance Championships,"Jun 22 - 26, 2028",2028-06-22,2028-06-26,2028,6,"New Brunswick, New Jersey, United States",United States,USA,http://www.libertyswing.com/,Registry Event,,,True,False,False,True
