@@ -1,6 +1,7 @@
 name: Tests
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
@@ -9,6 +10,7 @@ on:
       - "db/**"
       - "scripts/**"
       - "tests/**"
+      - "data/reference/**"
       - "dumps/README.md"
       - "export.py"
       - "load.py"
@@ -21,6 +23,7 @@ on:
       - "db/**"
       - "scripts/**"
       - "tests/**"
+      - "data/reference/**"
       - "dumps/README.md"
       - "export.py"
       - "load.py"
