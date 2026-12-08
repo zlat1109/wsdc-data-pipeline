@@ -1,11 +1,12 @@
 version: 1
-updated: "2026-11-14"
+updated: "2026-12-08"
 notes: >
   Core is SoT for occurred editions. Class rules cover known Todd-only
   populations (cancelled/hiatus/no_results; future scheduled) and value
   mismatches (city/dates — logged, core wins). Individual cases cover
-  month_shift and investigated conflicts. MERGE_EVENT_ID_MAP covers all
-  13 Todd series merges (no conflicts). Natural-key collisions where one
+  month_shift and investigated conflicts. MERGE_EVENT_ID_MAP covers Todd
+  series merges we accept; KEEP_SEPARATE pairs (e.g. Go West 367/306) stay
+  unmapped and are acknowledged here. Natural-key collisions where one
   side is exact are auto-resolved (prefer exact).
 
 class_rules:
@@ -52,3 +53,13 @@ cases:
       (exact) both map to (272, 2018, 1). Keep exact todd_edition_id
       wsdc:272:January 2018; drop duplicate attrs row for 307.
     decided: "2026-11-14"
+
+  - key: "merge_map_missing:367->306"
+    class: merge_map_missing
+    winner: core
+    reason: >
+      Todd series_id collapses Go West SwingFest Perth/Subiaco (367) onto
+      Fremantle (306). Our KEEP_SEPARATE_EVENT_PAIRS keeps 306 vs 367 as
+      distinct results ids (Fremantle 2019 vs Perth 2024+ relocation). Do not
+      add 367→306 to MERGE_EVENT_ID_MAP; core editions stay separate.
+    decided: "2026-12-08"

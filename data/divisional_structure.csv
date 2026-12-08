@@ -2948,7 +2948,7 @@ update_date,division,role,type_options,count_dancer
 2026-12-07,Novice,Follower,required,25
 2026-12-07,Novice,Leader,allowed,16
 2026-12-07,Novice,Leader,required,18
-2026-12-07,nan,Follower,allowed,4
-2026-12-07,nan,Follower,required,5
-2026-12-07,nan,Leader,allowed,8
-2026-12-07,nan,Leader,required,10
+2026-12-07,,Follower,allowed,4
+2026-12-07,,Follower,required,5
+2026-12-07,,Leader,allowed,8
+2026-12-07,,Leader,required,10
