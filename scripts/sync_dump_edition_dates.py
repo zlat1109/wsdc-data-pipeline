@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-shot: fill month-stub edition dates from WSDC clone ``competitionevents``.
+"""One-shot: fill month-stub edition dates from WSDC ``competitionevents``.
 
 Does **not** run on every parse. Durable write → ``core.edition_calendar_dates``
 (``date_source=wsdc_dump``) then enrich ``event_editions``. Day≠day conflicts
@@ -8,10 +8,15 @@ are reported only.
 Input (non-PII TSV, gitignored under ``dumps/``):
   id \\t event_id \\t event_name \\t start_date \\t end_date
 
+Or extract first with ``--source live|docker`` (same extract as
+``load_competitions_from_dump.py``).
+
 Match: ``competitionevents.event_id`` (series) → MERGE map → existing edition.
 ``competitionevents.id`` is the per-edition PK and is **not** our registry id.
 
 Usage:
+    python scripts/sync_dump_edition_dates.py --source live --dry-run
+    python scripts/sync_dump_edition_dates.py --source live --apply --export --build-year-calendar
     python scripts/sync_dump_edition_dates.py --dry-run
     python scripts/sync_dump_edition_dates.py --apply
     python scripts/sync_dump_edition_dates.py --apply --export --build-year-calendar
@@ -29,6 +34,7 @@ import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Literal
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
@@ -36,6 +42,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "db"))
 
 DEFAULT_TSV = PROJECT_ROOT / "dumps" / "competitionevents_dates.tsv"
 REPORT_DIR = PROJECT_ROOT / "data" / "quality_reports"
+MysqlSource = Literal["docker", "live"]
 
 
 def _load_editions_from_db(conn) -> list[dict]:
@@ -123,6 +130,16 @@ def main() -> int:
         help=f"competitionevents dates TSV (default: {DEFAULT_TSV})",
     )
     parser.add_argument(
+        "--source",
+        choices=("docker", "live"),
+        default=None,
+        help=(
+            "Extract competitionevents TSV from MySQL before planning "
+            "(live = tunnel + WSDC_MYSQL_*; docker = wsdc-clone). "
+            "Omit to use an existing --tsv file."
+        ),
+    )
+    parser.add_argument(
         "--editions-csv",
         type=Path,
         default=None,
@@ -145,10 +162,26 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    if args.source is not None:
+        import importlib.util
+
+        load_path = PROJECT_ROOT / "scripts" / "load_competitions_from_dump.py"
+        spec = importlib.util.spec_from_file_location(
+            "load_competitions_from_dump", load_path
+        )
+        if spec is None or spec.loader is None:
+            raise RuntimeError(f"cannot load {load_path}")
+        load_mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(load_mod)
+        source: MysqlSource = args.source  # type: ignore[assignment]
+        n_ce = load_mod.extract_competitionevents_tsv(args.tsv, source=source)
+        print(f"Extracted competitionevents={n_ce} → {args.tsv} (source={source})")
+
     if not args.tsv.exists():
         print(f"Missing TSV: {args.tsv}")
         print(
-            "Export from local wsdc-clone, e.g.\n"
+            "Extract with --source live (SSH tunnel + WSDC_MYSQL_*) or "
+            "--source docker, or export manually, e.g.\n"
             "  docker exec wsdc-clone bash -c "
             "'mysql -uroot -p\"$MYSQL_ROOT_PASSWORD\" wsdc "
             "--default-character-set=utf8mb4 -N -B -e "
