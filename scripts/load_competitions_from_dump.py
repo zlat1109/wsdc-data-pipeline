@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""One-shot: load WSDC dump ``competitions`` (WCS) into ``core.competitions``.
+"""One-shot: load WSDC ``competitions`` (WCS) into ``core.competitions``.
 
-Requires local Docker MySQL clone ``wsdc-clone``, or pre-extracted TSVs with
-``--skip-extract``. Does **not** run on every parse.
+Extract sources (``--source``):
+  * ``docker`` (default) — local Docker MySQL clone ``wsdc-clone``
+  * ``live`` — read-only RDS via operator SSH tunnel (``WSDC_MYSQL_*`` in ``.env``,
+    typically ``127.0.0.1:3307``)
+
+Or skip extract with pre-built TSVs (``--skip-extract``). Does **not** run on
+every parse.
 
 Usage:
+    python scripts/load_competitions_from_dump.py --source live --dry-run
+    python scripts/load_competitions_from_dump.py --source live --apply
     python scripts/load_competitions_from_dump.py --dry-run
     python scripts/load_competitions_from_dump.py --apply
     python scripts/load_competitions_from_dump.py --extract-only
@@ -21,6 +28,7 @@ import sys
 from dataclasses import asdict
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Literal
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
@@ -30,6 +38,7 @@ DEFAULT_COMP_TSV = PROJECT_ROOT / "dumps" / "competitions_wcs.tsv"
 DEFAULT_CE_TSV = PROJECT_ROOT / "dumps" / "competitionevents_dates.tsv"
 REPORT_DIR = PROJECT_ROOT / "data" / "quality_reports"
 CONTAINER = "wsdc-clone"
+MysqlSource = Literal["docker", "live"]
 
 
 def _docker_mysql(sql: str) -> str:
@@ -50,14 +59,26 @@ def _docker_mysql(sql: str) -> str:
     return proc.stdout
 
 
-def extract_competitions_tsv(path: Path) -> int:
+def _run_mysql(sql: str, source: MysqlSource = "docker") -> str:
+    if source == "live":
+        from mysql_connection import query_tsv  # type: ignore
+
+        return query_tsv(sql)
+    if source == "docker":
+        return _docker_mysql(sql)
+    raise ValueError(f"unknown MySQL source: {source!r}")
+
+
+def extract_competitions_tsv(
+    path: Path, *, source: MysqlSource = "docker"
+) -> int:
     sql = (
         "SELECT c.id, c.competitionevent_id, c.dancetype_id, c.division_id, "
         "IFNULL(c.leader_count,''), IFNULL(c.follower_count,''), "
         "IFNULL(c.finals_count,''), IFNULL(c.created_at,''), IFNULL(c.updated_at,'') "
         "FROM competitions c WHERE c.dancetype_id = 1 ORDER BY c.id"
     )
-    text = _docker_mysql(sql)
+    text = _run_mysql(sql, source)
     path.parent.mkdir(parents=True, exist_ok=True)
     lines = [ln for ln in text.splitlines() if ln.strip()]
     header = (
@@ -68,12 +89,14 @@ def extract_competitions_tsv(path: Path) -> int:
     return len(lines)
 
 
-def extract_competitionevents_tsv(path: Path) -> int:
+def extract_competitionevents_tsv(
+    path: Path, *, source: MysqlSource = "docker"
+) -> int:
     sql = (
         "SELECT id, event_id, IFNULL(event_name,''), IFNULL(start_date,''), "
         "IFNULL(end_date,'') FROM competitionevents"
     )
-    text = _docker_mysql(sql)
+    text = _run_mysql(sql, source)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
     return sum(1 for ln in text.splitlines() if ln.strip())
@@ -253,16 +276,23 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--skip-extract", action="store_true")
+    parser.add_argument(
+        "--source",
+        choices=("docker", "live"),
+        default="docker",
+        help="MySQL extract source (default: docker clone; live = tunnel + WSDC_MYSQL_*)",
+    )
     parser.add_argument("--comp-tsv", type=Path, default=DEFAULT_COMP_TSV)
     parser.add_argument("--ce-tsv", type=Path, default=DEFAULT_CE_TSV)
     parser.add_argument("--migrate", action="store_true", help="run db/apply.py first")
     args = parser.parse_args()
+    source: MysqlSource = args.source  # type: ignore[assignment]
 
     if args.extract_only or (not args.skip_extract and (args.dry_run or args.apply)):
-        n_ce = extract_competitionevents_tsv(args.ce_tsv)
-        n_comp = extract_competitions_tsv(args.comp_tsv)
-        print(f"Extracted competitionevents={n_ce} → {args.ce_tsv}")
-        print(f"Extracted competitions(WCS)={n_comp} → {args.comp_tsv}")
+        n_ce = extract_competitionevents_tsv(args.ce_tsv, source=source)
+        n_comp = extract_competitions_tsv(args.comp_tsv, source=source)
+        print(f"Extracted competitionevents={n_ce} → {args.ce_tsv} (source={source})")
+        print(f"Extracted competitions(WCS)={n_comp} → {args.comp_tsv} (source={source})")
         if args.extract_only:
             return 0
 

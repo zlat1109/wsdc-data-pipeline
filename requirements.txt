@@ -24,6 +24,9 @@ folium>=0.14.0
 # Database (Supabase Postgres)
 psycopg[binary]>=3.1.0
 
+# WSDC MySQL (live RO extract via local SSH tunnel)
+pymysql>=1.1.0
+
 # Config
 python-dotenv>=1.0.0
 PyYAML>=6.0

@@ -162,11 +162,11 @@ Updates `core.results`, `core.event_instances`, `core.event_editions`, deletes m
 
 ## sync_dump_edition_dates.py
 
-One-shot backfill of `start_date` / `end_date` from a local WSDC clone
-`competitionevents` extract (not part of every parse).
+One-shot backfill of `start_date` / `end_date` from WSDC
+`competitionevents` (not part of every parse).
 
 - Input: `dumps/competitionevents_dates.tsv` (gitignored; series `event_id`, not
-  `competitionevents.id`)
+  `competitionevents.id`), or extract with `--source live|docker`
 - Match: series id → `MERGE_EVENT_ID_MAP` → existing `event_editions` only
 - Auto-write: our month stubs (`NULL` or same-month `01`…`01`) when dump has
   day-precision → `edition_calendar_dates` (`date_source=wsdc_dump`) + enrich
@@ -175,7 +175,11 @@ One-shot backfill of `start_date` / `end_date` from a local WSDC clone
   clobber day-precision; past day-precision locked against calendar overwrite
 
 ```bash
-# Export non-PII slice from local MySQL clone, then:
+# Live RO (SSH tunnel + WSDC_MYSQL_*):
+python scripts/sync_dump_edition_dates.py --source live --dry-run
+python scripts/sync_dump_edition_dates.py --source live --apply --export --build-year-calendar
+
+# Existing TSV / Docker extract:
 python scripts/sync_dump_edition_dates.py --dry-run
 python scripts/sync_dump_edition_dates.py --apply --export --build-year-calendar
 ```
@@ -205,15 +209,19 @@ python scripts/load_competition_results.py --check-conflicts
 
 ## load_competitions_from_dump.py
 
-One-shot load of exact WCS headcounts from dump `competitions` into
+One-shot load of exact WCS headcounts from MySQL `competitions` into
 `core.competitions` (parallel to estimated `edition_division_tiers`).
 
-- Input: Docker `wsdc-clone` → `dumps/competitions_wcs.tsv` (gitignored)
+- Input: `--source live` (tunnel + `WSDC_MYSQL_*`) or `--source docker`
+  (`wsdc-clone`) → `dumps/competitions_wcs.tsv` (gitignored); or `--skip-extract`
 - Match: same `competitionevents` → `event_editions` logic as dump dates
 - Keeps unmatched rows (`edition_id NULL`) for investigation
 - Skips Lindy / non-WCS; maps dump division ids onto `core.levels.level_id`
 
 ```bash
+python scripts/load_competitions_from_dump.py --source live --dry-run
+python scripts/load_competitions_from_dump.py --source live --apply
+# fallback Docker clone:
 python scripts/load_competitions_from_dump.py --dry-run
 python scripts/load_competitions_from_dump.py --apply
 ```

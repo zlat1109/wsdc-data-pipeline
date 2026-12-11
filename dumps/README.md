@@ -1,9 +1,35 @@
-# Local extracts for dump sync (gitignored)
+# Local extracts for dump / live MySQL sync (gitignored)
 
 **Full runbook (checklist → site):**
 [docs/operations/mysql-dump-reload.md](../docs/operations/mysql-dump-reload.md)
 
-## Full MySQL dump → Docker `wsdc-clone`
+## Live RO MySQL (preferred when tunnel is up)
+
+Read-only RDS user via operator SSH tunnel. No full dump file; same TSV → Supabase path.
+
+```bash
+# 1) Tunnel (leave open) — local 3307 → RDS 3306
+ssh -i ~/.ssh/id_ed25519 -N \
+  -L 3307:wsdc-alpha.EXAMPLE.rds.amazonaws.com:3306 \
+  ec2-user@bastion.EXAMPLE.compute.amazonaws.com
+
+# 2) .env — WSDC_MYSQL_HOST=127.0.0.1 PORT=3307 USER/PASSWORD/DATABASE=wsdc
+#    (see .env.example; never commit real passwords)
+
+# 3) Extract + upsert
+python scripts/load_competitions_from_dump.py --source live --dry-run
+python scripts/load_competitions_from_dump.py --source live --apply
+python scripts/sync_dump_edition_dates.py --source live --apply --export --build-year-calendar
+
+# 4) Ship site: Actions → Force rebuild calendar/site
+```
+
+DBeaver (optional smoke): host `127.0.0.1`, port `3307`, DB `wsdc`; Driver property
+`allowPublicKeyRetrieval=true` (and usually `useSSL=false` through the tunnel).
+
+## Full MySQL dump → Docker `wsdc-clone` (fallback)
+
+Use when there is no tunnel / allowlist, or for air-gapped reload from a Navicat file.
 
 Navicat/RDS dump (e.g. `wsdc101526.sql`) lives here as `dumps/wsdc*.sql` (gitignored).
 
@@ -32,7 +58,7 @@ Container defaults: name `wsdc-clone`, DB `wsdc`, password from container env
 
 ## competitionevents dates
 
-Non-PII slice from WSDC MySQL clone `competitionevents`:
+Non-PII slice from WSDC MySQL (`competitionevents`):
 
 ```text
 id \t event_id \t event_name \t start_date \t end_date
@@ -42,6 +68,11 @@ id \t event_id \t event_name \t start_date \t end_date
 - `event_id` = series registry id (= our `core.events.event_id` before MERGE)
 
 ```bash
+# Prefer live extract:
+python scripts/sync_dump_edition_dates.py --source live --dry-run
+python scripts/sync_dump_edition_dates.py --source live --apply --export --build-year-calendar
+
+# Or Docker clone / pre-built TSV:
 mkdir -p dumps
 docker exec wsdc-clone bash -c 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" wsdc \
   --default-character-set=utf8mb4 -N -B -e \
@@ -56,6 +87,9 @@ python scripts/sync_dump_edition_dates.py --apply --export --build-year-calendar
 ## competitions (exact headcounts, WCS)
 
 ```bash
+python scripts/load_competitions_from_dump.py --source live --dry-run
+python scripts/load_competitions_from_dump.py --source live --apply
+# fallback:
 python scripts/load_competitions_from_dump.py --dry-run
 python scripts/load_competitions_from_dump.py --apply
 ```

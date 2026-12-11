@@ -1,7 +1,11 @@
-# MySQL dump reload (exact headcounts + edition dates)
+# WSDC MySQL source (live RO or dump reload)
 
-**When:** a new Navicat/RDS dump arrives (e.g. `wsdcMMDDYY.sql`) and you need
-exact L/F competition headcounts and/or dump day-dates on the calendar.
+**When:** you need exact L/F competition headcounts and/or day-dates on the
+calendar from WSDC MySQL (`competitions` + `competitionevents`).
+
+**Preferred:** live read-only RDS via SSH tunnel (`--source live`).  
+**Fallback:** Navicat/RDS dump file loaded into Docker `wsdc-clone` (default
+`--source docker`).
 
 **Not covered by full-parse.** Cloud parse does **not** reload `core.competitions`.
 Without this runbook, L2 Dancers fall back to tier estimates (`~`).
@@ -17,18 +21,59 @@ Script internals: [load_competitions_from_dump.py](repair-scripts.md#load_compet
 
 | Layer | Effect |
 |-------|--------|
-| Docker `wsdc-clone` | Full MySQL clone replaced by the new dump |
-| `core.competitions` | Exact WCS L/F/finals from dump (matched to editions) |
+| Live RDS (RO) or Docker `wsdc-clone` | Source for non-PII TSV extracts |
+| `core.competitions` | Exact WCS L/F/finals (matched to editions) |
 | `core.edition_calendar_dates` / editions | Day dates from `competitionevents` (`date_source=wsdc_dump`) where we still had month stubs |
 | `data/competitions_best.csv` (+ related export) | Deduped headcounts for analytics |
 | Analytics site | Year calendar L2 cards, Event tiers, KPIs, TID, secondary-role (via force-rebuild) |
 
-Point Summary / Champion News usually **do not** change from a dump-only reload
-(they follow points cutoff windows, not competitions TSV).
+Point Summary / Champion News usually **do not** change from a competitions-only
+reload (they follow points cutoff windows, not competitions TSV).
 
 ---
 
-## Prerequisites
+## Path A — Live RO (preferred)
+
+### Prerequisites
+
+1. Bastion SSH access; current public IP on the allowlist.
+2. Tunnel open (leave the terminal running):
+
+```bash
+ssh -i ~/.ssh/id_ed25519 -N \
+  -L 3307:wsdc-alpha.EXAMPLE.rds.amazonaws.com:3306 \
+  ec2-user@bastion.EXAMPLE.compute.amazonaws.com
+```
+
+3. Repo `.env` with `WSDC_MYSQL_*` (see `.env.example`): host `127.0.0.1`,
+   port `3307`, RO user/password, database `wsdc`. Never commit passwords.
+4. Local pipeline venv + Supabase `DB_*` for upsert/export.
+5. Optional: note 1–2 events that should appear with exact dancers (sanity check).
+
+DBeaver smoke: `127.0.0.1:3307` / DB `wsdc`; Driver property
+`allowPublicKeyRetrieval=true` (often `useSSL=false` through the tunnel).
+
+### Checklist
+
+```bash
+python scripts/load_competitions_from_dump.py --source live --dry-run
+python scripts/load_competitions_from_dump.py --source live --apply
+
+python scripts/sync_dump_edition_dates.py --source live --dry-run
+python scripts/sync_dump_edition_dates.py --source live --apply --export --build-year-calendar
+```
+
+Then continue at [Quality gates](#4-quality-gates-local) and
+[Ship CSVs + site](#5-ship-csvs--site) below (same as dump path).
+
+CI / GitHub Actions do **not** open the bastion tunnel in v1 — this path is
+local-operator only.
+
+---
+
+## Path B — Dump → Docker (fallback)
+
+### Prerequisites
 
 1. Docker container **`wsdc-clone`** running (DB `wsdc`, port `3306`, password in
    container env `MYSQL_ROOT_PASSWORD`).
@@ -41,11 +86,9 @@ docker ps --filter name=wsdc-clone
 # run remaining commands from this repo root
 ```
 
----
+### Checklist (copy/paste)
 
-## Checklist (copy/paste)
-
-### 1) Place dump
+#### 1) Place dump
 
 ```bash
 cp ~/Downloads/wsdcMMDDYY.sql dumps/
@@ -54,7 +97,7 @@ cp ~/Downloads/wsdcMMDDYY.sql dumps/
 
 `dumps/wsdc*.sql` and extracted `*.tsv` are **gitignored**. Do not commit the dump.
 
-### 2) Load into Docker MySQL
+#### 2) Load into Docker MySQL
 
 MySQL 8 rejects dump `0000-00-00` dates unless `ALLOW_INVALID_DATES` is set:
 
@@ -77,10 +120,10 @@ docker exec wsdc-clone bash -c '
 '
 ```
 
-### 3) Dry-run, then apply competitions + dates
+#### 3) Dry-run, then apply competitions + dates
 
-Run **competitions load first**: it extracts both TSVs. Dates sync reads
-`dumps/competitionevents_dates.tsv` and fails if that file is missing.
+Run **competitions load first**: it extracts both TSVs. Dates sync can also
+`--source docker` (or rely on the TSV from the competitions step).
 
 ```bash
 python scripts/load_competitions_from_dump.py --dry-run
@@ -104,6 +147,8 @@ If dates were applied without `--export`, run:
 python export.py --output-dir data
 python scripts/build_year_event_calendar.py --data-dir data
 ```
+
+---
 
 ### 4) Quality gates (local)
 
@@ -173,12 +218,20 @@ Checks:
 ## Flow diagram
 
 ```
-new wsdc*.sql
-  → docker cp + mysql (ALLOW_INVALID_DATES) → wsdc-clone
-  → load_competitions_from_dump.py --apply     → core.competitions
-  → sync_dump_edition_dates.py --apply
-       --export --build-year-calendar         → dates + local data/*.csv
-  → Force rebuild calendar/site                 → commit CSV + Pages
+Path A (preferred):
+  SSH -L 3307→RDS
+    → load_competitions_from_dump.py --source live --apply → core.competitions
+    → sync_dump_edition_dates.py --source live --apply
+         --export --build-year-calendar                   → dates + local data/*.csv
+    → Force rebuild calendar/site                           → commit CSV + Pages
+
+Path B (fallback):
+  new wsdc*.sql
+    → docker cp + mysql (ALLOW_INVALID_DATES) → wsdc-clone
+    → load_competitions_from_dump.py --apply     → core.competitions
+    → sync_dump_edition_dates.py --apply
+         --export --build-year-calendar         → dates + local data/*.csv
+    → Force rebuild calendar/site                 → commit CSV + Pages
 ```
 
 ---
@@ -187,10 +240,12 @@ new wsdc*.sql
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| Import errors on dates / `0000-00-00` | MySQL 8 strict sql_mode | Re-run step 2 with `ALLOW_INVALID_DATES` |
-| `docker mysql failed` / container missing | `wsdc-clone` not up | Start/recreate clone; see dumps README |
+| `WSDC_MYSQL_* not set` / connection refused on :3307 | Tunnel down or `.env` missing | Start SSH `-L 3307:...`; fill `.env` from `.env.example` |
+| Auth / public key errors in GUI clients | MySQL 8 `caching_sha2_password` | DBeaver: `allowPublicKeyRetrieval=true` |
+| Import errors on dates / `0000-00-00` | MySQL 8 strict sql_mode on dump load | Re-run dump step 2 with `ALLOW_INVALID_DATES` |
+| `docker mysql failed` / container missing | `wsdc-clone` not up | Start/recreate clone; see dumps README — or use `--source live` |
 | L2 still shows `~` dancers | Empty or wiped `core.competitions` / stale export | Re-run load `--apply`; force-rebuild; check `competitions_matched_floor` |
-| Export refuses overwrite / gate fail | Non-empty CSV would become 0 rows | Do not wipe competitions; reload dump first |
+| Export refuses overwrite / gate fail | Non-empty CSV would become 0 rows | Do not wipe competitions; reload live/dump first |
 | High unmatched in `competitions_load.json` | Edition not in registry / MERGE gap | Investigate `edition_id NULL` rows; may need catalog/merge repair |
 | Day≠day in dump dates report | Dump vs existing day-precision conflict | Manual review only (script does not overwrite) |
 | Site unchanged after apply | Forgot force-rebuild / token | Dispatch force-rebuild; confirm `WSDC_ANALYTICS_DEPLOY_TOKEN` (org `wsdc-analytics`) |
@@ -200,7 +255,7 @@ new wsdc*.sql
 
 ## Docs touchpoints (optional)
 
-If the dump procedure itself changes (new flags, container name, gates), update
+If the MySQL source procedure itself changes (new flags, container name, gates), update
 in the same PR:
 
 1. This runbook
