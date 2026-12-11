@@ -1,5 +1,4 @@
 id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
-1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1992,1992-07-01,1992,7,1992-07
 149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2024,2024-07-01,2024,7,2024-07
 10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,October 2016,2016-10-01,2016,10,2016-10
 75,UCWDC Country Dance World Championship,"Dallas, TX, United States",https://ucwdc.org/worlds-home/,January 2016,2016-01-01,2016,1,2016-01
@@ -278,6 +277,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 68,The Open Swing Dance Championships,"Burbank, CA, United States",http://www.theopenswing.com,November 2026,2026-11-01,2026,11,2026-11
 87,CASH Bash,"Cleveland, OH, United States",http://Cashdanceclub.org,November 2026,2026-11-01,2026,11,2026-11
 238,Winter White,"Oslo, Norway",http://www.winterwhite.no,December 2026,2026-12-01,2026,12,2026-12
+212,The After Party (TAP),"Orange County, CA, United States",http://www.tapwcs.com,December 2026,2026-12-01,2026,12,2026-12
 175,French Open West Coast Swing,"Paris, France",http://www.fowcs.com,May 2015,2015-05-01,2015,5,2015-05
 47,SwingTime Denver,"Denver, CO, United States",http://www.swingtimewcs.com/,July 2015,2015-07-01,2015,7,2015-07
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 2015,2015-07-01,2015,7,2015-07
@@ -1878,7 +1878,12 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 367,Go West SwingFest,"Perth, Australia",,October 2026,2026-10-01,2026,10,2026-10
 231,Trilogy Swing,"Raleigh, NC, United States",http://www.trilogywcs.com,September 2026,2026-09-01,2026,9,2026-09
 255,Indy Dance Explosion,"Fort Wayne, IN, United States",http://www.indydancex.com,June 2025,2025-06-01,2025,6,2025-06
+8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1995,1995-10-01,1995,10,1995-10
+8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1996,1996-10-01,1996,10,1996-10
+8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1997,1997-10-01,1997,10,1997-10
+8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1998,1998-10-01,1998,10,1998-10
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1991,1991-07-01,1991,7,1991-07
+1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1992,1992-07-01,1992,7,1992-07
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1993,1993-07-01,1993,7,1993-07
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1994,1994-07-01,1994,7,1994-07
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1995,1995-07-01,1995,7,1995-07
@@ -1922,10 +1927,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 7,Boogie & Blues,"Long Beach, CA, United States",,October 2003,2003-10-01,2003,10,2003-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1993,1993-10-01,1993,10,1993-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1994,1994-10-01,1994,10,1994-10
-8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1995,1995-10-01,1995,10,1995-10
-8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1996,1996-10-01,1996,10,1996-10
-8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1997,1997-10-01,1997,10,1997-10
-8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1998,1998-10-01,1998,10,1998-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1999,1999-10-01,1999,10,1999-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 2000,2000-10-01,2000,10,2000-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 2001,2001-10-01,2001,10,2001-10

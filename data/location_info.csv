@@ -21,8 +21,6 @@ location_id,event_city,event_state,event_country,latitude,longitude,event_locati
 399,Cologne,,Germany,50.937531,6.9602786,"Cologne, Germany","Cologne, Germany",t
 403,Anapa,,Russia,44.8947,37.3169,"Anapa, Russia","Anapa, Russia",t
 404,Montpellier,,France,43.610769,3.876716,"Montpellier, France","Montpellier, France",t
-213,Jeju,,Republic of Korea,33.5042779,126.519838,"Jeju, Republic of Korea","Jeju, Republic of Korea",t
-325,North Myrtle Beach,South Carolina,United States,33.8160058,-78.680016,"North Myrtle Beach, SC, United States","North Myrtle Beach, SC",t
 204,Helsinki,,Finland,60.16985569999999,24.938379,"Helsinki, Finland","Helsinki, Finland",t
 182,Greenville,South Carolina,United States,34.8484984,-82.40001579999999,"Greenville, SC, United States","Greenville, SC",t
 184,Sofia,,Bulgaria,42.6977082,23.3218675,"Sofia, Bulgaria","Sofia, Bulgaria",t
@@ -58,6 +56,7 @@ location_id,event_city,event_state,event_country,latitude,longitude,event_locati
 20,Palm Springs,California,United States,33.8232286,-116.5106191,"Palm Springs, CA, United States","Palm Springs, CA",t
 21,Dallas,Texas,United States,32.7831,-96.8067,"Dallas, TX, United States","Dallas, TX",t
 22,Los Angeles,California,United States,34.0549076,-118.242643,"Los Angeles, CA, United States","Los Angeles, CA",t
+272,Liège,,Belgium,50.6402286,5.5689372,"Liège, Belgium","Liège, Belgium",t
 24,Costa Mesa,California,United States,33.6638439,-117.9047429,"Costa Mesa, CA, United States","Costa Mesa, CA",t
 27,Las Vegas,Nevada,United States,36.171563,-115.1391009,"Las Vegas, NV, United States","Las Vegas, NV",t
 29,Denver,Colorado,United States,39.7392358,-104.990251,"Denver, CO, United States","Denver, CO",t
@@ -179,7 +178,6 @@ location_id,event_city,event_state,event_country,latitude,longitude,event_locati
 269,Kuopio,,Finland,62.4917035,27.7880116,"Kuopio, Finland","Kuopio, Finland",t
 270,Östersund,,Sweden,63.1766832,14.6360681,"Östersund, Sweden","Östersund, Sweden",t
 271,Kuala Lumpur,,Malaysia,3.1319197,101.6840589,"Kuala Lumpur, Malaysia","Kuala Lumpur, Malaysia",t
-272,Liège,,Belgium,50.6402286,5.5689372,"Liège, Belgium","Liège, Belgium",t
 274,Hamar,,Norway,60.7945331,11.0679977,"Hamar, Norway","Hamar, Norway",t
 276,Prague,,Czech Republic,50.0755381,14.4378005,"Prague, Czech Republic","Prague, Czech Republic",t
 279,Ludwigsburg,,Germany,48.8891149,9.1942834,"Ludwigsburg, Germany","Ludwigsburg, Germany",t
@@ -191,6 +189,7 @@ location_id,event_city,event_state,event_country,latitude,longitude,event_locati
 406,Brussels,,Belgium,50.850346,4.351721,"Brussels, Belgium","Brussels, Belgium",t
 25,Atlanta,Georgia,United States,33.7501275,-84.3885209,"Atlanta, GA, United States","Atlanta, GA, United States",t
 159,Singapore,,Singapore,1.352083,103.819836,"Singapore, Singapore","Singapore, Singapore",t
+213,Jeju,,Republic of Korea,33.5042779,126.519838,"Jeju, Republic of Korea","Jeju, Republic of Korea",t
 139,Albany,New York,United States,42.6518095,-73.75447070000001,"Albany, NY, United States","Albany, NY",t
 191,Amsterdam,,Netherlands,52.3675734,4.9041389,"Amsterdam, Netherlands","Amsterdam, Netherlands",t
 227,Venray,,Netherlands,51.5256257,5.9736992,"Venray, Netherlands","Venray, Netherlands",t
@@ -205,6 +204,7 @@ location_id,event_city,event_state,event_country,latitude,longitude,event_locati
 179,Ottawa,,Canada,45.4200572,-75.7003397,"Ottawa, Canada","Ottawa, Canada",t
 205,Edmonton,,Canada,53.5461663,-113.4937355,"Edmonton, Canada","Edmonton, Canada",t
 127,Düsseldorf,,Germany,51.2230411,6.7824545,"Düsseldorf, Germany","Düsseldorf, Germany",t
+325,North Myrtle Beach,South Carolina,United States,33.8160058,-78.680016,"North Myrtle Beach, SC, United States","North Myrtle Beach, SC",t
 353,Silver Spring,Maryland,United States,38.9906654,-77.026088,"Silver Spring, MD, United States","Silver Spring, MD",t
 70,Newton,Massachusetts,United States,42.3370413,-71.20922139999999,"Newton (Boston), MA, United States","Newton (Boston), MA",t
 71,Framingham,Massachusetts,United States,42.279286,-71.4161565,"Framingham (Boston), MA, United States","Framingham (Boston), MA",t
