@@ -2972,7 +2972,7 @@ update_date,division,role,type_options,count_dancer
 2026-12-11,Novice,Follower,required,6
 2026-12-11,Novice,Leader,allowed,10
 2026-12-11,Novice,Leader,required,8
-2026-12-11,nan,Follower,allowed,2
-2026-12-11,nan,Follower,required,4
-2026-12-11,nan,Leader,allowed,2
-2026-12-11,nan,Leader,required,7
+2026-12-11,,Follower,allowed,2
+2026-12-11,,Follower,required,4
+2026-12-11,,Leader,allowed,2
+2026-12-11,,Leader,required,7

@@ -1,10 +1,7 @@
 id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
-149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2024,2024-07-01,2024,7,2024-07
-10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,October 2016,2016-10-01,2016,10,2016-10
-75,UCWDC Country Dance World Championship,"Dallas, TX, United States",https://ucwdc.org/worlds-home/,January 2016,2016-01-01,2016,1,2016-01
-92,MADjam,"Washington, DC, United States",http://www.atlanticdancejam.com,March 2023,2023-03-01,2023,3,2023-03
 164,Sea Sun and Swing,"La Grande Motte, France",https://www.seasunswing.fr/,August 2016,2016-08-01,2016,8,2016-08
 194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2014,2014-11-01,2014,11,2014-11
+149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2024,2024-07-01,2024,7,2024-07
 334,Countdown Swing Boston,"Mansfield (Boston), MA, United States",http://countdownswingboston.com/,January 2025,2025-01-01,2025,1,2025-01
 196,SwingCouver,"Portland, OR, United States",https://swingco.dance/,January 2025,2025-01-01,2025,1,2025-01
 184,BudaFest Open WCS Championships,"Budapest, Hungary",http://wcs-budafest.com/,January 2025,2025-01-01,2025,1,2025-01
@@ -1070,7 +1067,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 342,Global Grand Prix - West Coast Swing Reunion,"Toulouse, France",https://www.globalgrandprixwcs.com/,December 2023,2023-12-01,2023,12,2023-12
 165,Midland Swing Open,"London, United Kingdom",http://www.MidlandSwingOpen.com,September 2024,2024-09-01,2024,9,2024-09
 187,City of Angels WCS,"Burbank, CA, United States",http://cityofangelswcs.com,April 2024,2024-04-01,2024,4,2024-04
-211,Atlanta Swing Classic,"Atlanta, GA, United States",https://www.atlantaswingclassic.com,October 2017,2017-10-01,2017,10,2017-10
 142,The Chicago Classic,"Chicago, IL, United States",www.TheChicagoClassic.com,March 2025,2025-03-01,2025,3,2025-03
 186,West in Lyon,"Lyon, France",http://www.west-in-lyon.fr,March 2025,2025-03-01,2025,3,2025-03
 314,Westie Spring Thing,"Budapest, Hungary",http://www.westiespringthing.com,March 2025,2025-03-01,2025,3,2025-03
@@ -1080,6 +1076,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 293,Westy Nantes,"Nantes, France",https://www.westynantes.com/,April 2025,2025-04-01,2025,4,2025-04
 116,Calgary Dance Stampede,"Calgary, Canada",http://www.calgarydancestampede.com,April 2025,2025-04-01,2025,4,2025-04
 347,BeeMAD,"Madrid, Spain",https://beemadwcs.com,May 2025,2025-05-01,2025,5,2025-05
+211,Atlanta Swing Classic,"Atlanta, GA, United States",https://www.atlantaswingclassic.com,October 2017,2017-10-01,2017,10,2017-10
 222,Baltic Swing,"Gdańsk, Poland",http://www.balticswing.com,June 2018,2018-06-01,2018,6,2018-06
 43,Paradise Dance Festival,"Irvine, CA, United States",http://www.ParadiseCountryDanceFestival.com,October 2023,2023-10-01,2023,10,2023-10
 258,Swingtzerland,"Zürich, Switzerland",https://swingtzerland.com/,February 2018,2018-02-01,2018,2,2018-02
@@ -1878,6 +1875,9 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 367,Go West SwingFest,"Perth, Australia",,October 2026,2026-10-01,2026,10,2026-10
 231,Trilogy Swing,"Raleigh, NC, United States",http://www.trilogywcs.com,September 2026,2026-09-01,2026,9,2026-09
 255,Indy Dance Explosion,"Fort Wayne, IN, United States",http://www.indydancex.com,June 2025,2025-06-01,2025,6,2025-06
+10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,October 2016,2016-10-01,2016,10,2016-10
+75,UCWDC Country Dance World Championship,"Dallas, TX, United States",https://ucwdc.org/worlds-home/,January 2016,2016-01-01,2016,1,2016-01
+92,MADjam,"Washington, DC, United States",http://www.atlanticdancejam.com,March 2023,2023-03-01,2023,3,2023-03
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1995,1995-10-01,1995,10,1995-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1996,1996-10-01,1996,10,1996-10
 8,Boogie By The Bay,"San Francisco, CA, United States",https://boogiebythebay.com,October 1997,1997-10-01,1997,10,1997-10
