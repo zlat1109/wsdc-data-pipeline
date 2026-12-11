@@ -136,7 +136,14 @@ python scripts/build_event_data_completeness_report.py \
   --cr-path ~/Downloads/"Competition Results"/results.parquet
 ```
 
-2. Update **only** Lookup data regions in the site HTML while keeping the shell:
+2. Patch Lookup tbodies/stats (keeps chrome):
+
+```bash
+python scripts/patch_event_data_registry_lookup.py \
+  --site-html ../wsdc-analytics.github.io/internal/event-data-registry.html
+```
+
+3. Manually verify **only** Lookup data regions in the site HTML while keeping the shell:
    - `<tbody data-year="…">` rows (chips / Other·N / Needs check / DC /
      official-site ↗ via `resolve_event_site_url`: edition `url`, plus
      `EVENT_SITE_URL_OVERRIDES` / parked-host suppress — dump URLs are often
@@ -145,15 +152,15 @@ python scripts/build_event_data_completeness_report.py \
      for `177` is year-split: River City Swing ≤2023 / Jax Westie Fest ≥2024)
    - year-summary stats (`st-events`, `st-prelims`, `st-judges`, `st-other`, `ev-count`)
    - Generated timestamp
-3. Keep year filter structure exactly:
+4. Keep year filter structure exactly:
    - Visible pills: recent years only (currently 2026–2021)
    - Older years: inside `#year-menu` under `.year-more-wrap` → decade groups
-4. **Never** replace `.years` inner HTML with a naive non-greedy `</div>` regex —
+5. **Never** replace `.years` inner HTML with a naive non-greedy `</div>` regex —
    that stops at the first nested close, flattens all years into pills, and leaves
    orphan `.decade` / `.decade-years` markup that breaks the Events layout
    (regression: site PR #465 / fix #466).
-5. Do not commit scratch `internal/no_prelim_results_*.csv` files.
-6. Smoke before merge / Pages:
+6. Do not commit scratch `internal/no_prelim_results_*.csv` files.
+7. Smoke before merge / Pages:
    - [ ] `theme-toggle`, `search-box`, `year-more`, `#year-menu` present
    - [ ] no `.decade` outside `#year-menu`
    - [ ] default year tbody visible; event rows render
