@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T09:19:06.815643+00:00",
+  "generated_at": "2026-12-14T09:27:05.572304+00:00",
   "source": "github-actions",
   "run_id": null,
   "summary": {
     "before_findings_count": 9,
     "applied_rules_count": 265,
-    "applied_rows_touched": 198971,
-    "manual_review_count": 8,
-    "manual_review_new_count": 2
+    "applied_rows_touched": 199069,
+    "manual_review_count": 7,
+    "manual_review_new_count": 0
   },
   "before_processing": {
     "description": "Issues detected in raw CSV before any normalization",
@@ -103,8 +103,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Russian Open WCS Championships",
-            "score": 0.881
+            "similar_to": "Korean Open WCS Championships",
+            "score": 0.897
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -184,16 +184,6 @@
         "count": 37,
         "examples": [
           {
-            "base_key": "monterey swingfest",
-            "variants": [
-              "Monterey SwingFest",
-              "Monterey Swingfest"
-            ],
-            "geo_keys": [
-              "monterey|ca|usa"
-            ]
-          },
-          {
             "base_key": "swing fling",
             "variants": [
               "Swing Fling",
@@ -212,6 +202,16 @@
             ],
             "geo_keys": [
               "irvine|ca|usa"
+            ]
+          },
+          {
+            "base_key": "monterey swingfest",
+            "variants": [
+              "Monterey SwingFest",
+              "Monterey Swingfest"
+            ],
+            "geo_keys": [
+              "monterey|ca|usa"
             ]
           },
           {
@@ -336,13 +336,6 @@
         "count": 39,
         "examples": [
           {
-            "base_key": "monterey swingfest",
-            "variants": [
-              "Monterey SwingFest",
-              "Monterey Swingfest"
-            ]
-          },
-          {
             "base_key": "swing fling",
             "variants": [
               "Swing Fling",
@@ -355,6 +348,13 @@
               "Paradise Dance Festival",
               "Paradise dance Festival",
               "Paradise dance festival"
+            ]
+          },
+          {
+            "base_key": "monterey swingfest",
+            "variants": [
+              "Monterey SwingFest",
+              "Monterey Swingfest"
             ]
           },
           {
@@ -611,16 +611,16 @@
         "examples": [
           {
             "detail": [
-              "416",
-              "193",
-              "409",
-              "66",
+              "39",
               "325",
+              "193",
+              "66",
               "198",
-              "321",
               "202",
               "37",
-              "99"
+              "416",
+              "99",
+              "321"
             ]
           }
         ],
@@ -2277,7 +2277,7 @@
         "column": "event_competition",
         "from_value": "All-Stars",
         "to_value": "All-Star",
-        "rows_affected": 16726,
+        "rows_affected": 16749,
         "source": "known_map"
       },
       {
@@ -2808,7 +2808,7 @@
         "column": "dominate_required",
         "from_value": "ADV",
         "to_value": "Advanced",
-        "rows_affected": 2791,
+        "rows_affected": 2796,
         "source": "known_map"
       },
       {
@@ -2835,7 +2835,7 @@
         "column": "dominate_required",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 4621,
+        "rows_affected": 4625,
         "source": "known_map"
       },
       {
@@ -2844,7 +2844,7 @@
         "column": "dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 18240,
+        "rows_affected": 18254,
         "source": "known_map"
       },
       {
@@ -2862,7 +2862,7 @@
         "column": "dominate_allowed",
         "from_value": "ADV",
         "to_value": "Advanced",
-        "rows_affected": 3240,
+        "rows_affected": 3244,
         "source": "known_map"
       },
       {
@@ -2871,7 +2871,7 @@
         "column": "dominate_allowed",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 17613,
+        "rows_affected": 17624,
         "source": "known_map"
       },
       {
@@ -2889,7 +2889,7 @@
         "column": "dominate_allowed",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 6123,
+        "rows_affected": 6128,
         "source": "known_map"
       },
       {
@@ -2898,7 +2898,7 @@
         "column": "dominate_allowed",
         "from_value": "ALS",
         "to_value": "All-Star",
-        "rows_affected": 1055,
+        "rows_affected": 1058,
         "source": "known_map"
       },
       {
@@ -2907,7 +2907,7 @@
         "column": "non_dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 4567,
+        "rows_affected": 4571,
         "source": "known_map"
       },
       {
@@ -2916,7 +2916,7 @@
         "column": "non_dominate_required",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15401,
+        "rows_affected": 15407,
         "source": "known_map"
       },
       {
@@ -2925,7 +2925,7 @@
         "column": "non_dominate_required",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 273,
+        "rows_affected": 277,
         "source": "known_map"
       },
       {
@@ -2952,7 +2952,7 @@
         "column": "non_dominate_allowed",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 7071,
+        "rows_affected": 7076,
         "source": "known_map"
       },
       {
@@ -2970,7 +2970,7 @@
         "column": "non_dominate_allowed",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15401,
+        "rows_affected": 15407,
         "source": "known_map"
       },
       {
@@ -2979,7 +2979,7 @@
         "column": "non_dominate_allowed",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 1150,
+        "rows_affected": 1154,
         "source": "known_map"
       },
       {
@@ -3057,8 +3057,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Russian Open WCS Championships",
-            "score": 0.881
+            "similar_to": "Korean Open WCS Championships",
+            "score": 0.897
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -3348,22 +3348,6 @@
         "requires_manual_review": true
       },
       {
-        "category": "event_naming",
-        "code": "EVENT_NAME_NEW_SINCE_LAST_RUN",
-        "severity": "info",
-        "message": "New event names appeared since last quality report (review naming)",
-        "count": 1,
-        "examples": [
-          {
-            "event_name": "The After Party aka TAP"
-          }
-        ],
-        "suggested_fix": "Check if variant of existing event; add normalization rule if needed",
-        "fingerprint": "7a301da37032aaad",
-        "is_new": true,
-        "requires_manual_review": true
-      },
-      {
         "category": "location",
         "code": "EVENT_NAME_LOCATION_ID_COLLISION",
         "severity": "high",
@@ -3578,7 +3562,7 @@
         ],
         "suggested_fix": "Investigate shared wrong location_id; fix overrides/repair_locations. If venue change is legitimate, UPDATE core.edition_location_baseline in Supabase.",
         "fingerprint": "223fc3bb6f7680b0",
-        "is_new": true,
+        "is_new": false,
         "requires_manual_review": true
       }
     ]

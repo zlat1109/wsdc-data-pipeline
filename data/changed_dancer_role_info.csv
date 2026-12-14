@@ -66293,6 +66293,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 11259,Anne-Riina Hurskainen,Follower,Advanced,Advanced,Leader,,Novice,2026-06-23,N/A,N/A,Intermediate
 11259,Anne-Riina Hurskainen,Follower,Advanced,Advanced,Leader,nan,Novice,2026-06-28,,,Intermediate
 11259,Anne-Riina Hurskainen,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-09-29,1,Intermediate,Intermediate
+11259,Anne-Riina Hurskainen,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-12-14,4,Intermediate,Intermediate
 11260,Marie-Claude Lafleur,Follower,Novice,Intermediate,Leader,Newcomer,Novice,2025-02-19,,,
 11260,Marie-Claude Lafleur,Leader,All-Star,All-Star,Follower,Intermediate,Intermediate,2025-02-27,,,
 11260,Marie-Claude Lafleur,Leader,All-Star,All-Star,Follower,,,2025-05-08,,,
@@ -83338,6 +83339,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 14053,Francesco Ciavolino,Leader,Intermediate,Advanced,Follower,Novice,Novice,2025-10-16,,,Novice
 14053,Francesco Ciavolino,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 14053,Francesco Ciavolino,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-06-28,,,Novice
+14053,Francesco Ciavolino,Leader,Advanced,Advanced,Follower,nan,Novice,2026-12-14,,,Intermediate
 14054,Bree Jones,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 14054,Bree Jones,Follower,Novice,Novice,Leader,,,2025-05-08,,,
 14054,Bree Jones,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-16,,,
@@ -86359,6 +86361,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 14563,Leo Lorenzo,Leader,All-Star,Champion,Follower,n/a,n/a,2026-06-23,2,All-Star,n/a
 14563,Leo Lorenzo,Leader,All-Star,Champion,Follower,nan,nan,2026-06-28,2,All Star,
 14563,Leo Lorenzo,Leader,Champion,Champion,Follower,All-Star,All-Star,2026-12-11,2,All Star,All-Star
+14563,Leo Lorenzo,Leader,Champion,Champion,Follower,All-Star,All-Star,2026-12-14,10,All Star,All-Star
 14564,Noemie Malet,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2025-01-08,,,
 14564,Noemie Malet,Follower,Advanced,Advanced,Leader,Novice,Novice,2025-01-14,,,
 14564,Noemie Malet,Follower,Advanced,Advanced,Leader,,,2025-05-08,,,
@@ -102624,6 +102627,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 17446,Cecilia Camargo,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-05-17,,,Novice
 17446,Cecilia Camargo,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 17446,Cecilia Camargo,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
+17446,Cecilia Camargo,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-14,,,Novice
 17447,Theresa Scholz,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 17447,Theresa Scholz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 17447,Theresa Scholz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -106587,6 +106591,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 18226,Charlotte Durbass,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 18226,Charlotte Durbass,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 18226,Charlotte Durbass,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+18226,Charlotte Durbass,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,8,Newcomer,
 18227,Patrick Jagla,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-04-23,,,
 18227,Patrick Jagla,Leader,Intermediate,Advanced,Follower,Novice,Novice,2025-04-30,,,
 18227,Patrick Jagla,Leader,Intermediate,Advanced,Follower,Novice,Novice,2025-05-17,,,Novice
@@ -106852,6 +106857,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 18276,Maya Sigl,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 18276,Maya Sigl,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
 18276,Maya Sigl,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-08-10,,,Novice
+18276,Maya Sigl,Follower,Advanced,Advanced,Leader,nan,Novice,2026-12-14,,,Intermediate
 18277,Steve Charpentier,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 18277,Steve Charpentier,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 18277,Steve Charpentier,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -108469,6 +108475,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 18587,Árpád Koroknai,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-05-17,,,Novice
 18587,Árpád Koroknai,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 18587,Árpád Koroknai,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,,,Novice
+18587,Árpád Koroknai,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-12-14,,,Novice
 18588,Matyáš Brenner,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-05-16,,,
 18588,Matyáš Brenner,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-05-17,,,Novice
 18588,Matyáš Brenner,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
@@ -108543,6 +108550,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 18602,Katharina Schmidt,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 18602,Katharina Schmidt,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
 18602,Katharina Schmidt,Follower,Novice,Intermediate,Leader,nan,nan,2026-07-15,8,Newcomer,
+18602,Katharina Schmidt,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,2,Novice,
 18604,Karine Ansotte,Follower,Newcomer,Novice,Leader,Newcomer,Novice,2024-10-23,,,
 18604,Karine Ansotte,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-10-30,,,
 18604,Karine Ansotte,Follower,Novice,Intermediate,Leader,Newcomer,Novice,2025-02-03,,,
@@ -112707,6 +112715,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 19396,Michaela Diasova,Follower,Advanced,Advanced,Leader,nan,Novice,2026-09-14,6,Novice,Intermediate
 19396,Michaela Diasova,Follower,Advanced,Advanced,Leader,nan,Novice,2026-10-05,12,Novice,Intermediate
 19396,Michaela Diasova,Follower,Advanced,Advanced,Leader,nan,Novice,2026-11-03,14,Novice,Intermediate
+19396,Michaela Diasova,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-12-14,22,Novice,Intermediate
 19397,Matyas Zelenka,Leader,Novice,Intermediate,Follower,Newcomer,Novice,2025-04-30,,,
 19397,Matyas Zelenka,Leader,Novice,Intermediate,Follower,Newcomer,Newcomer,2025-05-08,,,
 19397,Matyas Zelenka,Leader,Novice,Intermediate,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -116704,6 +116713,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20158,Marta Klisowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-05-17,,,Novice
 20158,Marta Klisowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 20158,Marta Klisowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
+20158,Marta Klisowska,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-14,,,Novice
 20159,Agnieszka Dziuba,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 20159,Agnieszka Dziuba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 20159,Agnieszka Dziuba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -117411,6 +117421,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20284,Nina Winkler,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-06-23,20,Intermediate,Intermediate
 20284,Nina Winkler,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-07-27,24,Intermediate,Intermediate
 20284,Nina Winkler,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-08-10,25,Intermediate,Intermediate
+20284,Nina Winkler,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-12-14,31,Intermediate,Intermediate
 20285,Monika Misztal,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 20285,Monika Misztal,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 20285,Monika Misztal,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -118201,6 +118212,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20429,Olga Cencek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 20429,Olga Cencek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 20429,Olga Cencek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+20429,Olga Cencek,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,,,Novice
 20430,Katarzyna Kolajewicz,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 20430,Katarzyna Kolajewicz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 20430,Katarzyna Kolajewicz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -119999,6 +120011,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20753,Heini Sanez,Follower,Novice,Intermediate,Leader,,,2026-01-21,,,
 20753,Heini Sanez,Follower,Novice,Intermediate,Leader,n/a,n/a,2026-06-23,N/A,N/A,n/a
 20753,Heini Sanez,Follower,Novice,Intermediate,Leader,nan,nan,2026-06-28,,,
+20753,Heini Sanez,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,,,Novice
 20754,Niclas Jonasson,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 20754,Niclas Jonasson,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 20754,Niclas Jonasson,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -120461,6 +120474,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20832,Christina Landowski,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-09-14,48,Advance,Advanced
 20832,Christina Landowski,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-10-06,50,Advance,Advanced
 20832,Christina Landowski,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-12-07,51,Advance,Advanced
+20832,Christina Landowski,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-12-14,61,Advance,Advanced
 20833,Luca Wenchel,Leader,Novice,Novice,Follower,Newcomer,Novice,2024-06-14,,,
 20833,Luca Wenchel,Leader,Novice,Novice,Follower,Novice,Novice,2024-06-18,,,
 20833,Luca Wenchel,Leader,Novice,Intermediate,Follower,Novice,Novice,2024-07-05,,,
@@ -123130,6 +123144,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 21313,Mara Titz,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-09-22,30,Intermediate,Intermediate
 21313,Mara Titz,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-11-03,1,Advance,Intermediate
 21313,Mara Titz,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-11-16,2,Advance,Intermediate
+21313,Mara Titz,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-12-14,3,Advance,Intermediate
 21314,Laurie Pinaud,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-01-08,,,
 21314,Laurie Pinaud,Follower,Intermediate,Advanced,Leader,Novice,Novice,2025-01-14,,,
 21314,Laurie Pinaud,Follower,Advanced,Advanced,Leader,Novice,Novice,2025-02-03,,,
@@ -123168,6 +123183,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 21319,Ewelina Langowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-07-05,,,Novice
 21319,Ewelina Langowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 21319,Ewelina Langowska,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
+21319,Ewelina Langowska,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-14,,,Novice
 21320,Justyna Dutka,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-10-30,,,
 21320,Justyna Dutka,Follower,Novice,Intermediate,Leader,Newcomer,Novice,2024-11-06,,,
 21320,Justyna Dutka,Follower,Novice,Intermediate,Leader,Newcomer,Newcomer,2025-05-08,,,
@@ -126223,6 +126239,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 21872,Ricarda Lammert,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-02-25,6.0,Novice,Novice
 21872,Ricarda Lammert,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,16,Novice,Novice
 21872,Ricarda Lammert,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-10-21,28,Novice,Novice
+21872,Ricarda Lammert,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-12-14,28,Novice,Intermediate
 21873,Svenja Thiede,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 21873,Svenja Thiede,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 21873,Svenja Thiede,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -126278,6 +126295,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 21879,Muriel Guthoff,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-03-23,25.0,Intermediate,Intermediate
 21879,Muriel Guthoff,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-05-05,26.0,Intermediate,Intermediate
 21879,Muriel Guthoff,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-06-28,26,Intermediate,Intermediate
+21879,Muriel Guthoff,Follower,Advanced,All-Star,Leader,Intermediate,Intermediate,2026-12-14,26,Intermediate,Intermediate
 21880,Flora Dries,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 21880,Flora Dries,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 21880,Flora Dries,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -127852,6 +127870,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22162,Adam Nice,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-02-25,,,Novice
 22162,Adam Nice,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 22162,Adam Nice,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,,,Novice
+22162,Adam Nice,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-12-14,,,Novice
 22163,Eric Foster,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 22163,Eric Foster,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 22163,Eric Foster,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -129247,6 +129266,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22414,Hanna Junk,Follower,All-Star,All-Star,Leader,,Intermediate,2026-05-05,36.0,Intermediate,Advanced
 22414,Hanna Junk,Follower,All-Star,All-Star,Leader,nan,Intermediate,2026-06-28,36,Intermediate,Advanced
 22414,Hanna Junk,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-08-24,36,Intermediate,Advanced
+22414,Hanna Junk,Follower,All-Star,All-Star,Leader,Advanced,Advanced,2026-12-14,1,Advance,Advanced
 22415,Laura Weber,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-06-14,,,
 22415,Laura Weber,Follower,Novice,Novice,Leader,Novice,Novice,2024-06-18,,,
 22415,Laura Weber,Follower,Novice,Novice,Leader,,,2025-05-08,,,
@@ -129309,6 +129329,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22425,Philipp Winking,Leader,Advanced,Advanced,Follower,,Novice,2025-05-17,,,Intermediate
 22425,Philipp Winking,Leader,Advanced,Advanced,Follower,,Novice,2026-06-23,N/A,N/A,Intermediate
 22425,Philipp Winking,Leader,Advanced,Advanced,Follower,nan,Novice,2026-06-28,,,Intermediate
+22425,Philipp Winking,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-12-14,,,Intermediate
 22426,Marvin Feja,Leader,Novice,Novice,Follower,Novice,Novice,2024-06-27,,,
 22426,Marvin Feja,Leader,Novice,Intermediate,Follower,Novice,Novice,2024-07-05,,,
 22426,Marvin Feja,Leader,Novice,Intermediate,Follower,,,2025-05-08,,,
@@ -129535,6 +129556,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22474,Anna Boryczko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 22474,Anna Boryczko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 22474,Anna Boryczko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+22474,Anna Boryczko,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,,,
 22475,Giorgia Rauccio,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-10-16,,,
 22475,Giorgia Rauccio,Follower,Novice,Novice,Leader,Novice,Novice,2024-10-23,,,
 22475,Giorgia Rauccio,Follower,Novice,Novice,Leader,,,2025-05-08,,,
@@ -130632,6 +130654,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22659,Michelle Krauthann,Follower,Novice,Novice,Leader,,,2025-05-16,1.0,Newcomer,
 22659,Mel Krauthann,Follower,Novice,Novice,Leader,n/a,n/a,2026-06-23,1,Newcomer,n/a
 22659,Mel Krauthann,Follower,Novice,Novice,Leader,nan,nan,2026-06-28,1,Newcomer,
+22659,Mel Krauthann,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,1,Newcomer,
 22660,Zsolt Almási,Leader,Novice,Novice,Follower,Newcomer,Novice,2024-05-06,,,
 22660,Zsolt Almási,Leader,Novice,Intermediate,Follower,Newcomer,Novice,2024-06-07,,,
 22660,Zsolt Almási,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-01-14,,,
@@ -131683,6 +131706,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22851,Damian Antczak,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 22851,Damian Antczak,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 22851,Damian Antczak,Leader,Novice,Intermediate,Follower,nan,nan,2026-07-04,,,
+22851,Damian Antczak,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,,,Novice
 22852,Gàbor Kalmàr,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 22852,Gàbor Kalmàr,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 22852,Gàbor Kalmàr,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -133606,6 +133630,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 23189,Rafał Jasionkowski,Leader,Advanced,Advanced,Follower,,Novice,2026-01-13,21.0,Novice,Intermediate
 23189,Rafał Jasionkowski,Leader,Advanced,Advanced,Follower,nan,Novice,2026-06-28,21,Novice,Intermediate
 23189,Rafał Jasionkowski,Leader,Advanced,Advanced,Follower,Intermediate,Intermediate,2026-08-24,21,Novice,Intermediate
+23189,Rafał Jasionkowski,Leader,Advanced,All-Star,Follower,Intermediate,Intermediate,2026-12-14,21,Novice,Intermediate
 23190,Piotr Majcher,Leader,Novice,Novice,Follower,Newcomer,Novice,2024-04-02,,,
 23190,Piotr Majcher,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 23190,Piotr Majcher,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -137859,6 +137884,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 23943,Janine Schlaak,Follower,Novice,Intermediate,Leader,n/a,n/a,2026-06-23,1,Newcomer,n/a
 23943,Janine Schlaak,Follower,Novice,Intermediate,Leader,nan,nan,2026-06-28,1,Newcomer,
 23943,Janine Schlaak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-07-15,1,Newcomer,Novice
+23943,Janine Schlaak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,10,Novice,Novice
 23944,Emma Hütter,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-08-08,,,
 23944,Emma Hütter,Follower,Novice,Novice,Leader,Novice,Novice,2025-04-18,,,
 23944,Emma Hütter,Follower,Novice,Novice,Leader,,,2025-05-08,,,
@@ -140210,6 +140236,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24361,Zuzanna Beckmann,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 24361,Zuzanna Beckmann,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
 24361,Zuzanna Beckmann,Follower,Novice,Intermediate,Leader,nan,nan,2026-08-10,,,
+24361,Zuzanna Beckmann,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,,,Novice
 24362,Hanna Müller,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-10-23,,,
 24362,Hanna Müller,Follower,Novice,Novice,Leader,Novice,Novice,2025-01-03,,,
 24362,Hanna Müller,Follower,Novice,Novice,Leader,,,2025-05-08,,,
@@ -140614,6 +140641,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24431,Katharina Uhl,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
 24431,Katharina Uhl,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 24431,Katharina Uhl,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+24431,Katharina Uhl,Leader,Novice,Novice,Follower,nan,nan,2026-12-14,1,Novice,
 24432,Michał Kłobucki,Leader,Novice,Novice,Follower,Newcomer,Novice,2024-10-30,,,
 24432,Michał Kłobucki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 24432,Michał Kłobucki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -141655,6 +141683,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24621,Julien Espagnet,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-05-05,12.0,Novice,Novice
 24621,Julien Espagnet,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-06-28,12,Novice,Novice
 24621,Julien Espagnet,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-09-22,13,Novice,Novice
+24621,Julien Espagnet,Leader,Advanced,Advanced,Follower,nan,Novice,2026-12-14,13,Novice,Intermediate
 24622,Frédéric Peñas,Leader,Novice,Novice,Follower,Newcomer,Novice,2024-11-16,,,
 24622,Frédéric Peñas,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 24622,Frédéric Peñas,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -142642,6 +142671,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24792,Red Elghazi,Leader,Advanced,Advanced,Follower,,Novice,2026-04-07,3.0,Novice,Intermediate
 24792,Red Elghazi,Leader,Advanced,Advanced,Follower,,Novice,2026-05-22,11.0,Novice,Intermediate
 24792,Red Elghazi,Leader,Advanced,Advanced,Follower,nan,Novice,2026-06-28,11,Novice,Intermediate
+24792,Red Elghazi,Leader,Advanced,Advanced,Follower,Intermediate,Intermediate,2026-12-14,19,Novice,Intermediate
 24793,Mimi Embola,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-01-03,,,
 24793,Mimi Embola,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 24793,Mimi Embola,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -142843,6 +142873,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24826,Lucas Melmer-Wolf,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,2,Novice,Novice
 24826,Lucas Melmer-Wolf,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-07-20,18,Novice,Novice
 24826,Lucas Melmer-Wolf,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-09-29,19,Novice,Novice
+24826,Lucas Melmer-Wolf,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,23,Novice,Novice
 24827,Polina Mirenkova,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-01-03,,,
 24827,Polina Mirenkova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 24827,Polina Mirenkova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -143751,6 +143782,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24984,Sergiej Szejko,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
 24984,Sergiej Szejko,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 24984,Sergiej Szejko,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+24984,Sergiej Szejko,Leader,Novice,Intermediate,Follower,nan,nan,2026-12-14,,,
 24985,Jerome Nizon,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-02-03,,,
 24985,Jerome Nizon,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 24985,Jerome Nizon,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -145125,6 +145157,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25240,Lisa Loskamp,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 25240,Lisa Loskamp,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25240,Lisa Loskamp,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+25240,Lisa Loskamp,Follower,Novice,Novice,Leader,nan,nan,2026-12-14,2,Newcomer,
 25241,Tjaša Zadravec,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-03-20,,,
 25241,Tjaša Zadravec,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 25241,Tjaša Zadravec,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -145439,6 +145472,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25299,Michał Lis,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 25299,Michał Lis,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,,,Novice
 25299,Michał Lis,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-11-03,,,Novice
+25299,Michał Lis,Leader,Advanced,Advanced,Follower,nan,Novice,2026-12-14,,,Intermediate
 25300,Patryk Okoński,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-03-27,,,
 25300,Patryk Okoński,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 25300,Patryk Okoński,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -145471,6 +145505,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25304,Ada Łysiak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-05-05,,,Novice
 25304,Ada Łysiak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 25304,Ada Łysiak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
+25304,Ada Łysiak,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-14,,,Novice
 25305,Ewa Milek,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-03-27,,,
 25305,Ewa Milek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 25305,Ewa Milek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -146118,6 +146153,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25425,Tomasz Gąsior,Leader,Novice,Intermediate,Follower,,,2026-03-18,,,
 25425,Tomasz Gąsior,Leader,Novice,Intermediate,Follower,n/a,n/a,2026-06-23,N/A,N/A,n/a
 25425,Tomasz Gąsior,Leader,Novice,Intermediate,Follower,nan,nan,2026-06-28,,,
+25425,Tomasz Gąsior,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,,,Novice
 25426,Stefan Istatkov,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-18,,,
 25426,Stefan Istatkov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 25426,Stefan Istatkov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -148143,6 +148179,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25871,Krzysztof Zajączkowski,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-17,,,Novice
 25871,Krzysztof Zajączkowski,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 25871,Krzysztof Zajączkowski,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,,,Novice
+25871,Krzysztof Zajączkowski,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-12-14,,,Novice
 25872,Marcin Grzesiak,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-06-12,,,Newcomer
 25872,Marcin Grzesiak,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25872,Marcin Grzesiak,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -148179,6 +148216,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25880,Agnieszka Paluszek,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-10-06,12,Novice,Novice
 25880,Agnieszka Paluszek,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-11-03,14,Novice,Novice
 25880,Agnieszka Paluszek,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-11-16,15,Novice,Novice
+25880,Agnieszka Paluszek,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,17,Novice,Novice
 25881,Karolina Hausman,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-06-12,,,Newcomer
 25881,Karolina Hausman,Follower,Novice,Intermediate,Leader,Newcomer,Newcomer,2025-12-17,,,Newcomer
 25881,Karolina Hausman,Follower,Novice,Intermediate,Leader,,,2026-01-21,,,
@@ -148312,6 +148350,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25916,Klaudia Nowocień,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25916,Klaudia Nowocień,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
 25916,Klaudia Nowocień,Follower,Novice,Intermediate,Leader,nan,nan,2026-10-21,,,
+25916,Klaudia Nowocień,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,,,Novice
 25917,Melanie Skischalli,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-06-20,,,Newcomer
 25917,Melanie Skischalli,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25917,Melanie Skischalli,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -148540,6 +148579,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 25988,Karolina Jozefowicz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-07-05,,,Newcomer
 25988,Karolina Jozefowicz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25988,Karolina Jozefowicz,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+25988,Karolina Jozefowicz,Follower,Novice,Novice,Leader,nan,nan,2026-12-14,1,Newcomer,
 25989,Paniz Alizadeh,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-07-05,,,Newcomer
 25989,Paniz Alizadeh,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 25989,Paniz Alizadeh,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -149694,12 +149734,14 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 26340,Kamil Gałuszka,Leader,Novice,Novice,Follower,,,2026-06-17,6.0,Newcomer,
 26340,Kamil Gałuszka,Leader,Novice,Novice,Follower,n/a,n/a,2026-06-23,6,Newcomer,n/a
 26340,Kamil Gałuszka,Leader,Novice,Novice,Follower,nan,nan,2026-06-28,6,Newcomer,
+26340,Kamil Gałuszka,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,6,Newcomer,Novice
 26341,Michal Sadowski,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-08-06,,,Newcomer
 26341,Michal Sadowski,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26341,Michal Sadowski,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 26342,Aneta Ostrówka,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-08-06,,,Newcomer
 26342,Aneta Ostrówka,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26342,Aneta Ostrówka,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+26342,Aneta Ostrówka,Leader,Novice,Novice,Follower,nan,nan,2026-12-14,1,Newcomer,
 26343,Michał Chudzik,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-08-06,,,Newcomer
 26343,Michał Chudzik,Leader,Novice,Intermediate,Follower,Newcomer,Newcomer,2025-11-10,,,Newcomer
 26343,Michał Chudzik,Leader,Novice,Intermediate,Follower,,,2026-01-21,,,
@@ -150662,6 +150704,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 26625,Marc Pape,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-09-16,,,Newcomer
 26625,Marc Pape,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26625,Marc Pape,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+26625,Marc Pape,Leader,Novice,Novice,Follower,nan,nan,2026-12-14,1,Newcomer,
 26626,Markus Maki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-09-16,,,Newcomer
 26626,Markus Maki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26626,Markus Maki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -151326,6 +151369,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 26821,Natalia Kaczuba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-10-16,,,Newcomer
 26821,Natalia Kaczuba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26821,Natalia Kaczuba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+26821,Natalia Kaczuba,Follower,Novice,Novice,Leader,nan,nan,2026-12-14,1,Newcomer,
 26822,Claudia Mattei,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-10-16,,,Newcomer
 26822,Claudia Mattei,Leader,Novice,Novice,Follower,,,2026-01-13,1.0,Newcomer,
 26822,Claudia Mattei,Leader,Novice,Novice,Follower,n/a,n/a,2026-06-23,1,Newcomer,n/a
@@ -152128,6 +152172,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27067,Mike Ádám,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27067,Mike Ádám,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 27067,Mike Ádám,Leader,Novice,Intermediate,Follower,nan,nan,2026-09-22,,,
+27067,Mike Ádám,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,,,Novice
 27068,Balázs Ferencz,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-11-10,,,Newcomer
 27068,Balázs Ferencz,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27068,Balázs Ferencz,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -152816,12 +152861,14 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27274,Monika Tenerowicz-Żaba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-12-17,,,Newcomer
 27274,Monika Tenerowicz-Żaba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27274,Monika Tenerowicz-Żaba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+27274,Monika Tenerowicz-Żaba,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,,,
 27275,Diana Wolińska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-12-17,,,Newcomer
 27275,Diana Wolińska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27275,Diana Wolińska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
 27276,Antonia Ryba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-12-17,,,Newcomer
 27276,Antonia Ryba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27276,Antonia Ryba,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+27276,Antonia Ryba,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,,,
 27277,Barbara Zając,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-12-17,,,Newcomer
 27277,Barbara Zając,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27277,Barbara Zając,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -152917,6 +152964,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27305,Patrick Scheungrab,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27305,Patrick Scheungrab,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 27305,Patrick Scheungrab,Leader,Novice,Novice,Follower,nan,nan,2026-07-04,6,Newcomer,
+27305,Patrick Scheungrab,Leader,Novice,Intermediate,Follower,nan,nan,2026-12-14,6,Newcomer,
 27306,Jochen Erhard,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-01-06,,,Newcomer
 27306,Jochen Erhard,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27306,Jochen Erhard,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -152933,6 +152981,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27310,Jannik Heitmann,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27310,Jannik Heitmann,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 27310,Jannik Heitmann,Leader,Novice,Intermediate,Follower,nan,nan,2026-08-24,,,
+27310,Jannik Heitmann,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-14,,,Novice
 27311,Sarah Scheinpflug,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-01-06,,,Newcomer
 27311,Sarah Scheinpflug,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27311,Sarah Scheinpflug,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -153239,6 +153288,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27402,Ákos Endre Eszter,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-01-13,,,Newcomer
 27402,Ákos Endre Eszter,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27402,Ákos Endre Eszter,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+27402,Ákos Endre Eszter,Leader,Novice,Intermediate,Follower,nan,nan,2026-12-14,,,
 27403,Dániel Jakobicz,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-01-13,,,Newcomer
 27403,Dániel Jakobicz,Leader,Novice,Novice,Follower,,,2026-03-18,1.0,Newcomer,
 27403,Dániel Jakobicz,Leader,Novice,Novice,Follower,n/a,n/a,2026-06-23,1,Newcomer,n/a
@@ -153247,6 +153297,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27404,Niklas Schumacher,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-01-13,,,Newcomer
 27404,Niklas Schumacher,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27404,Niklas Schumacher,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+27404,Niklas Schumacher,Follower,Novice,Novice,Leader,nan,nan,2026-12-14,1,Newcomer,
 27405,Fanny Peugniez,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-01-13,,,Newcomer
 27405,Fanny Peugniez,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27405,Fanny Peugniez,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -153503,6 +153554,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27481,Emma Jung-Rodriguez,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-10-21,3,Novice,Novice
 27481,Emma Jung-Rodriguez,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-10-28,5,Novice,Novice
 27481,Emma Jung-Rodriguez,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-11-17,17,Novice,Novice
+27481,Emma Jung-Rodriguez,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-14,19,Novice,Novice
 27482,Elodie Benvel,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-01-26,,,Newcomer
 27482,Elodie Benvel,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27482,Elodie Benvel,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -155527,6 +155579,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 28118,Lars Schmitt,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-04-28,,,Newcomer
 28118,Lars Schmitt,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 28118,Lars Schmitt,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+28118,Lars Schmitt,Leader,Novice,Intermediate,Follower,nan,nan,2026-12-14,,,
 28119,Manuel Weber,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-04-28,,,Newcomer
 28119,Manuel Weber,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 28119,Manuel Weber,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -156700,6 +156753,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 28649,Astrid Sandström,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-20,,,Newcomer
 28649,Astrid Sandström,Follower,Novice,Novice,Leader,nan,nan,2026-09-29,1,Newcomer,
 28650,Léonie Sygo,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-20,,,Newcomer
+28650,Léonie Sygo,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-14,,,
 28651,Lovisa Pettersson,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-20,,,Newcomer
 28652,Jenny Nilsson,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-20,,,Newcomer
 28653,Anna Wedin,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-20,,,Newcomer
@@ -156885,6 +156939,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 28820,Bent Gerce,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-08-10,,,Newcomer
 28821,Christina Weber,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-08-10,,,Newcomer
 28822,Maria Duhs,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-08-10,,,Newcomer
+28822,Maria Duhs,Follower,Novice,Novice,Leader,nan,nan,2026-12-14,3,Newcomer,
 28823,Jana Seyfried,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-08-10,,,Newcomer
 28824,Hannah Froschauer,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-08-10,,,Newcomer
 28825,Frauke Winterhalder,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-08-10,,,Newcomer
@@ -157773,3 +157828,26 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 29684,Oliver Jaster,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-07,,,Newcomer
 29685,Magdalena Kierczyńska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-07,,,Newcomer
 29687,Makaio Baricuatro,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-11,,,Newcomer
+29688,Julia Achter,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29689,Stephanie Buljugic,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29690,Anna Simitchieva,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29691,Franziska Schumann,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29692,Stanisław Rubach,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29693,Krzysztof Siekierzyński,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29694,Malgorzata Perzyna,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29695,Damian Mazur,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29696,Kamil Drab,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29697,Marcin Witkowski,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29698,Mateusz Jarecki,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29699,Martin Sölkner,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29700,Natalia Strzępka,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29701,Izabela Vasilevska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29702,Patrycja Mosionek,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29703,Svitlana Horokhovatska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29704,Olena Dodatko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29705,Izabela Burzyńska-Pędziwiatr,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29706,Gabriela Dziurman,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29707,Andreea Draghici,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29708,Jagienka Naglik,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29709,Oliwia Bubak,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
+29710,Karolina Stefańska,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-14,,,Newcomer
