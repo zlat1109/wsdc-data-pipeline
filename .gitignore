@@ -17,6 +17,7 @@ parser_output/*.csv
 data/merged_load/
 data/quality_reports/*.json
 !data/quality_reports/.gitkeep
+data/quality_reports/.live_competitions_synced
 
 # OS / IDE
 .DS_Store

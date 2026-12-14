@@ -24,6 +24,9 @@ python scripts/sync_dump_edition_dates.py --source live --apply --export --build
 # 4) Ship site: Actions → Force rebuild calendar/site
 ```
 
+Full-parse also runs this stream when repo secrets + bastion allowlist allow
+(`sync_live_competitions`, see `docs/operations/mysql-dump-reload.md`).
+
 DBeaver (optional smoke): host `127.0.0.1`, port `3307`, DB `wsdc`; Driver property
 `allowPublicKeyRetrieval=true` (and usually `useSSL=false` through the tunnel).
 

@@ -66,8 +66,28 @@ python scripts/sync_dump_edition_dates.py --source live --apply --export --build
 Then continue at [Quality gates](#4-quality-gates-local) and
 [Ship CSVs + site](#5-ship-csvs--site) below (same as dump path).
 
-CI / GitHub Actions do **not** open the bastion tunnel in v1 — this path is
-local-operator only.
+### Full-parse integration
+
+`full-parse.yml` runs `scripts/ci_live_competitions_sync.sh` after the points
+pipeline (input `sync_live_competitions`, default **true**), then re-exports
+CSVs when the sync actually applied.
+
+Required **repo secrets**:
+
+| Secret | Example / notes |
+|--------|-----------------|
+| `WSDC_SSH_PRIVATE_KEY` | Bastion private key PEM (same as `~/.ssh/id_ed25519`) |
+| `WSDC_BASTION_HOST` | `ec2-52-12-199-36.us-west-2.compute.amazonaws.com` |
+| `WSDC_BASTION_USER` | `ec2-user` |
+| `WSDC_RDS_HOST` | `wsdc-alpha….rds.amazonaws.com` |
+| `WSDC_MYSQL_USER` / `WSDC_MYSQL_PASSWORD` / `WSDC_MYSQL_DATABASE` | RO user (`denis` / `wsdc`) |
+
+If secrets are missing, the step **warns and skips** (parse still succeeds).
+If secrets are set but the tunnel fails, the job **fails**.
+
+**Bastion allowlist:** GitHub-hosted runner IPs rotate. Prefer a **self-hosted
+runner** on an IP Paul already allowlisted (e.g. Digi home IP), or ask Paul to
+allowlist a stable egress. Until then, run Path A locally after parse.
 
 ---
 

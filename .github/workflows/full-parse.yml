@@ -41,6 +41,11 @@ on:
         required: false
         default: ""
         type: string
+      sync_live_competitions:
+        description: "After points pipeline, refresh competitions/dates from live WSDC MySQL (SSH tunnel)"
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -188,6 +193,49 @@ jobs:
             args+=(--data-dir "${{ inputs.data_dir }}")
           fi
           "${args[@]}"
+
+      # Live WSDC MySQL (competitions + edition dates) — additional stream after points load.
+      # Needs bastion SSH secrets; bastion SG must allow this runner's egress IP
+      # (self-hosted on Digi allowlisted IP recommended; GitHub-hosted IPs rotate).
+      - name: Sync live WSDC MySQL competitions
+        id: live_competitions
+        if: ${{ success() && inputs.sync_live_competitions }}
+        env:
+          DB_HOST: ${{ secrets.DB_HOST }}
+          DB_PORT: ${{ secrets.DB_PORT }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          DB_SSLMODE: require
+          WSDC_SSH_PRIVATE_KEY: ${{ secrets.WSDC_SSH_PRIVATE_KEY }}
+          WSDC_BASTION_HOST: ${{ secrets.WSDC_BASTION_HOST }}
+          WSDC_BASTION_USER: ${{ secrets.WSDC_BASTION_USER }}
+          WSDC_RDS_HOST: ${{ secrets.WSDC_RDS_HOST }}
+          WSDC_MYSQL_USER: ${{ secrets.WSDC_MYSQL_USER }}
+          WSDC_MYSQL_PASSWORD: ${{ secrets.WSDC_MYSQL_PASSWORD }}
+          WSDC_MYSQL_DATABASE: ${{ secrets.WSDC_MYSQL_DATABASE }}
+          PYTHON: python
+        run: bash scripts/ci_live_competitions_sync.sh
+
+      - name: Re-export CSVs after live competitions
+        id: live_reexport
+        if: ${{ success() && inputs.sync_live_competitions && steps.live_competitions.outcome == 'success' }}
+        env:
+          DB_HOST: ${{ secrets.DB_HOST }}
+          DB_PORT: ${{ secrets.DB_PORT }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          DB_SSLMODE: require
+        run: |
+          set -e
+          # Soft-skip (missing secrets) exits 0 without this marker — keep prior export.
+          if [[ ! -f data/quality_reports/.live_competitions_synced ]]; then
+            echo "Live competitions did not apply in this run — keeping prior export"
+            exit 0
+          fi
+          python export.py
+          python scripts/validate_export_vs_db.py --data-dir data
 
       - name: Gate exported CSV vs Supabase
         env:
