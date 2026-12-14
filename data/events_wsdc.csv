@@ -1,22 +1,12 @@
 id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
-10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,October 2016,2016-10-01,2016,10,2016-10
-75,UCWDC Country Dance World Championship,"Dallas, TX, United States",https://ucwdc.org/worlds-home/,January 2016,2016-01-01,2016,1,2016-01
-92,MADjam,"Washington, DC, United States",http://www.atlanticdancejam.com,March 2023,2023-03-01,2023,3,2023-03
-164,Sea Sun and Swing,"La Grande Motte, France",https://www.seasunswing.fr/,August 2016,2016-08-01,2016,8,2016-08
-194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2014,2014-11-01,2014,11,2014-11
-149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2024,2024-07-01,2024,7,2024-07
-334,Countdown Swing Boston,"Mansfield (Boston), MA, United States",http://countdownswingboston.com/,January 2025,2025-01-01,2025,1,2025-01
-196,SwingCouver,"Portland, OR, United States",https://swingco.dance/,January 2025,2025-01-01,2025,1,2025-01
-184,BudaFest Open WCS Championships,"Budapest, Hungary",http://wcs-budafest.com/,January 2025,2025-01-01,2025,1,2025-01
-200,Austin Swing Dance Championships,"Austin, TX, United States",http://www.austinswing.com/,January 2025,2025-01-01,2025,1,2025-01
-309,Avignon City Swing,"Nimes, France",http://Www.avignoncityswing.com,January 2025,2025-01-01,2025,1,2025-01
-381,The Australian Classic West Coast Swing Dance Championships (Trial Event),"Sydney, Australia",http://www.dancewcsa.com.au,January 2025,2025-01-01,2025,1,2025-01
-242,Derby City Swing,"Louisville, KY, United States",https://derbycityswing.com/,January 2025,2025-01-01,2025,1,2025-01
 301,Swing Resolution,"Edinburgh, United Kingdom",http://www.swingresolution.com,January 2025,2025-01-01,2025,1,2025-01
 183,Freedom Swing Dance Challenge,"Wilmington, DE, United States",https://freedomswingdance.com/,January 2025,2025-01-01,2025,1,2025-01
 273,Charlotte Westie Fest,"Charlotte, NC, United States",https://charlottewestiefest.com/,February 2025,2025-02-01,2025,2,2025-02
 272,Paris Swing Classic,"Paris, France",http://pariswestiefest.com/?lang=en,February 2025,2025-02-01,2025,2,2025-02
 258,Swingtzerland,"Zürich, Switzerland",https://swingtzerland.com/,February 2025,2025-02-01,2025,2,2025-02
+75,UCWDC Country Dance World Championship,"Dallas, TX, United States",https://ucwdc.org/worlds-home/,January 2016,2016-01-01,2016,1,2016-01
+92,MADjam,"Washington, DC, United States",http://www.atlanticdancejam.com,March 2023,2023-03-01,2023,3,2023-03
+164,Sea Sun and Swing,"La Grande Motte, France",https://www.seasunswing.fr/,August 2016,2016-08-01,2016,8,2016-08
 217,San Diego Dance Festival,"San Diego, CA, United States",,April 2015,2015-04-01,2015,4,2015-04
 134,Swing Dance America,"Lake Geneva, IL, United States",,April 2015,2015-04-01,2015,4,2015-04
 253,Nordic WCS Championships,"Stockholm, Sweden",http://www.nordicwcschamps.com,May 2015,2015-05-01,2015,5,2015-05
@@ -981,7 +971,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 276,Anchor Festival,"Hamburg, Germany",,April 2017,2017-04-01,2017,4,2017-04
 203,Detonation Dance,"Manchester, United Kingdom",http://www.DetonationDance.com,April 2017,2017-04-01,2017,4,2017-04
 253,Nordic WCS Championships,"Stockholm, Sweden",http://www.nordicwcschamps.com,April 2017,2017-04-01,2017,4,2017-04
-256,Rock the Barn,"Umeå, Sweden",https://rockthebarn.se/,July 2019,2019-07-01,2019,7,2019-07
 218,Asia West Coast Swing Open,"Singapore, Singapore",https://www.asiawcsopen.com/,April 2017,2017-04-01,2017,4,2017-04
 144,Swingin' Into Spring,"Hartford, CT, United States",http://www.sis.djkenm.com,May 2017,2017-05-01,2017,5,2017-05
 277,Scotland Swing Classic,"Glasgow, United Kingdom",http://www.scottishswingclassic.com/,May 2017,2017-05-01,2017,5,2017-05
@@ -1205,7 +1194,6 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 157,New England Dance Festival,"Newton (Boston), MA, United States",http://www.nedancefestival.com,August 2018,2018-08-01,2018,8,2018-08
 148,Dance Mardi Gras,"New Orleans, LA, United States",http://www.dancemardigras.com,July 2018,2018-07-01,2018,7,2018-07
 149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2018,2018-07-01,2018,7,2018-07
-256,Rock the Barn,"Umeå, Sweden",https://rockthebarn.se/,July 2023,2023-07-01,2023,7,2023-07
 226,Ft. Lauderdale Swing & Shag Beach Bash,"Fort Lauderdale, FL, United States",,July 2018,2018-07-01,2018,7,2018-07
 77,Arizona Dance Classic,"Phoenix, AZ, United States",,August 2018,2018-08-01,2018,8,2018-08
 184,BudaFest Open WCS Championships,"Budapest, Hungary",http://wcs-budafest.com/,January 2024,2024-01-01,2024,1,2024-01
@@ -1317,6 +1305,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 59,Swing Fling,"Herndon, VA, United States",http://www.swingfling.com,August 2019,2019-08-01,2019,8,2019-08
 212,The After Party (TAP),"Orange County, CA, United States",http://www.tapwcs.com,December 2019,2019-12-01,2019,12,2019-12
 42,Floorplay Swing Vacation,"Orlando, FL, United States",http://www.floorplayswingvacation.com,December 2019,2019-12-01,2019,12,2019-12
+256,Rock the Barn,"Umeå, Sweden",https://rockthebarn.se/,July 2019,2019-07-01,2019,7,2019-07
 96,Liberty Swing Dance Championships,"New Brunswick, NJ, United States",http://www.libertyswing.com,June 2019,2019-06-01,2019,6,2019-06
 207,Dance N Play,"Bend, OR, United States",https://dancenplay.com/,June 2019,2019-06-01,2019,6,2019-06
 234,Philly Swing Classic,"Wilmington, DE, United States",http://www.phillyswing.com,September 2019,2019-09-01,2019,9,2019-09
@@ -1597,6 +1586,7 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 125,Swing City Chicago,"Chicago, IL, United States",https://swingcitychicago.com,October 2023,2023-10-01,2023,10,2023-10
 196,SwingCouver,"Portland, OR, United States",https://swingco.dance/,January 2024,2024-01-01,2024,1,2024-01
 238,Winter White,"Oslo, Norway",http://www.winterwhite.no,December 2023,2023-12-01,2023,12,2023-12
+256,Rock the Barn,"Umeå, Sweden",https://rockthebarn.se/,July 2023,2023-07-01,2023,7,2023-07
 225,Wild Wild Westie,"Dallas, TX, United States",http://www.WildWildWestie.com,July 2023,2023-07-01,2023,7,2023-07
 206,Hungarian Open,"Budapest, Hungary",http://wcs-ho.com/,June 2023,2023-06-01,2023,6,2023-06
 167,Best of the Best WCS,"Sydney, Australia",https://www.bestofthebestwcs.com/,September 2023,2023-09-01,2023,9,2023-09
@@ -1880,6 +1870,16 @@ id,name,location,url,date,parsed_date,event_year,event_month,event_year_month
 367,Go West SwingFest,"Perth, Australia",,October 2026,2026-10-01,2026,10,2026-10
 231,Trilogy Swing,"Raleigh, NC, United States",http://www.trilogywcs.com,September 2026,2026-09-01,2026,9,2026-09
 255,Indy Dance Explosion,"Fort Wayne, IN, United States",http://www.indydancex.com,June 2025,2025-06-01,2025,6,2025-06
+10,Bridgetown Swing Boogie,"Vancouver, WA, United States",,October 2016,2016-10-01,2016,10,2016-10
+149,Florida Dance Magic,"Fort Lauderdale, FL, United States",https://floridadancemagic.com/,July 2024,2024-07-01,2024,7,2024-07
+194,Moscow Westie Fest,"Moscow, Russia",https://westiefest.org/en/,November 2014,2014-11-01,2014,11,2014-11
+334,Countdown Swing Boston,"Mansfield (Boston), MA, United States",http://countdownswingboston.com/,January 2025,2025-01-01,2025,1,2025-01
+196,SwingCouver,"Portland, OR, United States",https://swingco.dance/,January 2025,2025-01-01,2025,1,2025-01
+184,BudaFest Open WCS Championships,"Budapest, Hungary",http://wcs-budafest.com/,January 2025,2025-01-01,2025,1,2025-01
+200,Austin Swing Dance Championships,"Austin, TX, United States",http://www.austinswing.com/,January 2025,2025-01-01,2025,1,2025-01
+309,Avignon City Swing,"Nimes, France",http://Www.avignoncityswing.com,January 2025,2025-01-01,2025,1,2025-01
+381,The Australian Classic West Coast Swing Dance Championships (Trial Event),"Sydney, Australia",http://www.dancewcsa.com.au,January 2025,2025-01-01,2025,1,2025-01
+242,Derby City Swing,"Louisville, KY, United States",https://derbycityswing.com/,January 2025,2025-01-01,2025,1,2025-01
 7,Boogie & Blues,"Long Beach, CA, United States",,October 2000,2000-10-01,2000,10,2000-10
 7,Boogie & Blues,"Long Beach, CA, United States",,October 2001,2001-10-01,2001,10,2001-10
 1,4TH of July Convention,"Phoenix, AZ, United States",http://phoenix4thofjuly.com,July 1991,1991-07-01,1991,7,1991-07
