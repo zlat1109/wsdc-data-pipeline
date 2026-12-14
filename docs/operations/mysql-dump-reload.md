@@ -66,8 +66,13 @@ python scripts/sync_dump_edition_dates.py --source live --apply --export --build
 Then continue at [Quality gates](#4-quality-gates-local) and
 [Ship CSVs + site](#5-ship-csvs--site) below (same as dump path).
 
-CI / GitHub Actions do **not** open the bastion tunnel in v1 — this path is
-local-operator only.
+**Not part of full-parse CI.** GitHub-hosted runners have no stable egress IP for
+the bastion allowlist, so live MySQL stays a **manual** stream:
+
+1. Full-parse finishes (points → Supabase → CSV/site).
+2. Locally: open SSH tunnel → `--source live` competitions + dates (Path A above).
+3. Optional: Force rebuild calendar/site if you need CSV/git/site to pick up new
+   `competitions_best` without waiting for the next parse export.
 
 ---
 
