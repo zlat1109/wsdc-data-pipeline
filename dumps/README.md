@@ -24,6 +24,10 @@ python scripts/sync_dump_edition_dates.py --source live --apply --export --build
 # 4) Ship site: Actions → Force rebuild calendar/site
 ```
 
+After a cloud **full-parse**, re-run steps 3–4 here (tunnel + `--source live`) so
+exact headcounts catch up — not wired into Actions (no stable runner IP on the
+bastion allowlist).
+
 DBeaver (optional smoke): host `127.0.0.1`, port `3307`, DB `wsdc`; Driver property
 `allowPublicKeyRetrieval=true` (and usually `useSSL=false` through the tunnel).
 
