@@ -25,7 +25,7 @@ folium>=0.14.0
 psycopg[binary]>=3.1.0
 
 # WSDC MySQL (live RO extract via local SSH tunnel)
-pymysql>=1.1.0
+pymysql>=1.2.4
 
 # Config
 python-dotenv>=1.0.0
