@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-08T19:54:15.258845+00:00",
+  "scraped_at": "2026-12-16T03:20:17.354427+00:00",
   "source": "https://worldsdc.com/events/calendar/",
   "min_start": "2025-01-01",
-  "raw_count": 684,
-  "event_count": 524,
+  "raw_count": 689,
+  "event_count": 529,
   "events": [
     {
       "event_name": "Floorplay Swing Vacation",
@@ -9280,14 +9280,14 @@
       "raw_end": "2027-04-12"
     },
     {
-      "event_name": "KOREAN OPEN WCS CHAMPIONSHIPS",
-      "calendar_title": "KOREAN OPEN WCS CHAMPIONSHIPS",
-      "catalog_name": "KOREAN OPEN WCS CHAMPIONSHIPS",
+      "event_name": "Korean Open WCS Championships",
+      "calendar_title": "Korean Open WCS Championships",
+      "catalog_name": "Korean Open WCS Championships",
       "name_key": "koreanopenwcschampionships",
       "start_date": "2027-04-08",
       "end_date": "2027-04-11",
-      "url": "https://www.kopenwcs.com",
-      "url_key": "kopenwcs.com",
+      "url": "https://kowcs.com/",
+      "url_key": "kowcs.com",
       "results_year": 2027,
       "results_month": 4,
       "edition_ym_candidates": [
@@ -9297,7 +9297,7 @@
       "date_source": "wsdc_calendar",
       "flags": [],
       "status_tags": [],
-      "source_fingerprint": "4387e59e411ddba91259cfa1",
+      "source_fingerprint": "b8b27411a1068b4c022cc7a1",
       "raw_start": "2027-04-08",
       "raw_end": "2027-04-12"
     },
@@ -11004,6 +11004,28 @@
       "raw_end": "2027-09-27"
     },
     {
+      "event_name": "Westie Harbor",
+      "calendar_title": "Westie Harbor",
+      "catalog_name": "Westie Harbor",
+      "name_key": "westieharbor",
+      "start_date": "2027-09-23",
+      "end_date": "2027-09-27",
+      "url": "https://westieharbor.com/",
+      "url_key": "westieharbor.com",
+      "results_year": 2027,
+      "results_month": 9,
+      "edition_ym_candidates": [
+        "2027-09"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "ca61e0412b6f60a5c333cbb5",
+      "raw_start": "2027-09-23",
+      "raw_end": "2027-09-28"
+    },
+    {
       "event_name": "Philly Swing Classic",
       "calendar_title": "Philly Swing Classic",
       "catalog_name": "Philly Swing Classic",
@@ -11314,6 +11336,29 @@
       "raw_end": "2027-11-01"
     },
     {
+      "event_name": "Warsaw Halloween Swing",
+      "calendar_title": "Warsaw Halloween Swing",
+      "catalog_name": "Warsaw Halloween Swing",
+      "name_key": "warsawhalloweenswing",
+      "start_date": "2027-10-28",
+      "end_date": "2027-11-01",
+      "url": "https://warsawhalloweenswing.com",
+      "url_key": "warsawhalloweenswing.com",
+      "results_year": 2027,
+      "results_month": 11,
+      "edition_ym_candidates": [
+        "2027-11",
+        "2027-10"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "1b50342ca4410f46728b1a1d",
+      "raw_start": "2027-10-28",
+      "raw_end": "2027-11-02"
+    },
+    {
       "event_name": "Tampa Bay Classic",
       "calendar_title": "Tampa Bay Classic",
       "catalog_name": "Tampa Bay Classic",
@@ -11488,6 +11533,72 @@
       "source_fingerprint": "a40886478af8dc9410f01b82",
       "raw_start": "2027-11-24",
       "raw_end": "2027-11-29"
+    },
+    {
+      "event_name": "CASH Bash",
+      "calendar_title": "CASH Bash",
+      "catalog_name": "CASH Bash",
+      "name_key": "cashbash",
+      "start_date": "2027-11-25",
+      "end_date": "2027-11-28",
+      "url": "https://cashdanceclub.org/cash-bash/",
+      "url_key": "cashdanceclub.org/cash-bash",
+      "results_year": 2027,
+      "results_month": 11,
+      "edition_ym_candidates": [
+        "2027-11"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "94711c7c6282c61d13c19cbd",
+      "raw_start": "2027-11-25",
+      "raw_end": "2027-11-29"
+    },
+    {
+      "event_name": "The After Party aka TAP",
+      "calendar_title": "The After Party aka TAP",
+      "catalog_name": "The After Party aka TAP",
+      "name_key": "theafterpartyakatap",
+      "start_date": "2027-12-02",
+      "end_date": "2027-12-05",
+      "url": "https://www.tapwcs.com",
+      "url_key": "tapwcs.com",
+      "results_year": 2027,
+      "results_month": 12,
+      "edition_ym_candidates": [
+        "2027-12"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "c7565ee0187a54d801b6551c",
+      "raw_start": "2027-12-02",
+      "raw_end": "2027-12-06"
+    },
+    {
+      "event_name": "Berlin Swing Revolution",
+      "calendar_title": "Berlin Swing Revolution",
+      "catalog_name": "Berlin Swing Revolution",
+      "name_key": "berlinswingrevolution",
+      "start_date": "2027-12-09",
+      "end_date": "2027-12-13",
+      "url": "https://berlinswingrevolution.com",
+      "url_key": "berlinswingrevolution.com",
+      "results_year": 2027,
+      "results_month": 12,
+      "edition_ym_candidates": [
+        "2027-12"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "fd37f76219c8f475756d1d03",
+      "raw_start": "2027-12-09",
+      "raw_end": "2027-12-14"
     },
     {
       "event_name": "Euro Dance Festival",

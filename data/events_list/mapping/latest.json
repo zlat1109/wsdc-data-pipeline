@@ -1,50 +1,14 @@
 {
   "summary": {
-    "scheduled_active": 163,
-    "confirmed": 154,
+    "scheduled_active": 166,
+    "confirmed": 157,
     "suggested": 0,
     "review": 0,
     "new_unmapped": 9,
-    "location_drifts": 18,
-    "name_variants": 45
+    "location_drifts": 16,
+    "name_variants": 43
   },
   "confirmed": [
-    {
-      "source_fingerprint": "f834b6a8821e2000d3f24be0",
-      "list_name": "Berlin Swing Revolution",
-      "start_date": "2026-12-10",
-      "location_raw": "Berlin, Berlin, Germany",
-      "list_url": "https://berlinswingrevolution.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 271,
-      "canonical_name": "Berlin Swing Revolution",
-      "catalog_url": "https://berlinswingrevolution.com",
-      "typical_location": "Berlin, Germany",
-      "location_score": 0.92,
-      "location_flag": "ok",
-      "notes": []
-    },
-    {
-      "source_fingerprint": "49309596f969680bb9de4375",
-      "list_name": "Santa Swing",
-      "start_date": "2026-12-10",
-      "location_raw": "Kraków, Poland",
-      "list_url": "https://www.santaswing.pl/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 377,
-      "canonical_name": "Santa Swing",
-      "catalog_url": "https://www.santaswing.pl/",
-      "typical_location": "Kraków, Poland",
-      "location_score": 1.0,
-      "location_flag": "ok",
-      "notes": []
-    },
     {
       "source_fingerprint": "9a31883cf60e263f75d348e9",
       "list_name": "UCWDC Country Dance World Championships",
@@ -937,14 +901,14 @@
       ]
     },
     {
-      "source_fingerprint": "4387e59e411ddba91259cfa1",
-      "list_name": "KOREAN OPEN WCS CHAMPIONSHIPS",
+      "source_fingerprint": "b8b27411a1068b4c022cc7a1",
+      "list_name": "Korean Open WCS Championships",
       "start_date": "2027-04-08",
       "location_raw": "Incheon, Incheon, Republic of Korea",
-      "list_url": "https://www.kopenwcs.com/",
+      "list_url": "https://kowcs.com/",
       "status_event": "Registry Event",
       "match_status": "confirmed",
-      "match_method": "url",
+      "match_method": "exact_name",
       "confidence": 1.0,
       "canonical_event_id": 210,
       "canonical_name": "Korean Open WCS Championships",
@@ -953,7 +917,7 @@
       "location_score": 0.92,
       "location_flag": "ok",
       "notes": [
-        "Name differs: list='KOREAN OPEN WCS CHAMPIONSHIPS' catalog='Korean Open WCS Championships'"
+        "List URL 'https://kowcs.com/' differs from catalog URL 'https://www.kopenwcs.com/' — using event name"
       ]
     },
     {
@@ -1329,15 +1293,14 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 342,
-      "canonical_name": "Global Grand Prix - West Coast Swing Reunion",
-      "catalog_url": "https://www.globalgrandprixwcs.com/",
-      "typical_location": "Toulouse, France",
-      "location_score": 0.4090909090909091,
-      "location_flag": "site_differs_from_history",
+      "canonical_event_id": 429,
+      "canonical_name": "Gateway Swing Classic",
+      "catalog_url": "",
+      "typical_location": null,
+      "location_score": 0.0,
+      "location_flag": "unknown",
       "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='Global Grand Prix - West Coast Swing Reunion'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Toulouse, France' (venue may have moved)"
+        "No historical location in catalog for comparison"
       ]
     },
     {
@@ -2173,14 +2136,14 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 324,
+      "canonical_event_id": 415,
       "canonical_name": "Calgary Town Open",
-      "catalog_url": "https://ctodance.ca/",
-      "typical_location": "Ottawa, Canada",
-      "location_score": 0.5263157894736842,
-      "location_flag": "site_differs_from_history",
+      "catalog_url": "",
+      "typical_location": null,
+      "location_score": 0.0,
+      "location_flag": "unknown",
       "notes": [
-        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
+        "No historical location in catalog for comparison"
       ]
     },
     {
@@ -2382,6 +2345,24 @@
       "catalog_url": "http://www.MidlandSwingOpen.com",
       "typical_location": "London, United Kingdom",
       "location_score": 1.0,
+      "location_flag": "ok",
+      "notes": []
+    },
+    {
+      "source_fingerprint": "ca61e0412b6f60a5c333cbb5",
+      "list_name": "Westie Harbor",
+      "start_date": "2027-09-23",
+      "location_raw": "Göteborg, Sweden",
+      "list_url": "https://westieharbor.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 392,
+      "canonical_name": "Westie Harbor",
+      "catalog_url": "",
+      "typical_location": "Gothenburg, Sweden",
+      "location_score": 0.8235294117647058,
       "location_flag": "ok",
       "notes": []
     },
@@ -2648,6 +2629,24 @@
       "notes": []
     },
     {
+      "source_fingerprint": "1b50342ca4410f46728b1a1d",
+      "list_name": "Warsaw Halloween Swing",
+      "start_date": "2027-10-28",
+      "location_raw": "Warsaw, Mazowieskie, Poland",
+      "list_url": "https://warsawhalloweenswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 236,
+      "canonical_name": "Warsaw Halloween Swing",
+      "catalog_url": "http://www.warsawhalloweenswing.com",
+      "typical_location": "Warsaw, Poland",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
+    },
+    {
       "source_fingerprint": "149cb13afcee5e87f68c8299",
       "list_name": "Tampa Bay Classic",
       "start_date": "2027-11-05",
@@ -2801,6 +2800,64 @@
       "notes": [
         "Name differs: list='The Open World Swing Dance Championships' catalog='US Open Swing Dance Championships'"
       ]
+    },
+    {
+      "source_fingerprint": "94711c7c6282c61d13c19cbd",
+      "list_name": "CASH Bash",
+      "start_date": "2027-11-25",
+      "location_raw": "Cleveland, OH, United States",
+      "list_url": "https://cashdanceclub.org/cash-bash/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 87,
+      "canonical_name": "CASH Bash",
+      "catalog_url": "http://Cashdanceclub.org",
+      "typical_location": "Cleveland, OH",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "List URL 'https://cashdanceclub.org/cash-bash/' differs from catalog URL 'http://Cashdanceclub.org' — using event name"
+      ]
+    },
+    {
+      "source_fingerprint": "c7565ee0187a54d801b6551c",
+      "list_name": "The After Party aka TAP",
+      "start_date": "2027-12-02",
+      "location_raw": "Irvine, CA, United States",
+      "list_url": "https://www.tapwcs.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 473,
+      "canonical_name": "The After Party aka TAP",
+      "catalog_url": "",
+      "typical_location": null,
+      "location_score": 0.0,
+      "location_flag": "unknown",
+      "notes": [
+        "No historical location in catalog for comparison"
+      ]
+    },
+    {
+      "source_fingerprint": "fd37f76219c8f475756d1d03",
+      "list_name": "Berlin Swing Revolution",
+      "start_date": "2027-12-09",
+      "location_raw": "Berlin, Berlin, Germany",
+      "list_url": "https://berlinswingrevolution.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 271,
+      "canonical_name": "Berlin Swing Revolution",
+      "catalog_url": "https://berlinswingrevolution.com",
+      "typical_location": "Berlin, Germany",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
     },
     {
       "source_fingerprint": "0e485aa8568c6408b8ff891a",
@@ -3227,27 +3284,6 @@
       ]
     },
     {
-      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
-      "list_name": "Gateway Swing Classic",
-      "start_date": "2027-05-20",
-      "location_raw": "St. Louis, MO, United States",
-      "list_url": "http://gatewayswing.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 342,
-      "canonical_name": "Global Grand Prix - West Coast Swing Reunion",
-      "catalog_url": "https://www.globalgrandprixwcs.com/",
-      "typical_location": "Toulouse, France",
-      "location_score": 0.4090909090909091,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='Global Grand Prix - West Coast Swing Reunion'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Toulouse, France' (venue may have moved)"
-      ]
-    },
-    {
       "source_fingerprint": "6a2fa76491a42cb1136df4e9",
       "list_name": "Spring Time Swing",
       "start_date": "2027-05-20",
@@ -3387,26 +3423,6 @@
       "location_flag": "site_differs_from_history",
       "notes": [
         "Site location 'Boston, MA, United States' differs from catalog typical 'Woburn (Boston), MA' (venue may have moved)"
-      ]
-    },
-    {
-      "source_fingerprint": "22c52d0d7473e9e39fb70d57",
-      "list_name": "Calgary Town Open",
-      "start_date": "2027-08-26",
-      "location_raw": "Calgary, Alberta, Canada",
-      "list_url": "https://ctodance.ca/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 324,
-      "canonical_name": "Calgary Town Open",
-      "catalog_url": "https://ctodance.ca/",
-      "typical_location": "Ottawa, Canada",
-      "location_score": 0.5263157894736842,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
       ]
     },
     {
@@ -3796,26 +3812,6 @@
       ]
     },
     {
-      "source_fingerprint": "4387e59e411ddba91259cfa1",
-      "list_name": "KOREAN OPEN WCS CHAMPIONSHIPS",
-      "start_date": "2027-04-08",
-      "location_raw": "Incheon, Incheon, Republic of Korea",
-      "list_url": "https://www.kopenwcs.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "url",
-      "confidence": 1.0,
-      "canonical_event_id": 210,
-      "canonical_name": "Korean Open WCS Championships",
-      "catalog_url": "https://www.kopenwcs.com/",
-      "typical_location": "Incheon, Republic of Korea",
-      "location_score": 0.92,
-      "location_flag": "ok",
-      "notes": [
-        "Name differs: list='KOREAN OPEN WCS CHAMPIONSHIPS' catalog='Korean Open WCS Championships'"
-      ]
-    },
-    {
       "source_fingerprint": "9eb4e92c441cadd7a288df00",
       "list_name": "Asia WCS Open 2027",
       "start_date": "2027-04-15",
@@ -3954,27 +3950,6 @@
       "location_flag": "ok",
       "notes": [
         "Name differs: list='SOM-Swing of Music' catalog='SOM - Swing of Music'"
-      ]
-    },
-    {
-      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
-      "list_name": "Gateway Swing Classic",
-      "start_date": "2027-05-20",
-      "location_raw": "St. Louis, MO, United States",
-      "list_url": "http://gatewayswing.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 342,
-      "canonical_name": "Global Grand Prix - West Coast Swing Reunion",
-      "catalog_url": "https://www.globalgrandprixwcs.com/",
-      "typical_location": "Toulouse, France",
-      "location_score": 0.4090909090909091,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='Global Grand Prix - West Coast Swing Reunion'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Toulouse, France' (venue may have moved)"
       ]
     },
     {
@@ -4402,6 +4377,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-08T19:53:46.618630+00:00",
-  "catalog_events": 428
+  "generated_at": "2026-12-16T03:20:00.635205+00:00",
+  "catalog_events": 429
 }
