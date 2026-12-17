@@ -66,6 +66,7 @@ exclude_docs: |
   DATA_SYNC.md
   GITHUB_ACTIONS.md
   MANUAL_PIPELINE.md
+  _export/**
 
 nav:
   - Home: index.md
@@ -105,6 +106,7 @@ nav:
     - operations/index.md
     - Pipeline runbook: operations/pipeline-runbook.md
     - WSDC MySQL source (live or dump): operations/mysql-dump-reload.md
+    - Committee Raw dumps (Drive): operations/committee-raw-dumps.md
     - Competition Results: operations/competition-results.md
     - Event Editions: operations/event-editions.md
     - Todd Analytical Datasets: operations/todd-analytical-datasets.md

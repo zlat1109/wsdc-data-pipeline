@@ -28,6 +28,10 @@ After a cloud **full-parse**, re-run steps 3–4 here (tunnel + `--source live`)
 exact headcounts catch up — not wired into Actions (no stable runner IP on the
 bastion allowlist).
 
+**Committee Raw (Drive):** after that sync, also dump for the shared warehouse —
+[docs/operations/committee-raw-dumps.md](../docs/operations/committee-raw-dumps.md)
+(`./scripts/dump_wsdc_mysql_for_committee_raw.sh`; Drive upload via agent).
+
 DBeaver (optional smoke): host `127.0.0.1`, port `3307`, DB `wsdc`; Driver property
 `allowPublicKeyRetrieval=true` (and usually `useSSL=false` through the tunnel).
 

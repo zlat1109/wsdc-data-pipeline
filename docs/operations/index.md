@@ -6,6 +6,7 @@ Runbooks for pipeline execution, CI, data sync, repairs, and monitoring.
 |-----|-------------|
 | [pipeline-runbook.md](pipeline-runbook.md) | Manual parse, load, export |
 | [mysql-dump-reload.md](mysql-dump-reload.md) | Live RO or dump → competitions + dates → site |
+| [committee-raw-dumps.md](committee-raw-dumps.md) | After live sync: mysqldump → committee Drive Raw (agent upload) |
 | [competition-results.md](competition-results.md) | Competition Results parquet → `core.cr_*` enrichment + registry page |
 | [event-editions.md](event-editions.md) | Todd Event Editions → attributes / status / metros / venues / officials |
 | [todd-analytical-datasets.md](todd-analytical-datasets.md) | New Todd zip: CR + EE load order, gate, Registry, promote rematch |

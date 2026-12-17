@@ -15,6 +15,10 @@ Site push details: [analytics-site-sync.md](analytics-site-sync.md).
 Script internals: [load_competitions_from_dump.py](repair-scripts.md#load_competitions_from_dumppy),
 [sync_dump_edition_dates.py](repair-scripts.md#sync_dump_edition_datespy).
 
+**Committee Drive Raw:** after this live sync, publish a full mysqldump for Todd’s
+warehouse — [committee-raw-dumps.md](committee-raw-dumps.md)
+(`./scripts/dump_wsdc_mysql_for_committee_raw.sh` + agent upload).
+
 ---
 
 ## What this updates
