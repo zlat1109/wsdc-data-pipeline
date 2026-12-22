@@ -201,7 +201,8 @@ if [[ "${CALENDAR_OK}" == "1" ]]; then
   python3 "${PIPELINE_ROOT}/scripts/check_event_trends_site_coverage.py" \
     --growth "${GROWTH_JSON}" \
     --edition-points "${WORKDIR}/static/data/edition_points.json" \
-    --cities-geojson "${WORKDIR}/static/data/geo/cities.geojson"
+    --cities-geojson "${WORKDIR}/static/data/geo/cities.geojson" \
+    --require-cities
 fi
 
 python3 "${WORKDIR}/scripts/validate_site_data.py" || {

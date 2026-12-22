@@ -19,21 +19,52 @@ def city_key(city: str, country: str, state: str | None) -> str:
     return f"{city}|{country}"
 
 
+def incomplete_growth_editions(growth: dict) -> list[str]:
+    """Return growth rows that cannot form an L2 awarded-points key."""
+    missing: list[str] = []
+    for idx, edition in enumerate(growth.get("editions") or []):
+        if not isinstance(edition, dict):
+            missing.append(f"editions[{idx}]")
+            continue
+        event_id = edition.get("event_id")
+        year = edition.get("year")
+        month = edition.get("month")
+        if event_id is None or year is None or month is None:
+            label = edition.get("name") or f"editions[{idx}]"
+            missing.append(str(label))
+            continue
+        try:
+            int(event_id)
+            int(year)
+            int(month)
+        except (TypeError, ValueError):
+            label = edition.get("name") or f"editions[{idx}]"
+            missing.append(str(label))
+    return missing
+
+
 def growth_edition_keys(growth: dict) -> set[str]:
     keys: set[str] = set()
     for edition in growth.get("editions") or []:
+        if not isinstance(edition, dict):
+            continue
         event_id = edition.get("event_id")
         year = edition.get("year")
         month = edition.get("month")
         if event_id is None or year is None or month is None:
             continue
-        keys.add(f"{int(event_id)}|{int(year)}|{int(month)}")
+        try:
+            keys.add(f"{int(event_id)}|{int(year)}|{int(month)}")
+        except (TypeError, ValueError):
+            continue
     return keys
 
 
 def growth_city_keys(growth: dict) -> set[str]:
     keys: set[str] = set()
     for edition in growth.get("editions") or []:
+        if not isinstance(edition, dict):
+            continue
         city = (edition.get("city") or "").strip()
         country = (edition.get("country") or "").strip()
         if not city or not country:
@@ -65,6 +96,15 @@ def main() -> int:
     points = load_json(args.edition_points)
     cities_fc = load_json(args.cities_geojson)
 
+    incomplete = incomplete_growth_editions(growth)
+    if incomplete:
+        print(
+            "event_growth.json editions missing event_id|year|month: "
+            + ", ".join(incomplete[:20]),
+            file=sys.stderr,
+        )
+        return 1
+
     edition_keys = growth_edition_keys(growth)
     point_keys = set((points.get("editions") or {}).keys())
     missing_points = sorted(edition_keys - point_keys)
@@ -87,6 +127,12 @@ def main() -> int:
             print(msg, file=sys.stderr)
             return 1
         print("warning: " + msg, file=sys.stderr)
+        print(
+            f"coverage incomplete: editions={len(edition_keys)} "
+            f"points={len(point_keys)} cities={len(city_ids)} "
+            f"missing_cities={len(missing_cities)}"
+        )
+        return 0
 
     print(
         f"coverage ok: editions={len(edition_keys)} "
