@@ -42,6 +42,22 @@ def _identity_key(event: dict) -> tuple[str, str] | None:
     return start, name_key
 
 
+def _is_month_stub_event(event: dict) -> bool:
+    start = _parse_iso(event.get("start_date"))
+    end = _parse_iso(event.get("end_date")) or start
+    if not start or not end:
+        return False
+    return start.day == 1 and end == start
+
+
+def _month_key(event: dict) -> tuple[str, int, int] | None:
+    start = _parse_iso(event.get("start_date"))
+    name_key = point_summary_identity_name(event.get("name") or "")
+    if not start or not name_key:
+        return None
+    return name_key, start.year, start.month
+
+
 def load_summaries(path: Path) -> dict:
     if not path.exists():
         return {"summaries": []}
@@ -80,6 +96,32 @@ def flatten_events_by_identity(payload: dict) -> dict[tuple[str, str], dict]:
         if key and key not in out:
             out[key] = meta
     return out
+
+
+def flatten_events_by_month(payload: dict) -> dict[tuple[str, int, int], dict]:
+    """Map (canonical name, year, month) → first published slug entry."""
+    out: dict[tuple[str, int, int], dict] = {}
+    for _slug, meta in flatten_events_by_slug(payload).items():
+        key = _month_key(meta["event"])
+        if key and key not in out:
+            out[key] = meta
+    return out
+
+
+def _stub_month_prior(
+    candidate: dict,
+    by_month: dict[tuple[str, int, int], dict],
+) -> dict | None:
+    """Match a corrected day-date card to the first-published month-stub slug."""
+    key = _month_key(candidate)
+    if not key:
+        return None
+    prior = by_month.get(key)
+    if prior is None:
+        return None
+    if _is_month_stub_event(prior["event"]) or _is_month_stub_event(candidate):
+        return prior
+    return None
 
 
 def _preserve_unknown_fields(existing: dict, new_event: dict) -> dict:
@@ -123,6 +165,7 @@ def merge_points_summaries(
     summaries = list(payload.get("summaries") or [])
     by_slug = flatten_events_by_slug({"summaries": summaries})
     by_identity = flatten_events_by_identity({"summaries": summaries})
+    by_month = flatten_events_by_month({"summaries": summaries})
 
     created: list[str] = []
     updated: list[str] = []
@@ -145,6 +188,8 @@ def merge_points_summaries(
         if slug not in by_slug:
             ident = _identity_key(candidate)
             prior = by_identity.get(ident) if ident else None
+            if prior is None:
+                prior = _stub_month_prior(candidate, by_month)
             if prior is not None:
                 published = (prior["event"].get("slug") or "").strip()
                 if published and published != slug:
@@ -169,6 +214,9 @@ def merge_points_summaries(
             ident = _identity_key(merged_event)
             if ident:
                 by_identity[ident] = by_slug[slug]
+            month_ident = _month_key(merged_event)
+            if month_ident:
+                by_month[month_ident] = by_slug[slug]
             continue
 
         # New entity: only after cutoff and with content.
@@ -194,6 +242,9 @@ def merge_points_summaries(
         ident = _identity_key(event)
         if ident:
             by_identity[ident] = meta
+        month_ident = _month_key(event)
+        if month_ident:
+            by_month[month_ident] = meta
 
     if new_block_events:
         # Append into today's block, or prepend a new block.

@@ -72,7 +72,8 @@ load_staging_from_dir
   → promote_core_results.sql
   → enrich_core_known_events
   → rebuild_event_catalog
-  → ensure_edition_calendar_after_load
+  → rematch_events_list_current          # trial → new points id
+  → ensure_edition_calendar_after_load   # rematch last calendar scrape, then enrich
   → rebuild_edition_tiers
   → sync_edition_location_baseline_after_load   # drift report + auto-add
   → ANALYZE core.results, core.event_editions, core.event_catalog

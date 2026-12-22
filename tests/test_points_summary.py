@@ -474,10 +474,99 @@ def test_enrich_meta_dates_from_schedule_fills_blank_edition_dates():
     assert enriched["start_date"] == "2026-07-23"
     assert enriched["end_date"] == "2026-07-26"
     assert "Jul" in enriched["dates"]
-    # Existing start_date must win over schedule.
-    meta2 = dict(meta, start_date="2026-07-01", end_date="2026-07-01")
+    # Day-precision edition dates must win over schedule.
+    meta2 = dict(meta, start_date="2026-07-23", end_date="2026-07-26")
     kept = enrich_meta_dates_from_schedule(meta2, by_name={}, by_id=by_id)
-    assert kept["start_date"] == "2026-07-01"
+    assert kept["start_date"] == "2026-07-23"
+    # Registry month stub yields to the scheduled weekend.
+    meta3 = dict(meta, start_date="2026-07-01", end_date="2026-07-01")
+    filled = enrich_meta_dates_from_schedule(meta3, by_name={}, by_id=by_id)
+    assert filled["start_date"] == "2026-07-23"
+    assert filled["end_date"] == "2026-07-26"
+
+
+def test_enrich_meta_dates_from_schedule_matches_unmapped_trial_by_name():
+    from scripts.build_points_summary import enrich_meta_dates_from_schedule
+
+    meta = {
+        "name": "Swiss Open WCS",
+        "event_id": "411",
+        "event_year": "2026",
+        "event_month": "12",
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-01",
+        "dates": "Dec 01 - 01, 2026",
+    }
+    by_name = {("swiss open wcs", "2026", "12"): ("2026-12-18", "2026-12-20")}
+    enriched = enrich_meta_dates_from_schedule(meta, by_name=by_name, by_id={})
+    assert enriched["start_date"] == "2026-12-18"
+    assert enriched["end_date"] == "2026-12-20"
+    assert enriched["dates"] == "Dec 18 - 20, 2026"
+
+
+def test_merge_retargets_month_stub_slug_when_day_dates_arrive():
+    existing = {
+        "summaries": [
+            {
+                "post_date": "22-12-2026",
+                "events_count": 1,
+                "events": [
+                    {
+                        "slug": "2026-12-01-swiss-open-wcs",
+                        "name": "Swiss Open WCS",
+                        "telegraph_url": "https://telegra.ph/swiss",
+                        "divisions": [{"division": "Advanced", "places": []}],
+                        "start_date": "2026-12-01",
+                        "end_date": "2026-12-01",
+                        "dates": "Dec 01 - 01, 2026",
+                    }
+                ],
+            }
+        ]
+    }
+    candidates = [
+        {
+            "slug": "2026-12-18-swiss-open-wcs",
+            "name": "Swiss Open WCS",
+            "telegraph_url": None,
+            "divisions": [
+                {
+                    "division": "Advanced",
+                    "places": [
+                        {
+                            "place": "1",
+                            "place_label": "🥇 1 place",
+                            "leader": "A (+3) [1]",
+                            "follower": "B (+3) [1]",
+                        }
+                    ],
+                }
+            ],
+            "start_date": "2026-12-18",
+            "end_date": "2026-12-20",
+            "dates": "Dec 18 - 20, 2026",
+        }
+    ]
+    payload, report = merge_points_summaries(
+        existing,
+        candidates,
+        cutoff=date(2026, 7, 28),
+        update_window_days=30,
+        today=date(2026, 12, 22),
+    )
+    assert report["created_count"] == 0
+    assert report["updated_count"] == 1
+    assert report["retargeted"] == [
+        "2026-12-18-swiss-open-wcs->2026-12-01-swiss-open-wcs"
+    ]
+    events = [e for b in payload["summaries"] for e in b["events"]]
+    assert len(events) == 1
+    assert events[0]["slug"] == "2026-12-01-swiss-open-wcs"
+    assert events[0]["start_date"] == "2026-12-18"
+    assert events[0]["end_date"] == "2026-12-20"
+    assert events[0]["dates"] == "Dec 18 - 20, 2026"
+    assert events[0]["telegraph_url"] == "https://telegra.ph/swiss"
+    assert payload["summaries"][0]["post_date"] == "22-12-2026"
 
 
 def test_as_of_registry_total_excludes_later_events(tmp_path: Path):
