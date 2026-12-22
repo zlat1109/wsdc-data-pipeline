@@ -15,6 +15,8 @@ After each successful `full-parse.yml` export, the pipeline rebuilds JSON for
 | Time in Division dashboard | `static/data/time_in_division_spells.json` | analytics `scripts/update_time_in_division_spells.py` |
 | Event tiers by year | `static/data/event_tiers_by_year.json` | analytics `scripts/build_event_tiers_by_year.py` |
 | Event Growth Monitor | `static/data/event_growth.json` | pipeline `build_year_event_calendar.py` + site edition enrich + venue enrich (`--sql` or carry-forward) |
+| Event Trends L2 awarded points | `static/data/edition_points.json` | analytics `scripts/build_edition_points.py` |
+| Event Trends / Calendar city polygons | `static/data/geo/cities.geojson` | analytics `scripts/build_event_growth_city_boundaries.py --missing-only` |
 
 Live:
 - https://wsdc-analytics.github.io/index.html?lang=en
@@ -67,6 +69,9 @@ full-parse.yml / sync-events-list.yml / force-rebuild-calendar-site.yml
        build time_in_division_spells.json (hard fail if builder errors)
        build event_tiers_by_year.json (after L2 cards; hard fail if builder errors)
        event_growth.json (calendar OK only) + edition enrich + venue enrich/SQL-or-carry-forward (hard fail)
+       edition_points.json from growth + dancers_results_info.csv (hard fail)
+       cities.geojson --missing-only for new Event Trends cities (hard fail if builder missing or a new city stays unresolved)
+       check_event_trends_site_coverage.py --require-cities (awarded-points keys and city polygons must cover growth)
        stamp calendar / dashboard / Time in Division / Event tiers / Growth ?v= cache buster
        validate_site_data.py
        commit + push → GitHub Pages
@@ -114,6 +119,17 @@ python3 ~/.cursor/projects/python/wsdc-data-pipeline/scripts/build_points_summar
 python3 ~/.cursor/projects/python/wsdc-data-pipeline/scripts/build_champion_news.py \
   --data-dir "$PIPE" --site-repo "$SITE" --cutoff 2026-07-25
 
+# Event Growth first: calendar builder writes event_growth.json when --site-repo is set.
+# Awarded points and city polygons must run after this rebuild, not against a stale growth file.
+python3 ~/.cursor/projects/python/wsdc-data-pipeline/scripts/build_year_event_calendar.py \
+  --data-dir "$PIPE" --site-repo "$SITE"
+python3 "$SITE/scripts/enrich_event_growth_edition_numbers.py" \
+  --growth "$SITE/static/data/event_growth.json" \
+  --editions "$PIPE/event_editions.csv"
+# Venue pins: prefer dump; else carry from a prior copy
+# python3 "$SITE/scripts/enrich_event_growth_venues.py" --sql dumps/wsdcMMDDYY.sql --growth "$SITE/static/data/event_growth.json"
+# python3 "$SITE/scripts/enrich_event_growth_venues.py" --growth "$SITE/static/data/event_growth.json" --prior-growth /tmp/prior_event_growth.json
+
 python3 "$SITE/scripts/update_time_in_division_spells.py" \
   --source-dir "$PIPE" \
   --rules "$SITE/static/data/rules_advancement_thresholds.json" \
@@ -124,15 +140,22 @@ python3 "$SITE/scripts/build_event_tiers_by_year.py" \
   --site-repo "$SITE" \
   --output "$SITE/static/data/event_tiers_by_year.json"
 
-# Event Growth (calendar builder writes event_growth.json when --site-repo is set)
-python3 ~/.cursor/projects/python/wsdc-data-pipeline/scripts/build_year_event_calendar.py \
-  --data-dir "$PIPE" --site-repo "$SITE"
-python3 "$SITE/scripts/enrich_event_growth_edition_numbers.py" \
+python3 "$SITE/scripts/build_edition_points.py" \
+  --source-dir "$PIPE" \
   --growth "$SITE/static/data/event_growth.json" \
-  --editions "$PIPE/event_editions.csv"
-# Venue pins: prefer dump; else carry from a prior copy
-# python3 "$SITE/scripts/enrich_event_growth_venues.py" --sql dumps/wsdcMMDDYY.sql --growth "$SITE/static/data/event_growth.json"
-# python3 "$SITE/scripts/enrich_event_growth_venues.py" --growth "$SITE/static/data/event_growth.json" --prior-growth /tmp/prior_event_growth.json
+  --rules "$SITE/static/data/rules_advancement_thresholds.json" \
+  --output "$SITE/static/data/edition_points.json"
+
+# CI cache is empty, so the builder seeds from published cities.geojson first.
+# --missing-only fetches only cities absent from that seed; a full rebuild still
+# re-queries alias cities and weak hits.
+python3 "$SITE/scripts/build_event_growth_city_boundaries.py" --missing-only
+
+python3 ~/.cursor/projects/python/wsdc-data-pipeline/scripts/check_event_trends_site_coverage.py \
+  --growth "$SITE/static/data/event_growth.json" \
+  --edition-points "$SITE/static/data/edition_points.json" \
+  --cities-geojson "$SITE/static/data/geo/cities.geojson" \
+  --require-cities
 
 cd "$SITE" && python3 scripts/validate_site_data.py
 # then commit static/data/*.json and push main → Pages
@@ -144,6 +167,15 @@ cd "$SITE" && python3 scripts/validate_site_data.py
 export WSDC_ANALYTICS_DEPLOY_TOKEN='ghp_...'
 bash scripts/sync_analytics_site.sh
 ```
+
+## Not rebuilt by full-parse
+
+These stay manual or on a separate cadence:
+
+- Tableau embeds (`dashboard.html`, navigator, rankings, dancer profile, city clouds) refresh from committed pipeline CSVs.
+- Event Data Registry / Lookup (`internal/`) after a Competition Results reload.
+- Published article HTML and article-only research JSON (`division_transition_metrics.json`, `three_year_rule_metrics.json`, `dual_metrics_by_year.json`).
+- `articles.json`, `reactions.json`, `rules_advancement_thresholds.json`.
 
 ## Extending later (articles)
 
