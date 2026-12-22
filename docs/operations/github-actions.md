@@ -129,7 +129,7 @@ Watermark sources: `MAX(dancer_id)` from `core.dancers` (primary) → last probe
 
 **Bot CSV sync (automated):** after a successful CSV commit, `full-parse.yml` dispatches `pipeline-csv-updated` to **wsdc-telegram-bot**. Secret in **this** repo: `WSDC_BOT_SYNC_TOKEN` (PAT with `contents:read` here + dispatch/write on bot). Bot pulls via `scripts/sync_csv_from_pipeline.sh` (`sync-data.yml`).
 
-**Analytics site sync (automated):** after every successful full-parse export, `scripts/sync_analytics_site.sh` rebuilds `homepage_kpis.json`, `secondary_country_unified.json`, Point Summary / Champion News / calendar JSON, and **`time_in_division_spells.json`**, then pushes to [wsdc-analytics.github.io](https://wsdc-analytics.github.io/). Secret in **this** repo: `WSDC_ANALYTICS_DEPLOY_TOKEN` (write on `wsdc-analytics/wsdc-analytics.github.io`). See [analytics-site-sync.md](analytics-site-sync.md).
+**Analytics site sync (automated):** after every successful full-parse export, `scripts/sync_analytics_site.sh` rebuilds `homepage_kpis.json`, `secondary_country_unified.json`, Point Summary / Champion News / calendar JSON, **`time_in_division_spells.json`**, Event Growth, Event Trends L2 **`edition_points.json`**, and missing city polygons, then pushes to [wsdc-analytics.github.io](https://wsdc-analytics.github.io/). Secret in **this** repo: `WSDC_ANALYTICS_DEPLOY_TOKEN` (write on `wsdc-analytics/wsdc-analytics.github.io`). See [analytics-site-sync.md](analytics-site-sync.md).
 
 ### `full-parse.yml`
 

@@ -15,8 +15,10 @@
 #   REQUIRE_YEAR_CALENDAR if 1 (default), year-calendar build failure exits non-zero
 #
 # Also rebuilds Time in Division spells JSON (time_in_division_spells.json),
-# Event tiers by year (event_tiers_by_year.json), and Event Growth Monitor
-# (event_growth.json via build_year_event_calendar.py + edition enrich).
+# Event tiers by year (event_tiers_by_year.json), Event Growth Monitor
+# (event_growth.json via build_year_event_calendar.py + edition enrich),
+# Event Trends L2 awarded points (edition_points.json), and missing city
+# boundary polygons (cities.geojson).
 
 set -euo pipefail
 
@@ -184,6 +186,22 @@ if [[ "${CALENDAR_OK}" == "1" ]]; then
     --report "${PIPELINE_ROOT}/data/quality_reports/event_growth_geo_warnings.json" \
     --telegram \
     || echo "::warning::warn_event_growth_geo.py exited non-zero — continuing"
+
+  echo "Building edition_points.json"
+  python3 "${WORKDIR}/scripts/build_edition_points.py" \
+    --source-dir "${PIPELINE_DATA_ABS}" \
+    --growth "${GROWTH_JSON}" \
+    --rules "${WORKDIR}/static/data/rules_advancement_thresholds.json" \
+    --output "${WORKDIR}/static/data/edition_points.json"
+
+  echo "Filling missing city boundary polygons"
+  python3 "${WORKDIR}/scripts/build_event_growth_city_boundaries.py" --missing-only
+
+  echo "Checking Event Trends L2 coverage"
+  python3 "${PIPELINE_ROOT}/scripts/check_event_trends_site_coverage.py" \
+    --growth "${GROWTH_JSON}" \
+    --edition-points "${WORKDIR}/static/data/edition_points.json" \
+    --cities-geojson "${WORKDIR}/static/data/geo/cities.geojson"
 fi
 
 python3 "${WORKDIR}/scripts/validate_site_data.py" || {
@@ -219,6 +237,7 @@ if [[ -f "${CALENDAR_HTML}" ]]; then
   sed -i \
     -e "s|events_year_calendar.json?v=[0-9]\{8\}-[a-z0-9-]*|events_year_calendar.json?v=${CACHE_V}|g" \
     -e "s|event_l2_cards.json?v=[0-9]\{8\}-[a-z0-9-]*|event_l2_cards.json?v=${CACHE_V}|g" \
+    -e "s|cities.geojson?v=[0-9]\{8\}-[a-z0-9-]*|cities.geojson?v=${CACHE_V}|g" \
     "${CALENDAR_HTML}"
 fi
 if [[ -f "${TID_HTML}" ]]; then
@@ -238,7 +257,15 @@ if [[ "${CALENDAR_OK}" == "1" && -f "${EG_HTML}" ]]; then
   # Growth uses var DATA_VER for event_growth.json + event_tiers_by_year.json.
   sed -i \
     -e "s|var DATA_VER = \"[^\"]*\"|var DATA_VER = \"${CACHE_V}\"|g" \
+    -e "s|eg_dynamics.js?v=[0-9]\{8\}[a-z0-9-]*|eg_dynamics.js?v=${CACHE_V}|g" \
+    -e "s|eg_dynamics_panel.js?v=[0-9]\{8\}[a-z0-9-]*|eg_dynamics_panel.js?v=${CACHE_V}|g" \
     "${EG_HTML}"
+fi
+DYN_PANEL_JS="${WORKDIR}/static/js/eg_dynamics_panel.js"
+if [[ "${CALENDAR_OK}" == "1" && -f "${DYN_PANEL_JS}" ]]; then
+  sed -i \
+    -e "s|edition_points.json?v=[0-9]\{8\}[a-z0-9-]*|edition_points.json?v=${CACHE_V}|g" \
+    "${DYN_PANEL_JS}"
 fi
 echo "Stamped secondary dashboard + calendar + time-in-division + event-tiers + growth as_of=${AS_OF} cache_v=${CACHE_V} calendar_ok=${CALENDAR_OK}"
 
@@ -291,8 +318,17 @@ fi
 if [[ "${CALENDAR_OK}" == "1" && -f static/data/event_growth.json ]]; then
   git add static/data/event_growth.json
 fi
+if [[ "${CALENDAR_OK}" == "1" && -f static/data/edition_points.json ]]; then
+  git add static/data/edition_points.json
+fi
+if [[ "${CALENDAR_OK}" == "1" && -f static/data/geo/cities.geojson ]]; then
+  git add static/data/geo/cities.geojson
+fi
 if [[ "${CALENDAR_OK}" == "1" && -f event_growth_dashboard_en.html ]]; then
   git add event_growth_dashboard_en.html
+fi
+if [[ "${CALENDAR_OK}" == "1" && -f static/js/eg_dynamics_panel.js ]]; then
+  git add static/js/eg_dynamics_panel.js
 fi
 
 if git diff --staged --quiet; then
@@ -301,7 +337,7 @@ if git diff --staged --quiet; then
 fi
 
 git commit -m "$(cat <<EOF
-chore(data): refresh homepage KPIs, secondary-role, Point Summary, Champion News, Calendar, Time in Division, Event tiers, Event Growth
+chore(data): refresh homepage KPIs, secondary-role, Point Summary, Champion News, Calendar, Time in Division, Event tiers, Event Growth, awarded points
 
 Automated push from wsdc-data-pipeline after full-parse / export.
 EOF
