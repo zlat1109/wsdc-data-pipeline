@@ -1,7 +1,7 @@
 edition_id,event_id,event_name,event_year,event_month,edition_date,start_date,end_date,date_source,calendar_status,event_occurred,location_id,place_city,place_state,place_country,location_raw,result_rows,unique_dancers,url,typical_location,registry_status
 5082,271,Berlin Swing Revolution,2026,12,2026-12-01,2026-12-10,2026-12-13,wsdc_calendar,scheduled,t,194,Berlin,,Germany,"Berlin, Germany",61,56,https://berlinswingrevolution.com/,"Berlin, Germany",Registry Event
 5410,377,Santa Swing,2026,12,2026-12-01,2026-12-10,2026-12-14,wsdc_calendar,scheduled,t,267,Kraków,,Poland,"Kraków, Poland",111,110,https://www.santaswing.pl/,"Kraków, Poland",
-5186,290,Shooba Dooba Swing,2026,12,2026-12-01,2026-12-01,2026-12-01,edition,,,113,Moscow,,Russia,"Moscow, Russia",94,82,https://danceconvention.net/eventdirector/ru/eventpage/6023470-shooba-dooba-swing-2020/info,"Moscow, Russia",
+5186,290,Shooba Dooba Swing,2026,12,2026-12-01,2026-12-18,2026-12-20,wsdc_dump,scheduled,t,113,Moscow,,Russia,"Moscow, Russia",94,82,https://danceconvention.net/eventdirector/ru/eventpage/6023470-shooba-dooba-swing-2020/info,"Moscow, Russia",
 5440,411,Swiss Open WCS,2026,12,2026-12-01,2026-12-18,2026-12-20,wsdc_calendar,scheduled,t,390,Geneva,,Switzerland,"Geneva, Switzerland",93,82,,"Geneva, Switzerland",
 4690,212,The After Party (TAP),2026,12,2026-12-01,2026-12-03,2026-12-07,wsdc_calendar,scheduled,t,19,Irvine,California,United States,"Irvine, CA, United States",117,113,http://www.tapwcs.com,"Irvine, CA",
 4900,238,Winter White,2026,12,2026-12-01,2026-12-03,2026-12-06,wsdc_calendar,scheduled,t,223,Oslo,,Norway,"Oslo, Norway",113,113,http://www.winterwhite.no,"Oslo, Norway",
