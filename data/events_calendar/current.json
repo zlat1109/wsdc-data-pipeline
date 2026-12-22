@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-16T03:20:17.354427+00:00",
+  "scraped_at": "2026-12-22T08:16:00.313194+00:00",
   "source": "https://worldsdc.com/events/calendar/",
   "min_start": "2025-01-01",
-  "raw_count": 689,
-  "event_count": 529,
+  "raw_count": 692,
+  "event_count": 532,
   "events": [
     {
       "event_name": "Floorplay Swing Vacation",
@@ -10187,6 +10187,28 @@
       "raw_end": "2027-07-05"
     },
     {
+      "event_name": "SaunaSwing",
+      "calendar_title": "SaunaSwing",
+      "catalog_name": "SaunaSwing",
+      "name_key": "saunaswing",
+      "start_date": "2027-07-01",
+      "end_date": "2027-07-04",
+      "url": "https://ekarolas.com/saunaswing/",
+      "url_key": "ekarolas.com/saunaswing",
+      "results_year": 2027,
+      "results_month": 7,
+      "edition_ym_candidates": [
+        "2027-07"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "575b5b32c1dcc74214992092",
+      "raw_start": "2027-07-01",
+      "raw_end": "2027-07-05"
+    },
+    {
       "event_name": "Swing Valley",
       "calendar_title": "Swing Valley",
       "catalog_name": "Swing Valley",
@@ -11292,6 +11314,28 @@
       "raw_end": "2027-10-25"
     },
     {
+      "event_name": "Swing City Chicago",
+      "calendar_title": "Swing City Chicago",
+      "catalog_name": "Swing City Chicago",
+      "name_key": "swingcitychicago",
+      "start_date": "2027-10-21",
+      "end_date": "2027-10-24",
+      "url": "https://swingcitychicago.com",
+      "url_key": "swingcitychicago.com",
+      "results_year": 2027,
+      "results_month": 10,
+      "edition_ym_candidates": [
+        "2027-10"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "26e8b0e00162608553ee2696",
+      "raw_start": "2027-10-21",
+      "raw_end": "2027-10-25"
+    },
+    {
       "event_name": "Swingside Invitational",
       "calendar_title": "Swingside Invitational",
       "catalog_name": "Swingside Invitational",
@@ -11577,6 +11621,28 @@
       "source_fingerprint": "c7565ee0187a54d801b6551c",
       "raw_start": "2027-12-02",
       "raw_end": "2027-12-06"
+    },
+    {
+      "event_name": "Winter White WCS",
+      "calendar_title": "Winter White WCS",
+      "catalog_name": "Winter White WCS",
+      "name_key": "winterwhitewcs",
+      "start_date": "2027-12-02",
+      "end_date": "2027-12-06",
+      "url": "https://www.winterwhite.no",
+      "url_key": "winterwhite.no",
+      "results_year": 2027,
+      "results_month": 12,
+      "edition_ym_candidates": [
+        "2027-12"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "b30838bc9846f1615cf92f72",
+      "raw_start": "2027-12-02",
+      "raw_end": "2027-12-07"
     },
     {
       "event_name": "Berlin Swing Revolution",

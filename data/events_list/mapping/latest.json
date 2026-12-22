@@ -1,12 +1,12 @@
 {
   "summary": {
-    "scheduled_active": 166,
-    "confirmed": 157,
+    "scheduled_active": 168,
+    "confirmed": 160,
     "suggested": 0,
     "review": 0,
-    "new_unmapped": 9,
-    "location_drifts": 16,
-    "name_variants": 43
+    "new_unmapped": 8,
+    "location_drifts": 18,
+    "name_variants": 44
   },
   "confirmed": [
     {
@@ -1293,14 +1293,15 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 429,
-      "canonical_name": "Gateway Swing Classic",
-      "catalog_url": "",
-      "typical_location": null,
-      "location_score": 0.0,
-      "location_flag": "unknown",
+      "canonical_event_id": 369,
+      "canonical_name": "FRENCH CONNECTION WCS",
+      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
+      "typical_location": "Annecy, France",
+      "location_score": 0.19047619047619047,
+      "location_flag": "site_differs_from_history",
       "notes": [
-        "No historical location in catalog for comparison"
+        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
+        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
       ]
     },
     {
@@ -1691,6 +1692,24 @@
       ]
     },
     {
+      "source_fingerprint": "575b5b32c1dcc74214992092",
+      "list_name": "SaunaSwing",
+      "start_date": "2027-07-01",
+      "location_raw": "Ikaalinen, Pirkanmaa, Finland",
+      "list_url": "https://ekarolas.com/saunaswing/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 360,
+      "canonical_name": "SaunaSwing",
+      "catalog_url": "https://ekarolas.com/saunaswing/",
+      "typical_location": "Ikaalinen, Finland",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
+    },
+    {
       "source_fingerprint": "f8eacdcd9ba7b9ecdb78b844",
       "list_name": "Carolina Summer Swing",
       "start_date": "2027-07-08",
@@ -2024,13 +2043,15 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 264,
+      "canonical_event_id": 479,
       "canonical_name": "UpTown Swing",
-      "catalog_url": "http://www.uptownswing.se/",
-      "typical_location": "Stockholm, Sweden",
-      "location_score": 0.92,
-      "location_flag": "ok",
-      "notes": []
+      "catalog_url": "",
+      "typical_location": null,
+      "location_score": 0.0,
+      "location_flag": "unknown",
+      "notes": [
+        "No historical location in catalog for comparison"
+      ]
     },
     {
       "source_fingerprint": "3098f395ed2140c5dcf9e784",
@@ -2136,14 +2157,14 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 415,
+      "canonical_event_id": 324,
       "canonical_name": "Calgary Town Open",
-      "catalog_url": "",
-      "typical_location": null,
-      "location_score": 0.0,
-      "location_flag": "unknown",
+      "catalog_url": "https://ctodance.ca/",
+      "typical_location": "Ottawa, Canada",
+      "location_score": 0.5263157894736842,
+      "location_flag": "site_differs_from_history",
       "notes": [
-        "No historical location in catalog for comparison"
+        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
       ]
     },
     {
@@ -2361,8 +2382,8 @@
       "canonical_event_id": 392,
       "canonical_name": "Westie Harbor",
       "catalog_url": "",
-      "typical_location": "Gothenburg, Sweden",
-      "location_score": 0.8235294117647058,
+      "typical_location": "Göteborg, Sweden",
+      "location_score": 1.0,
       "location_flag": "ok",
       "notes": []
     },
@@ -2591,6 +2612,24 @@
       "notes": [
         "Name differs: list='Spooky Albany Swing Spectacular' catalog='SASS Spooky Albany Swing Spectacular'"
       ]
+    },
+    {
+      "source_fingerprint": "26e8b0e00162608553ee2696",
+      "list_name": "Swing City Chicago",
+      "start_date": "2027-10-21",
+      "location_raw": "Chicago, IL, United States",
+      "list_url": "https://swingcitychicago.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 125,
+      "canonical_name": "Swing City Chicago",
+      "catalog_url": "https://swingcitychicago.com",
+      "typical_location": "Chicago, IL",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
     },
     {
       "source_fingerprint": "5fe9a6614c422ab66dd34ae8",
@@ -2831,8 +2870,28 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 473,
+      "canonical_event_id": 475,
       "canonical_name": "The After Party aka TAP",
+      "catalog_url": "",
+      "typical_location": null,
+      "location_score": 0.0,
+      "location_flag": "unknown",
+      "notes": [
+        "No historical location in catalog for comparison"
+      ]
+    },
+    {
+      "source_fingerprint": "b30838bc9846f1615cf92f72",
+      "list_name": "Winter White WCS",
+      "start_date": "2027-12-02",
+      "location_raw": "Oslo, Norway",
+      "list_url": "https://www.winterwhite.no/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 481,
+      "canonical_name": "Winter White WCS",
       "catalog_url": "",
       "typical_location": null,
       "location_score": 0.0,
@@ -2991,27 +3050,6 @@
   "suggested": [],
   "manual_review_required": [],
   "new_events": [
-    {
-      "source_fingerprint": "6d1bab0e81ea38724df4d1e7",
-      "list_name": "Swiss Open WCS",
-      "start_date": "2026-12-18",
-      "location_raw": "Geneva, Switzerland",
-      "list_url": "http://www.swissopenwcs.ch/",
-      "status_event": "Trial Event",
-      "match_status": "new",
-      "match_method": "none",
-      "confidence": 0.0,
-      "canonical_event_id": null,
-      "canonical_name": null,
-      "catalog_url": null,
-      "typical_location": null,
-      "location_score": 0.0,
-      "location_flag": "",
-      "notes": [
-        "No catalog match — likely new or renamed brand",
-        "Trial event on schedule"
-      ]
-    },
     {
       "source_fingerprint": "adf527827352752eb5e8d2d7",
       "list_name": "Cologne Calling WCS",
@@ -3284,6 +3322,27 @@
       ]
     },
     {
+      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
+      "list_name": "Gateway Swing Classic",
+      "start_date": "2027-05-20",
+      "location_raw": "St. Louis, MO, United States",
+      "list_url": "http://gatewayswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 369,
+      "canonical_name": "FRENCH CONNECTION WCS",
+      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
+      "typical_location": "Annecy, France",
+      "location_score": 0.19047619047619047,
+      "location_flag": "site_differs_from_history",
+      "notes": [
+        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
+        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
+      ]
+    },
+    {
       "source_fingerprint": "6a2fa76491a42cb1136df4e9",
       "list_name": "Spring Time Swing",
       "start_date": "2027-05-20",
@@ -3423,6 +3482,26 @@
       "location_flag": "site_differs_from_history",
       "notes": [
         "Site location 'Boston, MA, United States' differs from catalog typical 'Woburn (Boston), MA' (venue may have moved)"
+      ]
+    },
+    {
+      "source_fingerprint": "22c52d0d7473e9e39fb70d57",
+      "list_name": "Calgary Town Open",
+      "start_date": "2027-08-26",
+      "location_raw": "Calgary, Alberta, Canada",
+      "list_url": "https://ctodance.ca/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 324,
+      "canonical_name": "Calgary Town Open",
+      "catalog_url": "https://ctodance.ca/",
+      "typical_location": "Ottawa, Canada",
+      "location_score": 0.5263157894736842,
+      "location_flag": "site_differs_from_history",
+      "notes": [
+        "Site location 'Calgary, Alberta, Canada' differs from catalog typical 'Ottawa, Canada' (venue may have moved)"
       ]
     },
     {
@@ -3953,6 +4032,27 @@
       ]
     },
     {
+      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
+      "list_name": "Gateway Swing Classic",
+      "start_date": "2027-05-20",
+      "location_raw": "St. Louis, MO, United States",
+      "list_url": "http://gatewayswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "exact_name",
+      "confidence": 1.0,
+      "canonical_event_id": 369,
+      "canonical_name": "FRENCH CONNECTION WCS",
+      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
+      "typical_location": "Annecy, France",
+      "location_score": 0.19047619047619047,
+      "location_flag": "site_differs_from_history",
+      "notes": [
+        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
+        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
+      ]
+    },
+    {
       "source_fingerprint": "5bf826dc40b0b2ef68b8a310",
       "list_name": "USA Grand National Dance Championships",
       "start_date": "2027-05-27",
@@ -4377,6 +4477,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T03:20:00.635205+00:00",
+  "generated_at": "2026-12-22T08:15:42.387157+00:00",
   "catalog_events": 429
 }

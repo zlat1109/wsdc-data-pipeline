@@ -3023,7 +3023,7 @@ update_date,division,role,type_options,count_dancer
 2026-12-22,Novice,Follower,required,11
 2026-12-22,Novice,Leader,allowed,9
 2026-12-22,Novice,Leader,required,10
-2026-12-22,nan,Follower,allowed,4
-2026-12-22,nan,Follower,required,7
-2026-12-22,nan,Leader,allowed,1
-2026-12-22,nan,Leader,required,2
+2026-12-22,,Follower,allowed,4
+2026-12-22,,Follower,required,7
+2026-12-22,,Leader,allowed,1
+2026-12-22,,Leader,required,2
