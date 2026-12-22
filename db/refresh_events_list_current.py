@@ -220,6 +220,34 @@ def restore_events_list_from_snapshot(
     return {"run_id": run_id, "current_count": current_count, "upserted": len(cleaned)}
 
 
+def rematch_events_list_current(conn: Any) -> dict[str, Any]:
+    """Re-map the live list snapshot onto the catalog rebuilt by this load.
+
+    Weekly mapping runs before a trial has a points id. After full parse creates
+    that id, list rows must pick it up so month-stub editions can inherit day dates.
+    """
+    current_n, archive_n = _schedule_counts(conn)
+    report: dict[str, Any] = {
+        "current_before": current_n,
+        "archive_before": archive_n,
+        "action": "skip",
+    }
+    if archive_n <= 0:
+        return report
+
+    events = _active_archive_events(conn)
+    with conn.cursor() as cur:
+        cur.execute("SELECT COALESCE(MAX(last_run_id), 0) FROM core.events_list_current")
+        run_id = int(cur.fetchone()[0] or 0)
+    if run_id <= 0:
+        run_id = _insert_restore_run(conn, "full-parse-rematch-list", len(events))
+        report["run_id"] = run_id
+    current_count = refresh_events_list_current(conn, events, run_id)
+    report["action"] = "rematch_catalog"
+    report["current_after"] = current_count
+    return report
+
+
 def ensure_events_list_after_load(
     conn: Any,
     *,

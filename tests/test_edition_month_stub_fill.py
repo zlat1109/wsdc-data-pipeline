@@ -38,6 +38,16 @@ class _FakeConn:
         return self._cur
 
 
+def test_list_enrich_sql_overwrites_registry_month_stubs():
+    from edition_calendar import _ENRICH_EDITIONS_FROM_LIST_SQL
+
+    sql = " ".join(_ENRICH_EDITIONS_FROM_LIST_SQL.split())
+    assert "ed.start_date IS NULL" in sql
+    assert "edition" in sql
+    assert "EXTRACT(DAY FROM ed.start_date) = 1" in sql
+    assert "s.canonical_event_id = ed.event_id" in sql
+
+
 def test_fill_edition_month_stub_dates_runs_fill_sql():
     cur = _FakeCursor(rowcount=12)
     n = fill_edition_month_stub_dates(_FakeConn(cur))

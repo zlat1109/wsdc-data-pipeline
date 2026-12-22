@@ -72,6 +72,56 @@ def test_ensure_keeps_existing_snapshot(monkeypatch):
     assert report["current_before"] == 12
 
 
+def test_rematch_events_list_current_rebuilds_from_archive(monkeypatch):
+    calls = {"refresh": 0}
+
+    class _Cur:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def execute(self, sql, params=None):
+            self._sql = sql
+
+        def fetchone(self):
+            if "MAX(last_run_id)" in (self._sql or ""):
+                return (9,)
+            if "events_list_current" in (self._sql or ""):
+                return (12,)
+            return (40,)
+
+        def fetchall(self):
+            return []
+
+        description = []
+
+    class _Conn:
+        def cursor(self):
+            return _Cur()
+
+    def fake_refresh(conn, events, run_id, catalog=None):
+        calls["refresh"] += 1
+        assert run_id == 9
+        return 3
+
+    monkeypatch.setattr(
+        "refresh_events_list_current._active_archive_events",
+        lambda conn: [{"source_fingerprint": "abc", "event_name": "Swiss Open WCS"}],
+    )
+    monkeypatch.setattr(
+        "refresh_events_list_current.refresh_events_list_current", fake_refresh
+    )
+
+    from refresh_events_list_current import rematch_events_list_current
+
+    report = rematch_events_list_current(_Conn())
+    assert report["action"] == "rematch_catalog"
+    assert report["current_after"] == 3
+    assert calls["refresh"] == 1
+
+
 def test_ensure_rebuilds_current_from_archive(monkeypatch):
     calls = {"refresh": 0}
 

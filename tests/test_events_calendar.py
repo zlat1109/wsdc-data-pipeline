@@ -301,6 +301,44 @@ def test_ensure_skips_scrape_when_durable_present(monkeypatch):
     from edition_calendar import ensure_edition_calendar_after_load
 
     report = ensure_edition_calendar_after_load(_Conn())
-    assert report["action"] == "enrich_only"
+    # Fake DB cannot rematch; load still enriches and must not live-scrape.
+    assert report["action"] in {"enrich_only", "rematch_enrich"}
+    assert calls["enrich"] == 1
+    assert calls["scrape"] == 0
+
+
+def test_ensure_rematches_artifact_when_durable_present(monkeypatch, tmp_path):
+    calls = {"enrich": 0, "scrape": 0, "rematch": 0}
+
+    class _Conn:
+        def cursor(self):
+            raise AssertionError("cursor should not be used")
+
+    def fake_enrich(conn):
+        calls["enrich"] += 1
+        return (1, 0)
+
+    def fake_scrape():
+        calls["scrape"] += 1
+        raise AssertionError("scrape should not run")
+
+    def fake_rematch(conn, artifact_path=None):
+        calls["rematch"] += 1
+        return {"action": "rematch_artifact", "matched": 1, "upserted": 1}
+
+    monkeypatch.setattr("edition_calendar.enrich_event_editions_dates", fake_enrich)
+    monkeypatch.setattr("edition_calendar.durable_date_count", lambda conn: 12)
+    monkeypatch.setattr(
+        "parser.events_calendar_scraper.scrape_events_calendar", fake_scrape
+    )
+    monkeypatch.setattr(
+        "edition_calendar.rematch_calendar_from_artifact", fake_rematch
+    )
+
+    from edition_calendar import ensure_edition_calendar_after_load
+
+    report = ensure_edition_calendar_after_load(_Conn())
+    assert report["action"] == "rematch_enrich"
+    assert calls["rematch"] == 1
     assert calls["enrich"] == 1
     assert calls["scrape"] == 0

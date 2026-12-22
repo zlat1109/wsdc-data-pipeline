@@ -69,13 +69,55 @@ def _ym_key(year: object, month: object) -> tuple[str, str] | None:
     return y, m
 
 
+def _is_month_stub(start: str | None, end: str | None) -> bool:
+    """True for registry month placeholders such as 2026-12-01 / 2026-12-01."""
+    start_s = (start or "").strip()[:10]
+    end_s = (end or start_s).strip()[:10]
+    if len(start_s) < 10:
+        return False
+    try:
+        start_d = date.fromisoformat(start_s)
+        end_d = date.fromisoformat(end_s) if end_s else start_d
+    except ValueError:
+        return False
+    return start_d.day == 1 and end_d == start_d
+
+
+def _dates_need_day_fill(meta: dict) -> bool:
+    start = meta.get("start_date")
+    if not start:
+        return True
+    return _is_month_stub(str(start), meta.get("end_date"))
+
+
+def load_calendar_date_overrides(
+    path: Path,
+) -> dict[tuple[str, str, str], tuple[str, str]]:
+    """(event_id, year, month) → day-precision planned start/end."""
+    by_id: dict[tuple[str, str, str], tuple[str, str]] = {}
+    if not path.exists():
+        return by_id
+    with path.open("r", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            start = (row.get("planned_start_date") or row.get("start_date") or "").strip()[:10]
+            end = (row.get("planned_end_date") or row.get("end_date") or start).strip()[:10]
+            if not start or _is_month_stub(start, end):
+                continue
+            ym = _ym_key(row.get("event_year"), row.get("event_month"))
+            eid = str(row.get("event_id") or "").strip()
+            if ym and eid:
+                year, month = ym
+                by_id[(eid, year, month)] = (start, end or start)
+    return by_id
+
+
 def load_scheduled_date_overrides(
     path: Path,
 ) -> tuple[dict[tuple[str, str, str], tuple[str, str]], dict[tuple[str, str, str], tuple[str, str]]]:
     """Return (by_name, by_event_id) maps of (key, year, month) → (start, end).
 
-    Used when event_editions.start_date is blank (WSDC list often only has
-    month-level edition_date) but scheduled_events has calendar dates.
+    Used when event_editions.start_date is blank or a month stub (WSDC registry
+    often stores December 2026 as 2026-12-01) but scheduled_events has day dates.
     """
     by_name: dict[tuple[str, str, str], tuple[str, str]] = {}
     by_id: dict[tuple[str, str, str], tuple[str, str]] = {}
@@ -107,9 +149,10 @@ def enrich_meta_dates_from_schedule(
     *,
     by_name: dict[tuple[str, str, str], tuple[str, str]],
     by_id: dict[tuple[str, str, str], tuple[str, str]],
+    calendar_by_id: dict[tuple[str, str, str], tuple[str, str]] | None = None,
 ) -> dict:
-    """Fill missing start/end/dates from scheduled_events overrides."""
-    if meta.get("start_date"):
+    """Fill missing or month-stub start/end/dates from calendar/list overrides."""
+    if not _dates_need_day_fill(meta):
         return meta
     ym = _ym_key(meta.get("event_year"), meta.get("event_month"))
     if not ym:
@@ -117,13 +160,17 @@ def enrich_meta_dates_from_schedule(
     year, month = ym
     hit = None
     eid = str(meta.get("event_id") or "").strip()
-    if eid:
+    if eid and calendar_by_id:
+        hit = calendar_by_id.get((eid, year, month))
+    if not hit and eid:
         hit = by_id.get((eid, year, month))
     if not hit:
         hit = by_name.get((_norm_event_name(meta.get("name") or ""), year, month))
     if not hit:
         return meta
     start_s, end_s = hit
+    if _is_month_stub(start_s, end_s):
+        return meta
     start_d = date.fromisoformat(start_s)
     end_d = date.fromisoformat(end_s) if end_s else start_d
     enriched = dict(meta)
@@ -144,21 +191,34 @@ def build_candidates(
     today = today or date.today()
     editions = load_editions(data_dir / "event_editions.csv")
     by_name, by_id = load_scheduled_date_overrides(data_dir / "scheduled_events.csv")
+    calendar_by_id = load_calendar_date_overrides(data_dir / "edition_calendar_dates.csv")
     results_rows = load_results_rows(data_dir / "dancers_results_info.csv")
     dancers_map = load_dancers_map(data_dir / "dancer_role_info.csv")
     points_csv = data_dir / "dancers_points_info.csv"
     clear_points_cache()
-    set_event_points_timeline(results_rows, editions_start_lookup(editions))
+
+    enriched_metas: list[dict] = []
+    lookup_rows: list[dict] = []
+    for row in editions:
+        meta = enrich_meta_dates_from_schedule(
+            edition_meta_from_row(row),
+            by_name=by_name,
+            by_id=by_id,
+            calendar_by_id=calendar_by_id,
+        )
+        enriched_metas.append(meta)
+        lookup_row = dict(row)
+        if meta.get("start_date"):
+            lookup_row["start_date"] = meta["start_date"]
+        lookup_rows.append(lookup_row)
+    set_event_points_timeline(results_rows, editions_start_lookup(lookup_rows))
 
     window_start = today - timedelta(days=update_window_days)
     # Also rebuild a bit before cutoff so merge can update near-window editions.
     scan_from = min(cutoff, window_start) - timedelta(days=14)
 
     candidates: list[dict] = []
-    for row in editions:
-        meta = enrich_meta_dates_from_schedule(
-            edition_meta_from_row(row), by_name=by_name, by_id=by_id
-        )
+    for meta in enriched_metas:
         start = meta.get("start_date")
         if not start:
             continue

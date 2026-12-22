@@ -89,6 +89,14 @@ def main() -> None:
                 cur.execute(read_sql("promote_core_results.sql"))
                 enrich_core_known_events(conn)
                 catalog_count, edition_count = rebuild_event_catalog(conn)
+                from refresh_events_list_current import rematch_events_list_current
+
+                list_rematch = rematch_events_list_current(conn)
+                print(
+                    "Events list rematch: "
+                    f"action={list_rematch.get('action')} "
+                    f"current={list_rematch.get('current_after', list_rematch.get('current_before'))}"
+                )
                 from edition_calendar import ensure_edition_calendar_after_load
 
                 cal_report = ensure_edition_calendar_after_load(conn)

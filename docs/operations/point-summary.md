@@ -34,10 +34,13 @@ python scripts/build_points_summary.py \
   --report data/quality_reports/point_summary_last.json
 ```
 
-When `event_editions.start_date` is blank (common for month-level WSDC list
-rows), the builder fills dates from `scheduled_events.csv` for the same
-`event_id` / name + year/month so trial events like Infinite Swing still get a
-stable `{start_date}-…` slug.
+When `event_editions.start_date` is blank **or a registry month stub**
+(`YYYY-MM-01` / same end date, `date_source=edition`), the builder fills day
+dates from `edition_calendar_dates.csv` and then `scheduled_events.csv` for the
+same `event_id` / name + year/month. Trial events that first appear in points
+before the weekly list rematch (e.g. Swiss Open WCS) still get the real weekend
+on the card. If a card was first published under the stub slug, merge keeps that
+slug and updates `start_date` / `dates` in place.
 
 Modules:
 
