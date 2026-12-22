@@ -9,6 +9,13 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 2689,377,Santa Swing,2026,12,Intermediate,West Coast Swing,4,4,matched,matched,matched,12,12,80,158,t,f
 2689,377,Santa Swing,2026,12,Newcomer,West Coast Swing,3,4,matched,matched,matched,10,12,60,118,t,f
 2689,377,Santa Swing,2026,12,Novice,West Coast Swing,5,5,matched,matched,matched,15,15,160,258,t,f
+2719,411,Swiss Open WCS,2026,12,Advanced,West Coast Swing,2,2,matched,matched,matched,5,5,22,38,t,f
+2719,411,Swiss Open WCS,2026,12,All-Star,West Coast Swing,2,1,matched,matched,matched,5,3,16,29,t,f
+2719,411,Swiss Open WCS,2026,12,Intermediate,West Coast Swing,2,2,matched,matched,matched,5,5,22,38,t,f
+2719,411,Swiss Open WCS,2026,12,Master,West Coast Swing,1,1,matched,matched,matched,3,3,10,20,t,f
+2719,411,Swiss Open WCS,2026,12,Newcomer,West Coast Swing,2,3,matched,matched,matched,5,10,31,58,t,f
+2719,411,Swiss Open WCS,2026,12,Novice,West Coast Swing,4,4,matched,matched,matched,12,12,80,158,t,f
+2719,411,Swiss Open WCS,2026,12,Sophisticated,West Coast Swing,3,3,matched,matched,matched,10,10,40,78,t,f
 1970,212,The After Party (TAP),2026,12,Advanced,West Coast Swing,4,4,matched,matched,matched,12,12,80,158,t,f
 1970,212,The After Party (TAP),2026,12,All-Star,West Coast Swing,4,4,matched,matched,matched,12,12,80,158,t,f
 1970,212,The After Party (TAP),2026,12,Champion,West Coast Swing,2,2,matched,matched,matched,5,5,22,38,t,f
@@ -10412,8 +10419,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 1081,105,Canadian Swing Championships,2009,5,Intermediate,West Coast Swing,1,1,matched,matched,matched,4,5,10,30,t,f
 1081,105,Canadian Swing Championships,2009,5,Newcomer,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
 1081,105,Canadian Swing Championships,2009,5,Novice,West Coast Swing,2,2,matched,matched,matched,10,10,32,78,t,f
-1421,145,Come Rain Come Shine,2009,5,Advanced,Lindy,1,1,matched,matched,matched,5,5,10,30,t,f
 1421,145,Come Rain Come Shine,2009,5,Advanced,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
+1421,145,Come Rain Come Shine,2009,5,Advanced,Lindy,1,1,matched,matched,matched,5,5,10,30,t,f
 1421,145,Come Rain Come Shine,2009,5,Intermediate,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
 1421,145,Come Rain Come Shine,2009,5,Novice,West Coast Swing,2,2,matched,matched,matched,10,10,32,78,t,f
 250,19,Eastern/Washington Dance Challenge,2009,5,Advanced,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
@@ -10750,13 +10757,13 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 999,92,MADjam,2008,3,Newcomer,West Coast Swing,2,2,matched,matched,matched,10,10,32,78,t,f
 999,92,MADjam,2008,3,Novice,West Coast Swing,3,3,matched,matched,matched,12,12,80,,t,f
 991,91,Reno Dance Sensation,2008,3,Advanced,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
-991,91,Reno Dance Sensation,2008,3,Champion,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
 991,91,Reno Dance Sensation,2008,3,Champion,Lindy,1,1,matched,matched,matched,5,5,10,30,t,f
+991,91,Reno Dance Sensation,2008,3,Champion,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
 991,91,Reno Dance Sensation,2008,3,Intermediate,West Coast Swing,2,2,matched,matched,matched,10,10,32,78,t,f
 991,91,Reno Dance Sensation,2008,3,Intermediate,Lindy,1,1,matched,matched,matched,5,5,10,30,t,f
 991,91,Reno Dance Sensation,2008,3,Master,West Coast Swing,1,1,matched,matched,matched,5,5,10,30,t,f
-991,91,Reno Dance Sensation,2008,3,Novice,West Coast Swing,3,3,matched,matched,matched,10,10,80,,t,f
 991,91,Reno Dance Sensation,2008,3,Novice,Lindy,2,2,matched,matched,matched,10,10,32,78,t,f
+991,91,Reno Dance Sensation,2008,3,Novice,West Coast Swing,3,3,matched,matched,matched,10,10,80,,t,f
 1375,142,The Chicago Classic,2008,3,Advanced,West Coast Swing,2,2,matched,matched,matched,10,10,32,78,t,f
 1375,142,The Chicago Classic,2008,3,All-Star,West Coast Swing,1,1,matched,matched,matched,4,5,10,30,t,f
 1375,142,The Chicago Classic,2008,3,Champion,West Coast Swing,1,1,matched,matched,matched,5,4,10,30,t,f
@@ -11258,10 +11265,10 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 997,92,MADjam,2006,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,9,19,,t,f
 997,92,MADjam,2006,3,Sophisticated,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 989,91,Reno Dance Sensation,2006,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
-989,91,Reno Dance Sensation,2006,3,Champion,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 989,91,Reno Dance Sensation,2006,3,Champion,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-989,91,Reno Dance Sensation,2006,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
+989,91,Reno Dance Sensation,2006,3,Champion,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 989,91,Reno Dance Sensation,2006,3,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
+989,91,Reno Dance Sensation,2006,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
 989,91,Reno Dance Sensation,2006,3,Master,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
 989,91,Reno Dance Sensation,2006,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,9,19,,t,f
 153,12,Capital Swing Dance Convention,2006,2,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -11309,8 +11316,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 374,31,Mountain Magic,2005,11,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 374,31,Mountain Magic,2005,11,Master,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 374,31,Mountain Magic,2005,11,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
-719,63,Swingin' New England Dance Festival,2005,11,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 719,63,Swingin' New England Dance Festival,2005,11,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+719,63,Swingin' New England Dance Festival,2005,11,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 719,63,Swingin' New England Dance Festival,2005,11,All-Star,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 719,63,Swingin' New England Dance Festival,2005,11,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 719,63,Swingin' New England Dance Festival,2005,11,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -11483,8 +11490,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 98,9,Boston Tea Party,2005,3,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,5,10,,t,f
 98,9,Boston Tea Party,2005,3,Invitational,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 98,9,Boston Tea Party,2005,3,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
-98,9,Boston Tea Party,2005,3,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 98,9,Boston Tea Party,2005,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
+98,9,Boston Tea Party,2005,3,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 996,92,MADjam,2005,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 996,92,MADjam,2005,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
 996,92,MADjam,2005,3,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
@@ -11512,8 +11519,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 2596,334,Countdown Swing Boston,2005,1,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,7,13,,t,f
 2596,334,Countdown Swing Boston,2005,1,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 2596,334,Countdown Swing Boston,2005,1,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
-2596,334,Countdown Swing Boston,2005,1,Newcomer,Lindy,,0,,no_tier_system,no_tier_system,,4,,,f,f
 2596,334,Countdown Swing Boston,2005,1,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
+2596,334,Countdown Swing Boston,2005,1,Newcomer,Lindy,,0,,no_tier_system,no_tier_system,,4,,,f,f
 2596,334,Countdown Swing Boston,2005,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,9,19,,t,f
 1069,102,Dance America Seattle,2005,1,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 1069,102,Dance America Seattle,2005,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -11684,8 +11691,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 221,18,Easter Swing,2004,4,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 417,40,North Atlantic Swing Dance Championships,2004,4,All-Star,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
 417,40,North Atlantic Swing Dance Championships,2004,4,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
-97,9,Boston Tea Party,2004,3,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 97,9,Boston Tea Party,2004,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
+97,9,Boston Tea Party,2004,3,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 97,9,Boston Tea Party,2004,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
 97,9,Boston Tea Party,2004,3,Invitational,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
 97,9,Boston Tea Party,2004,3,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,5,10,,t,f
@@ -11696,8 +11703,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 995,92,MADjam,2004,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,6,11,,t,f
 995,92,MADjam,2004,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
 995,92,MADjam,2004,3,Sophisticated,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-987,91,Reno Dance Sensation,2004,3,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
 987,91,Reno Dance Sensation,2004,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
+987,91,Reno Dance Sensation,2004,3,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,8,8,16,,t,f
 987,91,Reno Dance Sensation,2004,3,Champion,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
 987,91,Reno Dance Sensation,2004,3,Champion,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 987,91,Reno Dance Sensation,2004,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -11713,11 +11720,11 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 151,12,Capital Swing Dance Convention,2004,2,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,13,13,26,,t,f
 936,82,Motor City Jam,2004,2,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 2595,334,Countdown Swing Boston,2004,1,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-2595,334,Countdown Swing Boston,2004,1,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 2595,334,Countdown Swing Boston,2004,1,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
+2595,334,Countdown Swing Boston,2004,1,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 2595,334,Countdown Swing Boston,2004,1,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-2595,334,Countdown Swing Boston,2004,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 2595,334,Countdown Swing Boston,2004,1,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+2595,334,Countdown Swing Boston,2004,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 354,28,Las Vegas Swing Expo,2004,1,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 354,28,Las Vegas Swing Expo,2004,1,Master,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 354,28,Las Vegas Swing Expo,2004,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
@@ -11750,8 +11757,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 372,31,Mountain Magic,2003,11,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 717,63,Swingin' New England Dance Festival,2003,11,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
 717,63,Swingin' New England Dance Festival,2003,11,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-717,63,Swingin' New England Dance Festival,2003,11,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 717,63,Swingin' New England Dance Festival,2003,11,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+717,63,Swingin' New England Dance Festival,2003,11,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 717,63,Swingin' New England Dance Festival,2003,11,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,8,18,,t,f
 925,80,Twin City Swing Challenge,2003,11,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,5,10,,t,f
 925,80,Twin City Swing Challenge,2003,11,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,5,10,,t,f
@@ -11808,8 +11815,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 907,79,Sea to Sky,2003,9,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,11,11,22,,t,f
 824,70,Virginia State Open,2003,9,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,9,8,17,,t,f
 824,70,Virginia State Open,2003,9,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
-824,70,Virginia State Open,2003,9,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,9,8,17,,t,f
 824,70,Virginia State Open,2003,9,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+824,70,Virginia State Open,2003,9,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,9,8,17,,t,f
 365,29,Michigan Swing Dance Champs,2003,8,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 365,29,Michigan Swing Dance Champs,2003,8,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 521,48,South Bay Dance Fling,2003,8,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
@@ -11890,8 +11897,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 416,40,North Atlantic Swing Dance Championships,2003,4,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 96,9,Boston Tea Party,2003,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
 96,9,Boston Tea Party,2003,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
-96,9,Boston Tea Party,2003,3,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 96,9,Boston Tea Party,2003,3,Invitational,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+96,9,Boston Tea Party,2003,3,Invitational,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 96,9,Boston Tea Party,2003,3,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 96,9,Boston Tea Party,2003,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 367,30,Mid USA Jack & Jill,2003,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,3,3,10,,t,f
@@ -11975,8 +11982,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 192,15,Dallas D.A.N.C.E.,2002,9,Advanced,West Coast Swing,0,0,no_points,no_points,no_points,5,6,11,,t,f
 192,15,Dallas D.A.N.C.E.,2002,9,Novice,West Coast Swing,,0,unmatched,no_points,unmatched,5,4,10,,t,f
 192,15,Dallas D.A.N.C.E.,2002,9,Professional,West Coast Swing,0,0,no_points,no_points,no_points,0,0,10,,t,f
-903,78,Mid-American Dance Championships,2002,9,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
 903,78,Mid-American Dance Championships,2002,9,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
+903,78,Mid-American Dance Championships,2002,9,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
 903,78,Mid-American Dance Championships,2002,9,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 554,51,Palm Springs Summer Dance Classic,2002,9,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 554,51,Palm Springs Summer Dance Classic,2002,9,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,3,5,10,,t,f
@@ -11988,8 +11995,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 906,79,Sea to Sky,2002,9,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 609,54,Summer Swing Jam,2002,9,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,3,3,10,,t,f
 609,54,Summer Swing Jam,2002,9,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
-609,54,Summer Swing Jam,2002,9,Newcomer,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,3,3,10,,t,f
 609,54,Summer Swing Jam,2002,9,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,4,10,,t,f
+609,54,Summer Swing Jam,2002,9,Newcomer,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,3,3,10,,t,f
 823,70,Virginia State Open,2002,9,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,3,4,10,,t,f
 823,70,Virginia State Open,2002,9,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,11,8,19,,t,f
 823,70,Virginia State Open,2002,9,Novice,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,12,8,20,,t,f
@@ -12046,8 +12053,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 260,20,FreZno Dance Classic,2002,5,Professional,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,8,9,17,,t,f
 287,22,USA Grand Nationals,2002,5,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 839,73,World Swing Dance Championships,2002,5,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-839,73,World Swing Dance Championships,2002,5,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 839,73,World Swing Dance Championships,2002,5,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,3,4,10,,t,f
+839,73,World Swing Dance Championships,2002,5,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 839,73,World Swing Dance Championships,2002,5,Juniors,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 839,73,World Swing Dance Championships,2002,5,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 839,73,World Swing Dance Championships,2002,5,Professional,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
@@ -12055,18 +12062,18 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 219,18,Easter Swing,2002,4,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
 219,18,Easter Swing,2002,4,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,11,11,22,,t,f
 219,18,Easter Swing,2002,4,Professional,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-415,40,North Atlantic Swing Dance Championships,2002,4,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 415,40,North Atlantic Swing Dance Championships,2002,4,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
+415,40,North Atlantic Swing Dance Championships,2002,4,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 415,40,North Atlantic Swing Dance Championships,2002,4,Professional,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,9,10,19,,t,f
 415,40,North Atlantic Swing Dance Championships,2002,4,Professional,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,10,19,,t,f
-95,9,Boston Tea Party,2002,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 95,9,Boston Tea Party,2002,3,Advanced,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,7,7,14,,t,f
+95,9,Boston Tea Party,2002,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 95,9,Boston Tea Party,2002,3,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
 95,9,Boston Tea Party,2002,3,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,6,6,12,,t,f
 95,9,Boston Tea Party,2002,3,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,13,12,25,,t,f
 95,9,Boston Tea Party,2002,3,Newcomer,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,4,5,10,,t,f
-95,9,Boston Tea Party,2002,3,Professional,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 95,9,Boston Tea Party,2002,3,Professional,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+95,9,Boston Tea Party,2002,3,Professional,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,4,4,10,,t,f
 366,30,Mid USA Jack & Jill,2002,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,7,6,13,,t,f
 366,30,Mid USA Jack & Jill,2002,3,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,3,4,10,,t,f
 550,50,St. Patrick's Day Swing,2002,3,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -12083,8 +12090,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 149,12,Capital Swing Dance Convention,2002,2,Professional,West Coast Swing,0,0,no_points,no_points,no_points,0,0,10,,t,f
 149,12,Capital Swing Dance Convention,2002,2,Teacher,West Coast Swing,0,0,no_points,no_points,no_points,5,4,10,,t,f
 2593,334,Countdown Swing Boston,2002,1,Advanced,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
-2593,334,Countdown Swing Boston,2002,1,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 2593,334,Countdown Swing Boston,2002,1,Intermediate,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,5,5,10,,t,f
+2593,334,Countdown Swing Boston,2002,1,Intermediate,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
 2593,334,Countdown Swing Boston,2002,1,Newcomer,Lindy,0,0,no_tier_system,no_tier_system,no_tier_system,7,5,12,,t,f
 2593,334,Countdown Swing Boston,2002,1,Newcomer,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,9,9,18,,t,f
 2593,334,Countdown Swing Boston,2002,1,Novice,West Coast Swing,0,0,no_tier_system,no_tier_system,no_tier_system,10,10,20,,t,f
@@ -12145,24 +12152,24 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 402,34,New England Swing Dance Championships,2001,9,Newcomer,West Coast Swing,,,unmatched,unmatched,unmatched,0,0,,,t,f
 402,34,New England Swing Dance Championships,2001,9,Novice,Lindy,,,unmatched,unmatched,unmatched,0,0,,,t,f
 402,34,New England Swing Dance Championships,2001,9,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,4,5,9,,t,f
-608,54,Summer Swing Jam,2001,9,Intermediate,Lindy,,,unmatched,unmatched,unmatched,3,3,6,,t,f
 608,54,Summer Swing Jam,2001,9,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,3,3,6,,t,f
-608,54,Summer Swing Jam,2001,9,Novice,Lindy,,,unmatched,unmatched,unmatched,2,4,6,,t,f
+608,54,Summer Swing Jam,2001,9,Intermediate,Lindy,,,unmatched,unmatched,unmatched,3,3,6,,t,f
 608,54,Summer Swing Jam,2001,9,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,3,3,6,,t,f
+608,54,Summer Swing Jam,2001,9,Novice,Lindy,,,unmatched,unmatched,unmatched,2,4,6,,t,f
 822,70,Virginia State Open,2001,9,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,7,7,14,,t,f
 822,70,Virginia State Open,2001,9,Advanced,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
-822,70,Virginia State Open,2001,9,Novice,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 822,70,Virginia State Open,2001,9,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
+822,70,Virginia State Open,2001,9,Novice,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 364,29,Michigan Swing Dance Champs,2001,8,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,6,6,12,,t,f
 364,29,Michigan Swing Dance Champs,2001,8,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,9,7,16,,t,f
 519,48,South Bay Dance Fling,2001,8,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,7,7,14,,t,f
 519,48,South Bay Dance Fling,2001,8,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 519,48,South Bay Dance Fling,2001,8,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
-586,53,Summer Hummer,2001,8,Advanced,Lindy,,,unmatched,unmatched,unmatched,6,6,12,,t,f
 586,53,Summer Hummer,2001,8,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,12,12,24,,t,f
+586,53,Summer Hummer,2001,8,Advanced,Lindy,,,unmatched,unmatched,unmatched,6,6,12,,t,f
 586,53,Summer Hummer,2001,8,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,6,6,12,,t,f
-586,53,Summer Hummer,2001,8,Novice,Lindy,,,unmatched,unmatched,unmatched,4,4,8,,t,f
 586,53,Summer Hummer,2001,8,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,14,14,28,,t,f
+586,53,Summer Hummer,2001,8,Novice,Lindy,,,unmatched,unmatched,unmatched,4,4,8,,t,f
 586,53,Summer Hummer,2001,8,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 493,47,SwingTime Denver,2001,8,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 493,47,SwingTime Denver,2001,8,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,4,4,8,,t,f
@@ -12181,10 +12188,10 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 579,52,Summer Dance Festival,2001,7,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 579,52,Summer Dance Festival,2001,7,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 579,52,Summer Dance Festival,2001,7,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
-634,59,Swing Fling,2001,7,Advanced,Lindy,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 634,59,Swing Fling,2001,7,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
-634,59,Swing Fling,2001,7,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,9,11,20,,t,f
+634,59,Swing Fling,2001,7,Advanced,Lindy,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 634,59,Swing Fling,2001,7,Intermediate,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
+634,59,Swing Fling,2001,7,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,9,11,20,,t,f
 634,59,Swing Fling,2001,7,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 634,59,Swing Fling,2001,7,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 317,25,J&J O'Rama,2001,6,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
@@ -12211,8 +12218,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 218,18,Easter Swing,2001,4,Master,West Coast Swing,,,unmatched,unmatched,unmatched,0,0,,,t,f
 218,18,Easter Swing,2001,4,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,6,7,13,,t,f
 218,18,Easter Swing,2001,4,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,0,0,,,t,f
-414,40,North Atlantic Swing Dance Championships,2001,4,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 414,40,North Atlantic Swing Dance Championships,2001,4,Intermediate,Lindy,,,unmatched,unmatched,unmatched,15,15,30,,t,f
+414,40,North Atlantic Swing Dance Championships,2001,4,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 414,40,North Atlantic Swing Dance Championships,2001,4,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 414,40,North Atlantic Swing Dance Championships,2001,4,Professional,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 94,9,Boston Tea Party,2001,3,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
@@ -12309,10 +12316,10 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 578,52,Summer Dance Festival,2000,7,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 578,52,Summer Dance Festival,2000,7,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,12,12,24,,t,f
 578,52,Summer Dance Festival,2000,7,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
-633,59,Swing Fling,2000,7,Advanced,Lindy,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 633,59,Swing Fling,2000,7,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,8,8,16,,t,f
-633,59,Swing Fling,2000,7,Intermediate,Lindy,,,unmatched,unmatched,unmatched,4,5,9,,t,f
+633,59,Swing Fling,2000,7,Advanced,Lindy,,,unmatched,unmatched,unmatched,5,4,9,,t,f
 633,59,Swing Fling,2000,7,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,9,9,18,,t,f
+633,59,Swing Fling,2000,7,Intermediate,Lindy,,,unmatched,unmatched,unmatched,4,5,9,,t,f
 633,59,Swing Fling,2000,7,Novice,Lindy,,,unmatched,unmatched,unmatched,2,3,5,,t,f
 633,59,Swing Fling,2000,7,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,8,7,15,,t,f
 633,59,Swing Fling,2000,7,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
@@ -12360,8 +12367,8 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 147,12,Capital Swing Dance Convention,2000,2,Newcomer,West Coast Swing,,,unmatched,unmatched,unmatched,8,8,16,,t,f
 147,12,Capital Swing Dance Convention,2000,2,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,12,12,24,,t,f
 147,12,Capital Swing Dance Convention,2000,2,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,5,5,10,,t,f
-2591,334,Countdown Swing Boston,2000,1,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,7,7,14,,t,f
 2591,334,Countdown Swing Boston,2000,1,Advanced,Lindy,,,unmatched,unmatched,unmatched,11,11,22,,t,f
+2591,334,Countdown Swing Boston,2000,1,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,7,7,14,,t,f
 2591,334,Countdown Swing Boston,2000,1,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,8,8,16,,t,f
 2591,334,Countdown Swing Boston,2000,1,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,16,15,31,,t,f
 2591,334,Countdown Swing Boston,2000,1,Novice,Lindy,,,unmatched,unmatched,unmatched,9,9,18,,t,f
@@ -12551,10 +12558,10 @@ edition_id,event_id,event_name,event_year,event_month,division,dance,leader_tier
 443,43,Paradise Dance Festival,1998,10,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,3,3,6,,t,f
 188,15,Dallas D.A.N.C.E.,1998,9,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f
 188,15,Dallas D.A.N.C.E.,1998,9,Novice,West Coast Swing,,,unmatched,unmatched,unmatched,11,11,22,,t,f
-401,34,New England Swing Dance Championships,1998,9,Advanced,Lindy,,,unmatched,unmatched,unmatched,3,4,7,,t,f
 401,34,New England Swing Dance Championships,1998,9,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,9,9,18,,t,f
-401,34,New England Swing Dance Championships,1998,9,Intermediate,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
+401,34,New England Swing Dance Championships,1998,9,Advanced,Lindy,,,unmatched,unmatched,unmatched,3,4,7,,t,f
 401,34,New England Swing Dance Championships,1998,9,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,9,9,18,,t,f
+401,34,New England Swing Dance Championships,1998,9,Intermediate,Lindy,,,unmatched,unmatched,unmatched,5,5,10,,t,f
 401,34,New England Swing Dance Championships,1998,9,Professional,West Coast Swing,,,unmatched,unmatched,unmatched,4,3,7,,t,f
 552,51,Palm Springs Summer Dance Classic,1998,9,Advanced,West Coast Swing,,,unmatched,unmatched,unmatched,6,8,14,,t,f
 552,51,Palm Springs Summer Dance Classic,1998,9,Intermediate,West Coast Swing,,,unmatched,unmatched,unmatched,10,10,20,,t,f

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T09:27:05.572304+00:00",
+  "generated_at": "2026-12-22T07:19:34.236510+00:00",
   "source": "github-actions",
   "run_id": null,
   "summary": {
     "before_findings_count": 9,
     "applied_rules_count": 265,
-    "applied_rows_touched": 199069,
-    "manual_review_count": 7,
-    "manual_review_new_count": 0
+    "applied_rows_touched": 197217,
+    "manual_review_count": 9,
+    "manual_review_new_count": 3
   },
   "before_processing": {
     "description": "Issues detected in raw CSV before any normalization",
@@ -103,8 +103,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Korean Open WCS Championships",
-            "score": 0.897
+            "similar_to": "Russian Open WCS Championships",
+            "score": 0.881
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -184,6 +184,26 @@
         "count": 37,
         "examples": [
           {
+            "base_key": "monterey swingfest",
+            "variants": [
+              "Monterey SwingFest",
+              "Monterey Swingfest"
+            ],
+            "geo_keys": [
+              "monterey|ca|usa"
+            ]
+          },
+          {
+            "base_key": "boogie by the bay",
+            "variants": [
+              "Boogie By The Bay",
+              "Boogie by the Bay"
+            ],
+            "geo_keys": [
+              "san_francisco|california|usa"
+            ]
+          },
+          {
             "base_key": "swing fling",
             "variants": [
               "Swing Fling",
@@ -202,26 +222,6 @@
             ],
             "geo_keys": [
               "irvine|ca|usa"
-            ]
-          },
-          {
-            "base_key": "monterey swingfest",
-            "variants": [
-              "Monterey SwingFest",
-              "Monterey Swingfest"
-            ],
-            "geo_keys": [
-              "monterey|ca|usa"
-            ]
-          },
-          {
-            "base_key": "boogie by the bay",
-            "variants": [
-              "Boogie By The Bay",
-              "Boogie by the Bay"
-            ],
-            "geo_keys": [
-              "san_francisco|california|usa"
             ]
           },
           {
@@ -336,6 +336,20 @@
         "count": 39,
         "examples": [
           {
+            "base_key": "monterey swingfest",
+            "variants": [
+              "Monterey SwingFest",
+              "Monterey Swingfest"
+            ]
+          },
+          {
+            "base_key": "boogie by the bay",
+            "variants": [
+              "Boogie By The Bay",
+              "Boogie by the Bay"
+            ]
+          },
+          {
             "base_key": "swing fling",
             "variants": [
               "Swing Fling",
@@ -348,20 +362,6 @@
               "Paradise Dance Festival",
               "Paradise dance Festival",
               "Paradise dance festival"
-            ]
-          },
-          {
-            "base_key": "monterey swingfest",
-            "variants": [
-              "Monterey SwingFest",
-              "Monterey Swingfest"
-            ]
-          },
-          {
-            "base_key": "boogie by the bay",
-            "variants": [
-              "Boogie By The Bay",
-              "Boogie by the Bay"
             ]
           },
           {
@@ -431,7 +431,7 @@
         "code": "EVENT_NAME_UNRESOLVED_TO_CATALOG",
         "severity": "high",
         "message": "Result event names still absent from events_wsdc after normalization (will orphan in load)",
-        "count": 77,
+        "count": 78,
         "examples": [
           {
             "event_name": "Asia WCS Open - 10th Anniversary"
@@ -518,7 +518,7 @@
         "code": "EVENT_NAME_NOT_IN_CATALOG",
         "severity": "low",
         "message": "Result event_name values absent from events_wsdc.csv (may be OK if resolved by name in load)",
-        "count": 184,
+        "count": 185,
         "examples": [
           {
             "event_name": "5280 Swing Dance Championships"
@@ -606,26 +606,26 @@
         "category": "relationships",
         "code": "LEGACY_EVENT_NAME_ID",
         "severity": "high",
-        "message": "13 event_name_id в results без записи в events_wsdc",
+        "message": "14 event_name_id в results без записи в events_wsdc",
         "count": 1,
         "examples": [
           {
             "detail": [
-              "39",
-              "325",
-              "193",
-              "66",
-              "198",
-              "202",
-              "37",
               "416",
-              "99",
-              "321"
+              "202",
+              "411",
+              "325",
+              "279",
+              "198",
+              "409",
+              "307",
+              "193",
+              "99"
             ]
           }
         ],
         "suggested_fix": "See transform/data_preprocessing.py validate_* functions",
-        "fingerprint": "f8980b201cbf5f3c",
+        "fingerprint": "a26562ac4a44c753",
         "is_new": true
       }
     ]
@@ -2259,7 +2259,7 @@
         "column": "event_competition",
         "from_value": "Masters",
         "to_value": "Master",
-        "rows_affected": 17193,
+        "rows_affected": 17199,
         "source": "known_map"
       },
       {
@@ -2277,7 +2277,7 @@
         "column": "event_competition",
         "from_value": "All-Stars",
         "to_value": "All-Star",
-        "rows_affected": 16749,
+        "rows_affected": 16757,
         "source": "known_map"
       },
       {
@@ -2350,15 +2350,6 @@
         "from_value": "Seoul, South Korea",
         "to_value": "Seoul, Republic of Korea",
         "rows_affected": 37,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "EVENT_LOCATION_EXACT",
-        "table": "dancers_results_info",
-        "column": "event_location",
-        "from_value": "CHICAGO, IL, United States",
-        "to_value": "Chicago, IL, United States",
-        "rows_affected": 1912,
         "source": "known_map"
       },
       {
@@ -2520,6 +2511,15 @@
         "column": "event_location_standardized",
         "from_value": "location_id=25 was Atlanta, GA",
         "to_value": "Atlanta, GA, United States",
+        "rows_affected": 1,
+        "source": "location_id_fix"
+      },
+      {
+        "rule_id": "LOCATION_INFO_ID_CORRECTION",
+        "table": "location_info",
+        "column": "coordinates_valid",
+        "from_value": "location_id=353 was True",
+        "to_value": "t",
         "rows_affected": 1,
         "source": "location_id_fix"
       },
@@ -2806,18 +2806,27 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_required",
-        "from_value": "ADV",
-        "to_value": "Advanced",
-        "rows_affected": 2796,
+        "from_value": "NEW",
+        "to_value": "Newcomer",
+        "rows_affected": 1452,
         "source": "known_map"
       },
       {
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_required",
-        "from_value": "NEW",
-        "to_value": "Newcomer",
-        "rows_affected": 1452,
+        "from_value": "INT",
+        "to_value": "Intermediate",
+        "rows_affected": 4624,
+        "source": "known_map"
+      },
+      {
+        "rule_id": "LEVEL_NORMALIZATION",
+        "table": "dancer_role_info",
+        "column": "dominate_required",
+        "from_value": "ADV",
+        "to_value": "Advanced",
+        "rows_affected": 2798,
         "source": "known_map"
       },
       {
@@ -2833,18 +2842,9 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_required",
-        "from_value": "INT",
-        "to_value": "Intermediate",
-        "rows_affected": 4625,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "LEVEL_NORMALIZATION",
-        "table": "dancer_role_info",
-        "column": "dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 18254,
+        "rows_affected": 18266,
         "source": "known_map"
       },
       {
@@ -2860,18 +2860,27 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_allowed",
-        "from_value": "ADV",
-        "to_value": "Advanced",
-        "rows_affected": 3244,
+        "from_value": "NOV",
+        "to_value": "Novice",
+        "rows_affected": 17634,
         "source": "known_map"
       },
       {
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_allowed",
-        "from_value": "NOV",
-        "to_value": "Novice",
-        "rows_affected": 17624,
+        "from_value": "INT",
+        "to_value": "Intermediate",
+        "rows_affected": 6130,
+        "source": "known_map"
+      },
+      {
+        "rule_id": "LEVEL_NORMALIZATION",
+        "table": "dancer_role_info",
+        "column": "dominate_allowed",
+        "from_value": "ADV",
+        "to_value": "Advanced",
+        "rows_affected": 3244,
         "source": "known_map"
       },
       {
@@ -2887,18 +2896,9 @@
         "rule_id": "LEVEL_NORMALIZATION",
         "table": "dancer_role_info",
         "column": "dominate_allowed",
-        "from_value": "INT",
-        "to_value": "Intermediate",
-        "rows_affected": 6128,
-        "source": "known_map"
-      },
-      {
-        "rule_id": "LEVEL_NORMALIZATION",
-        "table": "dancer_role_info",
-        "column": "dominate_allowed",
         "from_value": "ALS",
         "to_value": "All-Star",
-        "rows_affected": 1058,
+        "rows_affected": 1059,
         "source": "known_map"
       },
       {
@@ -2907,7 +2907,7 @@
         "column": "non_dominate_required",
         "from_value": "NOV",
         "to_value": "Novice",
-        "rows_affected": 4571,
+        "rows_affected": 4570,
         "source": "known_map"
       },
       {
@@ -2916,7 +2916,7 @@
         "column": "non_dominate_required",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15407,
+        "rows_affected": 15416,
         "source": "known_map"
       },
       {
@@ -2925,7 +2925,7 @@
         "column": "non_dominate_required",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 277,
+        "rows_affected": 278,
         "source": "known_map"
       },
       {
@@ -2970,7 +2970,7 @@
         "column": "non_dominate_allowed",
         "from_value": "NEW",
         "to_value": "Newcomer",
-        "rows_affected": 15407,
+        "rows_affected": 15416,
         "source": "known_map"
       },
       {
@@ -2979,7 +2979,7 @@
         "column": "non_dominate_allowed",
         "from_value": "INT",
         "to_value": "Intermediate",
-        "rows_affected": 1154,
+        "rows_affected": 1155,
         "source": "known_map"
       },
       {
@@ -3057,8 +3057,8 @@
           },
           {
             "event_name": "German Open WCS Championships",
-            "similar_to": "Korean Open WCS Championships",
-            "score": 0.897
+            "similar_to": "Russian Open WCS Championships",
+            "score": 0.881
           },
           {
             "event_name": "Global Grand Prix - West Coast Swing",
@@ -3191,7 +3191,7 @@
         "code": "EVENT_NAME_UNRESOLVED_TO_CATALOG",
         "severity": "high",
         "message": "Result event names still absent from events_wsdc after normalization (will orphan in load)",
-        "count": 66,
+        "count": 67,
         "examples": [
           {
             "event_name": "Asia WCS Open - 10th Anniversary"
@@ -3279,7 +3279,7 @@
         "code": "EVENT_NAME_NOT_IN_CATALOG",
         "severity": "low",
         "message": "Result event_name values absent from events_wsdc.csv (may be OK if resolved by name in load)",
-        "count": 66,
+        "count": 67,
         "examples": [
           {
             "event_name": "Asia WCS Open - 10th Anniversary"
@@ -3348,6 +3348,22 @@
         "requires_manual_review": true
       },
       {
+        "category": "event_naming",
+        "code": "EVENT_NAME_NEW_SINCE_LAST_RUN",
+        "severity": "info",
+        "message": "New event names appeared since last quality report (review naming)",
+        "count": 1,
+        "examples": [
+          {
+            "event_name": "Swiss Open WCS"
+          }
+        ],
+        "suggested_fix": "Check if variant of existing event; add normalization rule if needed",
+        "fingerprint": "4993b6a2bfea0d4b",
+        "is_new": true,
+        "requires_manual_review": true
+      },
+      {
         "category": "location",
         "code": "EVENT_NAME_LOCATION_ID_COLLISION",
         "severity": "high",
@@ -3377,8 +3393,35 @@
         "code": "EDITION_LOCATION_BASELINE_DRIFT",
         "severity": "high",
         "message": "Results location_id for a known edition key differs from edition_location_baseline.csv (cross-load drift)",
-        "count": 20,
+        "count": 34,
         "examples": [
+          {
+            "event_id": "212",
+            "event_year": "2026",
+            "event_month": "12",
+            "event_name": "The After Party aka TAP",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 117
+          },
+          {
+            "event_id": "392",
+            "event_year": "2026",
+            "event_month": "10",
+            "event_name": "Westie Harbor",
+            "baseline_location_id": "280",
+            "current_location_id": "407",
+            "result_rows": 131
+          },
+          {
+            "event_id": "212",
+            "event_year": "2025",
+            "event_month": "12",
+            "event_name": "The After Party \"TAP\"",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 115
+          },
           {
             "event_id": "164",
             "event_year": "2024",
@@ -3386,6 +3429,15 @@
             "event_name": "Sea Sun & Swing Camp",
             "baseline_location_id": "158",
             "current_location_id": "404",
+            "result_rows": 130
+          },
+          {
+            "event_id": "212",
+            "event_year": "2024",
+            "event_month": "12",
+            "event_name": "The After Party - \"TAP\"",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
             "result_rows": 130
           },
           {
@@ -3398,6 +3450,33 @@
             "result_rows": 83
           },
           {
+            "event_id": "212",
+            "event_year": "2023",
+            "event_month": "12",
+            "event_name": "The After Party “TAP”",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 128
+          },
+          {
+            "event_id": "212",
+            "event_year": "2022",
+            "event_month": "12",
+            "event_name": "The After Party - TAP",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 128
+          },
+          {
+            "event_id": "212",
+            "event_year": "2021",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 127
+          },
+          {
             "event_id": "164",
             "event_year": "2019",
             "event_month": "7",
@@ -3405,6 +3484,15 @@
             "baseline_location_id": "158",
             "current_location_id": "404",
             "result_rows": 73
+          },
+          {
+            "event_id": "212",
+            "event_year": "2019",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 145
           },
           {
             "event_id": "334",
@@ -3416,6 +3504,15 @@
             "result_rows": 63
           },
           {
+            "event_id": "212",
+            "event_year": "2018",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 118
+          },
+          {
             "event_id": "334",
             "event_year": "2018",
             "event_month": "1",
@@ -3423,6 +3520,15 @@
             "baseline_location_id": "8",
             "current_location_id": "71",
             "result_rows": 90
+          },
+          {
+            "event_id": "212",
+            "event_year": "2017",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 113
           },
           {
             "event_id": "334",
@@ -3434,6 +3540,15 @@
             "result_rows": 76
           },
           {
+            "event_id": "212",
+            "event_year": "2016",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 103
+          },
+          {
             "event_id": "334",
             "event_year": "2016",
             "event_month": "1",
@@ -3443,6 +3558,15 @@
             "result_rows": 79
           },
           {
+            "event_id": "212",
+            "event_year": "2015",
+            "event_month": "12",
+            "event_name": "The After Party (TAP)",
+            "baseline_location_id": "73",
+            "current_location_id": "19",
+            "result_rows": 82
+          },
+          {
             "event_id": "334",
             "event_year": "2015",
             "event_month": "1",
@@ -3450,119 +3574,29 @@
             "baseline_location_id": "8",
             "current_location_id": "71",
             "result_rows": 75
-          },
-          {
-            "event_id": "334",
-            "event_year": "2013",
-            "event_month": "12",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 58
-          },
-          {
-            "event_id": "334",
-            "event_year": "2013",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 69
-          },
-          {
-            "event_id": "334",
-            "event_year": "2012",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 69
-          },
-          {
-            "event_id": "334",
-            "event_year": "2006",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 65
-          },
-          {
-            "event_id": "334",
-            "event_year": "2005",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 80
-          },
-          {
-            "event_id": "334",
-            "event_year": "2004",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 72
-          },
-          {
-            "event_id": "334",
-            "event_year": "2003",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 77
-          },
-          {
-            "event_id": "334",
-            "event_year": "2002",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 90
-          },
-          {
-            "event_id": "334",
-            "event_year": "2001",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 158
-          },
-          {
-            "event_id": "334",
-            "event_year": "2000",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 101
-          },
-          {
-            "event_id": "334",
-            "event_year": "1999",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 40
-          },
-          {
-            "event_id": "334",
-            "event_year": "1995",
-            "event_month": "1",
-            "event_name": "New Year's Dance Extravaganza",
-            "baseline_location_id": "8",
-            "current_location_id": "71",
-            "result_rows": 1
           }
         ],
         "suggested_fix": "Investigate shared wrong location_id; fix overrides/repair_locations. If venue change is legitimate, UPDATE core.edition_location_baseline in Supabase.",
-        "fingerprint": "223fc3bb6f7680b0",
-        "is_new": false,
+        "fingerprint": "1170a0c3ae2ecca9",
+        "is_new": true,
+        "requires_manual_review": true
+      },
+      {
+        "category": "relationships",
+        "code": "LEGACY_EVENT_NAME_ID",
+        "severity": "high",
+        "message": "1 event_name_id в results без записи в events_wsdc",
+        "count": 1,
+        "examples": [
+          {
+            "detail": [
+              "411"
+            ]
+          }
+        ],
+        "suggested_fix": "See transform/data_preprocessing.py validate_* functions",
+        "fingerprint": "c76261f97351746e",
+        "is_new": true,
         "requires_manual_review": true
       }
     ]
@@ -3916,6 +3950,7 @@
     "Swingtimate",
     "Swingtzerland",
     "Swingvasion",
+    "Swiss Open WCS",
     "Swustlicious",
     "TLV SwingFest",
     "Tampa Bay Classic",
