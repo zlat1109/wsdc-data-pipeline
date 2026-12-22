@@ -63192,6 +63192,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 10762,Elena Logashina,Follower,Advanced,Advanced,Leader,,Novice,2025-05-17,,,Intermediate
 10762,Elena Logashina,Follower,Advanced,Advanced,Leader,,Novice,2026-06-23,N/A,N/A,Intermediate
 10762,Elena Logashina,Follower,Advanced,Advanced,Leader,nan,Novice,2026-06-28,,,Intermediate
+10762,Elena Logashina,Follower,Advanced,All-Star,Leader,Intermediate,Intermediate,2026-12-22,,,Intermediate
 10763,Pavel Komolov,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 10763,Pavel Komolov,Leader,Novice,Novice,Follower,,,2025-05-08,,,
 10763,Pavel Komolov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-16,,,
@@ -80714,6 +80715,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 13621,Ekaterina Gayday,Follower,Advanced,Advanced,Leader,,Novice,2025-05-17,,,Intermediate
 13621,Ekaterina Gayday,Follower,Advanced,Advanced,Leader,,Novice,2026-06-23,N/A,N/A,Intermediate
 13621,Ekaterina Gayday,Follower,Advanced,Advanced,Leader,nan,Novice,2026-06-28,,,Intermediate
+13621,Ekaterina Gaiday,Follower,Advanced,Advanced,Leader,nan,Novice,2026-12-22,1,Novice,Intermediate
 13622,Azat Khalimov,Leader,Novice,Intermediate,Follower,Newcomer,Novice,2025-04-23,,,
 13622,Azat Khalimov,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-04-30,,,
 13622,Azat Khalimov,Leader,Intermediate,Intermediate,Follower,,,2025-05-08,,,
@@ -103251,6 +103253,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 17570,Natallia Mironova,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-07-15,10,Intermediate,Intermediate
 17570,Natallia Mironova,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-09-14,16,Intermediate,Intermediate
 17570,Natallia Mironova,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-11-09,24,Intermediate,Intermediate
+17570,Natallia Mironova,Follower,Advanced,Advanced,Leader,Intermediate,Intermediate,2026-12-22,25,Intermediate,Intermediate
 17571,Ekaterina Yarygina,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-01-29,,,
 17571,Ekaterina Yarygina,Follower,Novice,Intermediate,Leader,Newcomer,Novice,2025-02-03,,,
 17571,Ekaterina Yarygina,Follower,Novice,Intermediate,Leader,Newcomer,Newcomer,2025-05-08,,,
@@ -119786,6 +119789,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 20714,Viacheslav Volkov,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2025-09-09,,,Novice
 20714,Viacheslav Volkov,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-23,N/A,N/A,Novice
 20714,Viacheslav Volkov,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-06-28,,,Novice
+20714,Viacheslav Volkov,Leader,Intermediate,Advanced,Follower,Novice,Novice,2026-12-22,,,Novice
 20715,Vitalii Busov,Leader,Novice,Novice,Follower,Newcomer,Novice,2025-04-30,,,
 20715,Vitalii Busov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-08,,,
 20715,Vitalii Busov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -126424,6 +126428,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 21901,Nadezhda Isaenko,Follower,Novice,Novice,Leader,,,2026-04-28,3.0,Newcomer,
 21901,Nadezhda Isaenko,Follower,Novice,Novice,Leader,n/a,n/a,2026-06-23,3,Newcomer,n/a
 21901,Nadezhda Isaenko,Follower,Novice,Novice,Leader,nan,nan,2026-06-28,3,Newcomer,
+21901,Nadezhda Isaenko,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-22,3,Newcomer,
 21902,Marie Fourriere,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-12-13,,,
 21902,Marie Fourriere,Follower,Novice,Intermediate,Leader,Newcomer,Novice,2024-12-19,,,
 21902,Marie Fourriere,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-03-20,,,
@@ -127178,6 +127183,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 22036,Deniza Onishchenko,Follower,Novice,Intermediate,Leader,,,2026-01-21,,,
 22036,Deniza Onishchenko,Follower,Novice,Intermediate,Leader,n/a,n/a,2026-06-23,N/A,N/A,n/a
 22036,Deniza Onishchenko,Follower,Novice,Intermediate,Leader,nan,nan,2026-06-28,,,
+22036,Deniza Onishchenko,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-22,,,Novice
 22037,Svetlana Boychenko,Follower,Novice,Novice,Leader,Newcomer,Novice,2025-04-30,,,
 22037,Svetlana Boychenko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 22037,Svetlana Boychenko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -136849,6 +136855,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 23758,Daria Morozova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 23758,Daria Morozova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 23758,Daria Morozova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+23758,Daria Morozova,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-22,,,
 23759,Anastasiya Shvedchikova,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-07-10,,,
 23759,Anastasiya Shvedchikova,Follower,Novice,Novice,Leader,Novice,Novice,2025-04-30,,,
 23759,Anastasiya Shvedchikova,Follower,Novice,Novice,Leader,,,2025-05-08,,,
@@ -136977,6 +136984,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 23780,Anastasia Koksharova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
 23780,Anastasia Koksharova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 23780,Anastasia Koksharova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
+23780,Anastasia Koksharova,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-22,,,
 23781,Yelena Stupina,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-07-17,,,
 23781,Yelena Stupina,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 23781,Yelena Stupina,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -142218,6 +142226,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 24711,Nataliya Babak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2025-12-11,,,Novice
 24711,Nataliya Babak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-23,N/A,N/A,Novice
 24711,Nataliya Babak,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-06-28,,,Novice
+24711,Nataliya Babak,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-22,,,Novice
 24712,Darya Fomchenko,Follower,Novice,Novice,Leader,Newcomer,Novice,2024-12-13,,,
 24712,Darya Fomchenko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-08,,,
 24712,Darya Fomchenko,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-05-17,,,Newcomer
@@ -149334,6 +149343,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 26220,Arina Aleksandrova,Follower,Novice,Intermediate,Leader,,,2026-01-21,,,
 26220,Arina Aleksandrova,Follower,Novice,Intermediate,Leader,n/a,n/a,2026-06-23,N/A,N/A,n/a
 26220,Arina Aleksandrova,Follower,Novice,Intermediate,Leader,nan,nan,2026-06-28,,,
+26220,Arina Aleksandrova,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-12-22,,,Novice
 26221,Ksenia Chichay,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-07-21,,,Newcomer
 26221,Ksenia Chichay,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 26221,Ksenia Chichay,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -152373,6 +152383,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27123,Viktoriya Zabrovskaya,Follower,Novice,Intermediate,Leader,n/a,n/a,2026-06-23,N/A,N/A,n/a
 27123,Viktoriya Zabrovskaya,Follower,Novice,Intermediate,Leader,nan,nan,2026-06-28,,,
 27123,Viktoriya Zabrovskaya,Follower,Intermediate,Intermediate,Leader,Novice,Novice,2026-07-15,,,Novice
+27123,Viktoriya Zabrovskaya,Follower,Intermediate,Advanced,Leader,Novice,Novice,2026-12-22,,,Novice
 27124,Kseniya Zverkova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2025-11-10,,,Newcomer
 27124,Kseniya Zverkova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27124,Kseniya Zverkova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -152728,6 +152739,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 27229,Andrey Popov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 27229,Andrey Popov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
 27229,Andrey Popov,Leader,Novice,Intermediate,Follower,nan,nan,2026-11-09,,,
+27229,Andrey Popov,Leader,Intermediate,Intermediate,Follower,Novice,Novice,2026-12-22,,,Novice
 27230,Olga Yushkantseva,Follower,Newcomer,Novice,Leader,,,2025-12-11,,,
 27230,Olga Yushkantseva,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-02-09,,,Newcomer
 27230,Olga Yushkantseva,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
@@ -155542,6 +155554,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 28102,Ayrat Gallyamov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-04-28,,,Newcomer
 28102,Ayrat Gallyamov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 28102,Ayrat Gallyamov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
+28102,Ayrat Gallyamov,Leader,Novice,Intermediate,Follower,nan,nan,2026-12-22,,,
 28103,Renat Makhiuddin,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-04-28,,,Newcomer
 28103,Renat Makhiuddin,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-23,N/A,N/A,Newcomer
 28103,Renat Makhiuddin,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-06-28,,,Newcomer
@@ -156852,6 +156865,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 28729,Artem Rybakov,Leader,Novice,Intermediate,Follower,nan,nan,2026-11-09,,,
 28730,Aleksandr Kornetov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-07-27,,,Newcomer
 28731,Mariya Malikova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-27,,,Newcomer
+28731,Mariya Malikova,Follower,Novice,Intermediate,Leader,nan,nan,2026-12-22,,,
 28732,Еkaterina Korovkina,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-27,,,Newcomer
 28733,Mariya Grushnik,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-27,,,Newcomer
 28734,Anna Monzikova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-07-27,,,Newcomer
@@ -157672,6 +157686,7 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 29519,Helena Järleklint,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-11-05,,,Newcomer
 29520,Axel Lundin,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-11-05,,,Newcomer
 29521,Arina Smirnova,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-11-09,,,Newcomer
+29521,Arina Smirnova,Follower,Novice,Novice,Leader,nan,nan,2026-12-22,3,Newcomer,
 29522,Alexey Kelm,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-11-09,,,Newcomer
 29523,Nataliya Dementyeva,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-11-09,,,Newcomer
 29524,Anna Izmaylova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-11-09,,,Newcomer
@@ -157878,3 +157893,16 @@ dancer_id,dancer_name,dominate_role,dominate_required,dominate_allowed,non_domin
 29721,Christelle Lehner,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
 29722,Sandrine Saguier,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
 29723,Marlène Leuzinger,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29724,Andy Gruzdev,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29725,Vadim Volkov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29726,Yuriy Demin,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29727,Olga Melnik,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29728,Olga Kelm,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29729,Varvara Frolova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29730,Yelena Biserova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29731,Olga Bukina,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29732,Ivan Plekhanov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29733,Yegor Konov,Leader,Novice,Novice,Follower,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29734,Olga Khokhlova,Follower,Novice,Novice,Leader,Newcomer,Newcomer,2026-12-22,,,Newcomer
+29735,Aleksey Kulakov,Follower,Newcomer,Novice,Leader,nan,nan,2026-12-22,,,
+29736,Tatiana Gladina,Follower,Newcomer,Novice,Leader,nan,nan,2026-12-22,,,
