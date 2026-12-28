@@ -1,18 +1,73 @@
 {
-  "generated_at": "2026-12-15T19:51:02Z",
-  "weekend_start": "2026-12-14",
-  "weekend_end": "2026-12-27",
+  "generated_at": "2026-12-28T11:49:25Z",
+  "weekend_start": "2026-12-28",
+  "weekend_end": "2027-01-10",
   "events": [
     {
-      "name": "Swiss Open WCS",
-      "location": "Geneva, Switzerland",
-      "dates": "Dec 18 - 20, 2026",
-      "url": "http://www.swissopenwcs.ch/",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
+      "name": "Floorplay Swing Vacation",
+      "location": "Orlando, Florida, United States",
+      "dates": "Dec 30 2026 - Jan 3 2027",
+      "url": "http://www.floorplayswingvacation.com/",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-03",
+      "livestream": null,
+      "continent": "America",
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "New Years Swing Fling",
+      "location": "London, London, UK",
+      "dates": "Dec 30 2026 - Jan 3 2027",
+      "url": "http://nysf.uk/",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-03",
       "livestream": null,
       "continent": "Europe",
-      "flag": "🇨🇭"
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Spotlight New Year's Celebration",
+      "location": "Nashville, TN, USA",
+      "dates": "Dec 30 2026 - Jan 3 2027",
+      "url": "http://www.spotlightnewyears.com/",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-03",
+      "livestream": null,
+      "continent": "America",
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "SwingVester",
+      "location": "Wels, Austria, Austria",
+      "dates": "Dec 30 2026 - Jan 4 2027",
+      "url": "https://www.swingvester.com/",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-04",
+      "livestream": null,
+      "continent": "Europe",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Countdown Swing Boston",
+      "location": "Boston, Massachusetts, United States",
+      "dates": "Dec 31 2026 - Jan 3 2027",
+      "url": "http://countdownswingboston.com/",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-03",
+      "livestream": null,
+      "continent": "America",
+      "flag": "🇺🇸"
+    },
+    {
+      "name": "Westie Gala",
+      "location": "Stockholm, Stockholm, Sweden",
+      "dates": "Dec 31 2026 - Jan 4 2027",
+      "url": "http://www.westiegala.com/",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-04",
+      "livestream": null,
+      "continent": "Europe",
+      "flag": "🇸🇪"
     }
   ]
 }
