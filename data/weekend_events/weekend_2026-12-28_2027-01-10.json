@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-28T11:49:25Z",
+  "generated_at": "2026-12-28T12:02:14Z",
   "weekend_start": "2026-12-28",
   "weekend_end": "2027-01-10",
   "events": [
+    {
+      "name": "UCWDC Country Dance World Championships",
+      "location": "Dallas, TX, USA",
+      "dates": "Dec 28 2026 - Jan 3 2027",
+      "url": "http://www.ucwdcworlds.com/",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-03",
+      "livestream": "https://www.twitch.tv/the_average_nomad",
+      "continent": "America",
+      "flag": "🇺🇸"
+    },
     {
       "name": "Floorplay Swing Vacation",
       "location": "Orlando, Florida, United States",
