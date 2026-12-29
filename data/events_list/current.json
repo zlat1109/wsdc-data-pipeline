@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T15:27:17.702395+00:00",
+  "scraped_at": "2026-12-29T16:06:47.295993+00:00",
   "source": "github-actions",
   "events": [
     {
@@ -2044,8 +2044,8 @@
       "end_date": "2027-07-26",
       "results_year": 2027,
       "results_month": 7,
-      "location_raw": "Montpellier, Occitanie, France",
-      "location_raw_original": "Montpellier, Occitanie, France",
+      "location_raw": "Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France",
+      "location_raw_original": "Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France",
       "country": "France",
       "country_flag": "FRA",
       "url": "https://seasunswing.fr/",
@@ -2923,6 +2923,25 @@
       "country": "United States",
       "country_flag": "USA",
       "url": "https://www.northeastswingclassic.com/",
+      "status_event": "Registry Event",
+      "confirmed": true,
+      "canceled": false,
+      "on_hiatus": false,
+      "is_active": true
+    },
+    {
+      "source_fingerprint": "1aebc5ff15650ebc68539e1f",
+      "event_name": "Rocket City Swing",
+      "original_date": "Nov 11 - 14, 2027",
+      "start_date": "2027-11-11",
+      "end_date": "2027-11-14",
+      "results_year": 2027,
+      "results_month": 11,
+      "location_raw": "Huntsville, AL, United States",
+      "location_raw_original": "Huntsville, AL, Usa",
+      "country": "United States",
+      "country_flag": "USA",
+      "url": "https://www.rocketcityswing.com/",
       "status_event": "Registry Event",
       "confirmed": true,
       "canceled": false,

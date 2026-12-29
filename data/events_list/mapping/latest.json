@@ -1,11 +1,11 @@
 {
   "summary": {
-    "scheduled_active": 168,
-    "confirmed": 160,
+    "scheduled_active": 169,
+    "confirmed": 161,
     "suggested": 0,
     "review": 0,
     "new_unmapped": 8,
-    "location_drifts": 18,
+    "location_drifts": 17,
     "name_variants": 44
   },
   "confirmed": [
@@ -1293,16 +1293,13 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 369,
-      "canonical_name": "FRENCH CONNECTION WCS",
-      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
-      "typical_location": "Annecy, France",
-      "location_score": 0.19047619047619047,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
-      ]
+      "canonical_event_id": 221,
+      "canonical_name": "Gateway Swing Classic",
+      "catalog_url": "",
+      "typical_location": "St. Louis, MO",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
     },
     {
       "source_fingerprint": "6a2fa76491a42cb1136df4e9",
@@ -1886,7 +1883,7 @@
       "source_fingerprint": "9f2f2f3bc80d3bc19690e55d",
       "list_name": "Sea Sun & Swing",
       "start_date": "2027-07-23",
-      "location_raw": "Montpellier, Occitanie, France",
+      "location_raw": "Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France",
       "list_url": "https://seasunswing.fr/",
       "status_event": "Registry Event",
       "match_status": "confirmed",
@@ -1896,11 +1893,11 @@
       "canonical_name": "Sea Sun and Swing",
       "catalog_url": "https://www.seasunswing.fr/",
       "typical_location": "La Grande Motte, France",
-      "location_score": 0.49056603773584906,
+      "location_score": 0.4523809523809524,
       "location_flag": "site_differs_from_history",
       "notes": [
         "Name differs: list='Sea Sun & Swing' catalog='Sea Sun and Swing'",
-        "Site location 'Montpellier, Occitanie, France' differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
+        "Site location \"Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France\" differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
       ]
     },
     {
@@ -2043,15 +2040,13 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 479,
+      "canonical_event_id": 264,
       "canonical_name": "UpTown Swing",
-      "catalog_url": "",
-      "typical_location": null,
-      "location_score": 0.0,
-      "location_flag": "unknown",
-      "notes": [
-        "No historical location in catalog for comparison"
-      ]
+      "catalog_url": "http://www.uptownswing.se/",
+      "typical_location": "Stockholm, Sweden",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": []
     },
     {
       "source_fingerprint": "3098f395ed2140c5dcf9e784",
@@ -2762,6 +2757,26 @@
       ]
     },
     {
+      "source_fingerprint": "1aebc5ff15650ebc68539e1f",
+      "list_name": "Rocket City Swing",
+      "start_date": "2027-11-11",
+      "location_raw": "Huntsville, AL, United States",
+      "list_url": "https://www.rocketcityswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "explicit",
+      "confidence": 1.0,
+      "canonical_event_id": 323,
+      "canonical_name": "Westies on the Water",
+      "catalog_url": "http://rocketcityswing.com/",
+      "typical_location": "Huntsville, AL",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='Rocket City Swing' catalog='Westies on the Water'"
+      ]
+    },
+    {
       "source_fingerprint": "d71d32b5500a0652cfed5c8d",
       "list_name": "Flowstate | West Coast Swing & Zouk Festival",
       "start_date": "2027-11-12",
@@ -2870,7 +2885,7 @@
       "match_status": "confirmed",
       "match_method": "exact_name",
       "confidence": 1.0,
-      "canonical_event_id": 475,
+      "canonical_event_id": 476,
       "canonical_name": "The After Party aka TAP",
       "catalog_url": "",
       "typical_location": null,
@@ -3322,27 +3337,6 @@
       ]
     },
     {
-      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
-      "list_name": "Gateway Swing Classic",
-      "start_date": "2027-05-20",
-      "location_raw": "St. Louis, MO, United States",
-      "list_url": "http://gatewayswing.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 369,
-      "canonical_name": "FRENCH CONNECTION WCS",
-      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
-      "typical_location": "Annecy, France",
-      "location_score": 0.19047619047619047,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
-      ]
-    },
-    {
       "source_fingerprint": "6a2fa76491a42cb1136df4e9",
       "list_name": "Spring Time Swing",
       "start_date": "2027-05-20",
@@ -3407,7 +3401,7 @@
       "source_fingerprint": "9f2f2f3bc80d3bc19690e55d",
       "list_name": "Sea Sun & Swing",
       "start_date": "2027-07-23",
-      "location_raw": "Montpellier, Occitanie, France",
+      "location_raw": "Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France",
       "list_url": "https://seasunswing.fr/",
       "status_event": "Registry Event",
       "match_status": "confirmed",
@@ -3417,11 +3411,11 @@
       "canonical_name": "Sea Sun and Swing",
       "catalog_url": "https://www.seasunswing.fr/",
       "typical_location": "La Grande Motte, France",
-      "location_score": 0.49056603773584906,
+      "location_score": 0.4523809523809524,
       "location_flag": "site_differs_from_history",
       "notes": [
         "Name differs: list='Sea Sun & Swing' catalog='Sea Sun and Swing'",
-        "Site location 'Montpellier, Occitanie, France' differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
+        "Site location \"Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France\" differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
       ]
     },
     {
@@ -4032,27 +4026,6 @@
       ]
     },
     {
-      "source_fingerprint": "207bdba1fc6a2efeb08174f8",
-      "list_name": "Gateway Swing Classic",
-      "start_date": "2027-05-20",
-      "location_raw": "St. Louis, MO, United States",
-      "list_url": "http://gatewayswing.com/",
-      "status_event": "Registry Event",
-      "match_status": "confirmed",
-      "match_method": "exact_name",
-      "confidence": 1.0,
-      "canonical_event_id": 369,
-      "canonical_name": "FRENCH CONNECTION WCS",
-      "catalog_url": "http://FRENCHCONNECTIONWCS.COM",
-      "typical_location": "Annecy, France",
-      "location_score": 0.19047619047619047,
-      "location_flag": "site_differs_from_history",
-      "notes": [
-        "Name differs: list='Gateway Swing Classic' catalog='FRENCH CONNECTION WCS'",
-        "Site location 'St. Louis, MO, United States' differs from catalog typical 'Annecy, France' (venue may have moved)"
-      ]
-    },
-    {
       "source_fingerprint": "5bf826dc40b0b2ef68b8a310",
       "list_name": "USA Grand National Dance Championships",
       "start_date": "2027-05-27",
@@ -4338,7 +4311,7 @@
       "source_fingerprint": "9f2f2f3bc80d3bc19690e55d",
       "list_name": "Sea Sun & Swing",
       "start_date": "2027-07-23",
-      "location_raw": "Montpellier, Occitanie, France",
+      "location_raw": "Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France",
       "list_url": "https://seasunswing.fr/",
       "status_event": "Registry Event",
       "match_status": "confirmed",
@@ -4348,11 +4321,11 @@
       "canonical_name": "Sea Sun and Swing",
       "catalog_url": "https://www.seasunswing.fr/",
       "typical_location": "La Grande Motte, France",
-      "location_score": 0.49056603773584906,
+      "location_score": 0.4523809523809524,
       "location_flag": "site_differs_from_history",
       "notes": [
         "Name differs: list='Sea Sun & Swing' catalog='Sea Sun and Swing'",
-        "Site location 'Montpellier, Occitanie, France' differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
+        "Site location \"Le Cap D'Agde, Languedoc-Roussillon, France, Occitanie, France\" differs from catalog typical 'La Grande Motte, France' (venue may have moved)"
       ]
     },
     {
@@ -4436,6 +4409,26 @@
       ]
     },
     {
+      "source_fingerprint": "1aebc5ff15650ebc68539e1f",
+      "list_name": "Rocket City Swing",
+      "start_date": "2027-11-11",
+      "location_raw": "Huntsville, AL, United States",
+      "list_url": "https://www.rocketcityswing.com/",
+      "status_event": "Registry Event",
+      "match_status": "confirmed",
+      "match_method": "explicit",
+      "confidence": 1.0,
+      "canonical_event_id": 323,
+      "canonical_name": "Westies on the Water",
+      "catalog_url": "http://rocketcityswing.com/",
+      "typical_location": "Huntsville, AL",
+      "location_score": 0.92,
+      "location_flag": "ok",
+      "notes": [
+        "Name differs: list='Rocket City Swing' catalog='Westies on the Water'"
+      ]
+    },
+    {
       "source_fingerprint": "ffcbed0b1f6f3f056b0ee935",
       "list_name": "DCSX (DC Swing eXperience)",
       "start_date": "2027-11-18",
@@ -4477,6 +4470,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-22T15:25:30.208061+00:00",
+  "generated_at": "2026-12-29T16:05:26.743594+00:00",
   "catalog_events": 429
 }

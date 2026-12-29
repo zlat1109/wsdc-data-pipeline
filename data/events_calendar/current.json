@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-22T15:25:53.616494+00:00",
+  "scraped_at": "2026-12-29T16:05:44.434199+00:00",
   "source": "https://worldsdc.com/events/calendar/",
   "min_start": "2025-01-01",
-  "raw_count": 692,
-  "event_count": 532,
+  "raw_count": 693,
+  "event_count": 533,
   "events": [
     {
       "event_name": "Floorplay Swing Vacation",
@@ -11465,6 +11465,28 @@
       "flags": [],
       "status_tags": [],
       "source_fingerprint": "596f213572c795fed75037e8",
+      "raw_start": "2027-11-11",
+      "raw_end": "2027-11-15"
+    },
+    {
+      "event_name": "Rocket City Swing",
+      "calendar_title": "Rocket City Swing",
+      "catalog_name": "Westies on the Water",
+      "name_key": "westiesonthewater",
+      "start_date": "2027-11-11",
+      "end_date": "2027-11-14",
+      "url": "https://www.rocketcityswing.com",
+      "url_key": "rocketcityswing.com",
+      "results_year": 2027,
+      "results_month": 11,
+      "edition_ym_candidates": [
+        "2027-11"
+      ],
+      "date_precision": "day",
+      "date_source": "wsdc_calendar",
+      "flags": [],
+      "status_tags": [],
+      "source_fingerprint": "1aebc5ff15650ebc68539e1f",
       "raw_start": "2027-11-11",
       "raw_end": "2027-11-15"
     },

@@ -1,0 +1,35 @@
+{
+  "scraped_at": "2026-12-29T16:05:25.510803+00:00",
+  "source": "github-actions",
+  "summary": {
+    "total": 169,
+    "active": 169,
+    "inactive": 0,
+    "added": 1,
+    "removed": 0,
+    "unchanged": 168,
+    "parse_errors": 0
+  },
+  "added": [
+    {
+      "source_fingerprint": "1aebc5ff15650ebc68539e1f",
+      "event_name": "Rocket City Swing",
+      "original_date": "Nov 11 - 14, 2027",
+      "start_date": "2027-11-11",
+      "end_date": "2027-11-14",
+      "results_year": 2027,
+      "results_month": 11,
+      "location_raw": "Huntsville, AL, United States",
+      "location_raw_original": "Huntsville, AL, Usa",
+      "country": "United States",
+      "country_flag": "USA",
+      "url": "https://www.rocketcityswing.com/",
+      "status_event": "Registry Event",
+      "confirmed": true,
+      "canceled": false,
+      "on_hiatus": false,
+      "is_active": true
+    }
+  ],
+  "removed": []
+}
